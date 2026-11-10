@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meal Plan (Weekly) — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Meal Plan (Weekly) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="The week of meals, planned — no more takeaway every night.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Meal Plan (Weekly)</h1><p>The week of meals, planned — no more takeaway every night.</p></header>
 <main>
 <p class="muted">Problem it fixes: Families eat takeaway every night because no one planned the week of meals.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Day</label><select id="day"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></div>
 <div><label>Dinner</label><input id="dinner" placeholder="e.g. Chicken karahi"></div></div>
 <button class="secondary" onclick="WT.guard(addMeal)">Add dinner</button>
@@ -16,21 +16,6 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">Plan the week on Sunday — shop once, cook all week.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Meal Plan (Weekly)</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

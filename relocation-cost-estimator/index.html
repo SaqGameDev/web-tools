@@ -1,35 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Relocation Cost Estimator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Relocation Cost Estimator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="The move, costed honestly — start without the debt.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Relocation Cost Estimator</h1><p>The move, costed honestly — start without the debt.</p></header>
 <main>
 <p class="muted">Problem it fixes: Movers for work underestimate the cost of the move and start in debt.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Moving cost</label><input id="moving" type="number" value="2000"></div>
 <div><label>Deposit</label><input id="deposit" type="number" value="24000"></div></div>
 <div class="row"><div><label>First month rent</label><input id="rent" type="number" value="24000"></div>
 <div><label>Other costs</label><input id="other" type="number" value="1000"></div></div>
 <button onclick="WT.guard(makeRelocation)">Work out the total move cost</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Relocation Cost Estimator</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -1,34 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home Inspection Checklist — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Home Inspection Checklist — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Walk the house like an inspector — roof, damp, wiring, plumbing, all ticked off.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Home Inspection Checklist</h1><p>Walk the house like an inspector — roof, damp, wiring, plumbing, all ticked off.</p></header>
 <main>
 <p class="muted">Problem it fixes: Buyers walk through a house and miss damp, roof and wiring problems that cost thousands later.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <p class="muted">Tick what you checked and found OK. Unchecked items need a closer look.</p>
 <div id="items"></div>
 <button onclick="WT.guard(checkInsp)">Score my inspection</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">A walkthrough aid, not a professional inspection — hire a licensed inspector before you buy.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Home Inspection Checklist</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

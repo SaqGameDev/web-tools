@@ -1,35 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Compound Interest Calculator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Compound Interest Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="See how small regular deposits grow over decades — and why starting now matters.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Compound Interest Calculator</h1><p>See how small regular deposits grow over decades — and why starting now matters.</p></header>
 <main>
 <p class="muted">Problem it fixes: Savers cannot see how small regular deposits grow over decades, so they start too late.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Starting amount ($)</label><input id="principal" type="number" value="1000"></div>
 <div><label>Monthly contribution ($)</label><input id="contrib" type="number" value="100"></div></div>
 <div class="row"><div><label>Annual interest rate (%)</label><input id="rate" type="number" value="7" step="0.1"></div>
 <div><label>Years</label><input id="years" type="number" value="20"></div></div>
 <button onclick="WT.guard(calcCI)">Calculate growth</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Compound Interest Calculator</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

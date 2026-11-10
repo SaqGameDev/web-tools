@@ -1,35 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Image Splitter (Grid) — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Image Splitter (Grid) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Split one photo into equal tiles — for Instagram grids and puzzles.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Image Splitter (Grid)</h1><p>Split one photo into equal tiles — for Instagram grids and puzzles.</p></header>
 <main>
 <p class="muted">Problem it fixes: Instagram grids need one photo split into equal tiles, done by hand it takes forever.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Choose a photo</label><input id="file" type="file" accept="image/*">
 <div class="row"><div><label>Rows</label><input id="rows" type="number" min="1" max="5" value="3"></div>
 <div><label>Columns</label><input id="cols" type="number" min="1" max="5" value="3"></div></div>
 <button onclick="WT.guard(splitImage)">Split my photo</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Your photo never leaves this browser — splitting happens on your device.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Image Splitter (Grid)</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

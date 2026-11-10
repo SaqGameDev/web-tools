@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plant Care Guide Finder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Plant Care Guide Finder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Light and water needs, found in seconds — for the plant you actually own.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Plant Care Guide Finder</h1><p>Light and water needs, found in seconds — for the plant you actually own.</p></header>
 <main>
 <p class="muted">Problem it fixes: Plant owners cannot find the light and water needs for the plant they own.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Plant</label><select id="plant"><option value="snake plant">Snake plant</option><option value="pothos">Pothos</option><option value="monstera">Monstera</option><option value="spider plant">Spider plant</option><option value="peace lily">Peace lily</option><option value="cactus">Cactus</option></select>
 <button onclick="WT.guard(findCare)">How do I care for it?</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">A guide, not a rule — your light and climate change the answer.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Plant Care Guide Finder</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

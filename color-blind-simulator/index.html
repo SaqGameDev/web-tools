@@ -1,34 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Color Blind Simulator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Color Blind Simulator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="See your colours as colour-blind users do — protanopia, deuteranopia, tritanopia.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Color Blind Simulator</h1><p>See your colours as colour-blind users do — protanopia, deuteranopia, tritanopia.</p></header>
 <main>
 <p class="muted">Problem it fixes: Designers ship charts and buttons that colour-blind users cannot read.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Pick a colour</label><input id="color" type="color" value="#ff0000">
 <label>Colour blindness type</label><select id="type"><option value="protanopia">Protanopia (no red)</option><option value="deuteranopia">Deuteranopia (no green)</option><option value="tritanopia">Tritanopia (no blue)</option></select>
 <button onclick="WT.guard(simulate)">Simulate my colour</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Simulation uses the Machado matrices — an approximation, not a diagnosis.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Color Blind Simulator</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

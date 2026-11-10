@@ -1,35 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Toddler Routine Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Toddler Routine Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Meals, naps and play — the toddler day, given a routine.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Toddler Routine Builder</h1><p>Meals, naps and play — the toddler day, given a routine.</p></header>
 <main>
 <p class="muted">Problem it fixes: Toddler days are chaotic because meals, naps and play were never given a routine.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Time</label><input id="time" type="time" value="08:00"></div>
 <div><label>Activity</label><input id="activity" placeholder="e.g. Breakfast"></div></div>
 <button class="secondary" onclick="WT.guard(addRoutine)">Add to routine</button>
 <button class="secondary" onclick="WT.guard(clearRoutine)">Clear routine</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">A routine is a rhythm, not a prison — move it when the day moves.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Toddler Routine Builder</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

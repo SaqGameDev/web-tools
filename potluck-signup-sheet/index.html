@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Potluck Signup Sheet — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Potluck Signup Sheet — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Dishes coordinated — mains, sides and desserts, not six desserts.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Potluck Signup Sheet</h1><p>Dishes coordinated — mains, sides and desserts, not six desserts.</p></header>
 <main>
 <p class="muted">Problem it fixes: Potlucks end up with six desserts and no main because dishes were never coordinated.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Person</label><input id="person" placeholder="e.g. Sara"></div>
 <div><label>Dish</label><input id="dish" placeholder="e.g. Chicken biryani"></div></div>
 <label>Category</label><select id="cat"><option value="Main">Main</option><option value="Side">Side</option><option value="Dessert">Dessert</option><option value="Drink">Drink</option></select>
@@ -16,21 +16,6 @@
 <button class="secondary" onclick="WT.guard(clearPotluck)">Clear sheet</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Check the sheet before you cook — the gap is the dish to bring.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Potluck Signup Sheet</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

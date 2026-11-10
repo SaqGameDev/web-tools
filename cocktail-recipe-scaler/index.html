@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cocktail Recipe Scaler — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Cocktail Recipe Scaler — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="One cocktail to a jug — scaled by measure, not by eye.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Cocktail Recipe Scaler</h1><p>One cocktail to a jug — scaled by measure, not by eye.</p></header>
 <main>
 <p class="muted">Problem it fixes: Party hosts mix cocktails that taste wrong because a single recipe was scaled by eye.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Ingredient</label><input id="ingredient" placeholder="e.g. Rum"></div>
 <div><label>Amount per drink (ml)</label><input id="amount" type="number" value="50"></div></div>
 <label>Drinks to make</label><input id="drinks" type="number" value="4">
@@ -16,21 +16,6 @@
 <button class="secondary" onclick="WT.guard(clearCocktail)">Clear recipe</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Scale the ice too — warm cocktails are the real mistake.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Cocktail Recipe Scaler</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

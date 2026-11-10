@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Profit Margin Calculator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Profit Margin Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Cost, price, profit — see the margin on every sale before you set the price.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Profit Margin Calculator</h1><p>Cost, price, profit — see the margin on every sale before you set the price.</p></header>
 <main>
 <p class="muted">Problem it fixes: Sellers price products without knowing whether each sale actually makes money.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Cost per unit ($)</label><input id="cost" type="number" value="30" step="any"></div>
 <div><label>Selling price per unit ($)</label><input id="price" type="number" value="50" step="any"></div></div>
 <button onclick="WT.guard(calcMargin)">Calculate margin</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Profit Margin Calculator</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

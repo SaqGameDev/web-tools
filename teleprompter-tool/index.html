@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teleprompter Tool — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Teleprompter Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A scrolling script to read on camera — set the speed, stay steady.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Teleprompter Tool</h1><p>A scrolling script to read on camera — set the speed, stay steady.</p></header>
 <main>
 <p class="muted">Problem it fixes: Presenters stumble on camera because they have no scrolling script to read.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Paste your script</label>
 <textarea id="script" rows="6" placeholder="Paste your script here..."></textarea>
 <div class="row"><div><label>Reading speed (words per minute)</label><input id="wpm" type="number" value="150"></div>
@@ -17,21 +17,6 @@
 <button class="secondary" onclick="WT.guard(stopPrompter)">Stop</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Read time is an estimate — practise once before recording.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Teleprompter Tool</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

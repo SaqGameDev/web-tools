@@ -1,34 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salad Dressing Ratio Maker — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Salad Dressing Ratio Maker — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Oil to acid, measured — dressings that stay together and taste right.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Salad Dressing Ratio Maker</h1><p>Oil to acid, measured — dressings that stay together and taste right.</p></header>
 <main>
 <p class="muted">Problem it fixes: Homemade dressings split or taste wrong because the oil-to-acid ratio was guessed.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Oil (ml)</label><input id="oil" type="number" value="90"></div>
 <div><label>Acid, e.g. lemon or vinegar (ml)</label><input id="acid" type="number" value="30"></div></div>
 <button onclick="WT.guard(calcDressing)">What is my ratio?</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">3 parts oil to 1 part acid is the classic — whisk it, do not pour it.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Salad Dressing Ratio Maker</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

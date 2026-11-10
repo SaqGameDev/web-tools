@@ -1,35 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recruiter Contact Log — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Recruiter Contact Log — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Every recruiter conversation, logged — no more blur.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Recruiter Contact Log</h1><p>Every recruiter conversation, logged — no more blur.</p></header>
 <main>
 <p class="muted">Problem it fixes: Recruiter conversations blur together because they were never logged.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Recruiter</label><input id="recruiter" placeholder="e.g. Sara Khan"></div>
 <div><label>Company</label><input id="company" placeholder="e.g. Acme Ltd"></div></div>
 <label>What they said</label><input id="note" placeholder="e.g. Role pays 60000, interview next week">
 <button onclick="WT.guard(addRecruiter)">Log contact</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Saved on this device only.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Recruiter Contact Log</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

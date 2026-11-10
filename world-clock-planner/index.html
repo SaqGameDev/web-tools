@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>World Clock Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>World Clock Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Call times, found — families across countries, finally together.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>World Clock Planner</h1><p>Call times, found — families across countries, finally together.</p></header>
 <main>
 <p class="muted">Problem it fixes: Families across countries cannot find a call time that suits everyone.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Your time (UTC hour, 0–23)</label><input id="hour" type="number" min="0" max="23" value="14">
 <button onclick="WT.guard(showWorldClock)">Show the time everywhere</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Standard offsets only — daylight saving is not included.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock World Clock Planner</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

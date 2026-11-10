@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accessibility Checklist Dev — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Accessibility Checklist Dev — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Nobody excluded — checks that make the web work for everyone.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Accessibility Checklist Dev</h1><p>Nobody excluded — checks that make the web work for everyone.</p></header>
 <main>
 <p class="muted">Problem it fixes: Websites exclude disabled users because accessibility checks were never run.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Checks done (tick them)</label>
 <div class="checklist"><label><input type="checkbox" class="ac"> Every image has alt text</label><label><input type="checkbox" class="ac"> Text contrast is 4.5:1 or better</label><label><input type="checkbox" class="ac"> Keyboard can reach everything</label><label><input type="checkbox" class="ac"> Focus is visible</label><label><input type="checkbox" class="ac"> Forms have labels</label><label><input type="checkbox" class="ac"> Headings are in order</label><label><input type="checkbox" class="ac"> Links say where they go</label><label><input type="checkbox" class="ac"> No flashing content</label></div>
 <button onclick="WT.guard(showAccessibility)">How accessible is my site?</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Accessibility Checklist Dev</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

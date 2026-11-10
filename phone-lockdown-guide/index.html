@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Phone Lockdown Guide — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Phone Lockdown Guide — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Phones, locked down — stolen ones that expose nothing.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Phone Lockdown Guide</h1><p>Phones, locked down — stolen ones that expose nothing.</p></header>
 <main>
 <p class="muted">Problem it fixes: Stolen phones expose photos and bank apps because lock settings were weak.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Steps done (tick them)</label>
 <div class="checklist"><label><input type="checkbox" class="pl"> Strong PIN or password, not a pattern</label><label><input type="checkbox" class="pl"> Fingerprint or face unlock is on</label><label><input type="checkbox" class="pl"> Auto-lock is 30 seconds or less</label><label><input type="checkbox" class="pl"> Lock screen hides message previews</label><label><input type="checkbox" class="pl"> Bank apps need a second PIN</label><label><input type="checkbox" class="pl"> Encryption is on</label></div>
 <button onclick="WT.guard(showLockdown)">How locked down is my phone?</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Phone Lockdown Guide</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

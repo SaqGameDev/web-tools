@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Travel Time Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Travel Time Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Leave on time, arrive on time — travel, parking and buffer, all in the plan.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Travel Time Planner</h1><p>Leave on time, arrive on time — travel, parking and buffer, all in the plan.</p></header>
 <main>
 <p class="muted">Problem it fixes: People arrive late because travel time, parking and buffers were never added to the plan.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Distance (km)</label><input id="dist" type="number" value="40" step="any"></div>
 <div><label>Average speed (km/h)</label><input id="speed" type="number" value="60" step="any"></div></div>
 <div class="row"><div><label>Parking / walking (minutes)</label><input id="park" type="number" value="10"></div>
@@ -16,21 +16,6 @@
 <label>Must arrive by</label><input id="arrive" type="time" value="09:00">
 <button onclick="WT.guard(planTravel)">When should I leave?</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Travel Time Planner</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -1,34 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Payment Terms Explainer — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Payment Terms Explainer — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Net 30, Net 90, 50% upfront — what each term really means for your cash flow.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Payment Terms Explainer</h1><p>Net 30, Net 90, 50% upfront — what each term really means for your cash flow.</p></header>
 <main>
 <p class="muted">Problem it fixes: Small businesses accept bad payment terms they do not understand, then wait 90 days to be paid.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Payment term on the contract</label><select id="term"><option value="receipt">Due on receipt</option><option value="net7">Net 7 — pay within 7 days</option><option value="net14">Net 14 — pay within 14 days</option><option value="net30" selected>Net 30 — pay within 30 days</option><option value="net60">Net 60 — pay within 60 days</option><option value="net90">Net 90 — pay within 90 days</option><option value="half">50% upfront, 50% on delivery</option><option value="cod">Cash on delivery</option></select>
 <label>Invoice amount ($)</label><input id="amt" type="number" value="2000">
 <button onclick="WT.guard(explainTerms)">Explain this term</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">General information only — not legal advice. Always get payment terms in writing.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Payment Terms Explainer</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -1,34 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marathon Training Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Marathon Training Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="From your current mileage to marathon day — a weekly ramp that respects the 10% rule.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Marathon Training Planner</h1><p>From your current mileage to marathon day — a weekly ramp that respects the 10% rule.</p></header>
 <main>
 <p class="muted">Problem it fixes: First marathoners have no weekly mileage plan and get injured or underprepared.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Current weekly mileage (km)</label><input id="now" type="number" value="20" step="any"></div>
 <div><label>Weeks until race day</label><input id="weeks" type="number" value="16"></div></div>
 <button onclick="WT.guard(planMarathon)">Build my marathon plan</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Builds mileage by about 10% a week, then tapers the last 3 weeks. A plan, not medical advice — see a clinician before a marathon.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Marathon Training Planner</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

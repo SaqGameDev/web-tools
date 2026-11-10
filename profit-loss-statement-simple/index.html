@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Profit & Loss Statement (Simple) — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Profit & Loss Statement (Simple) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Did the business make money last month? Revenue in, costs out — the answer, plainly.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Profit & Loss Statement (Simple)</h1><p>Did the business make money last month? Revenue in, costs out — the answer, plainly.</p></header>
 <main>
 <p class="muted">Problem it fixes: Owners cannot tell if the business made money last month without an accountant.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Revenue — one per line: Source | Amount $</label>
 <textarea id="rev" rows="2">Sales | 12000
 Other income | 500</textarea>
@@ -21,21 +21,6 @@ Other | 300</textarea>
 <button onclick="WT.guard(buildPL)">Build my P&L</button>
 <div class="card" id="preview" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
-<div class="card noprint"><b>Full access — $50 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $50</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Profit & Loss Statement (Simple)</h2>
-<div class="price">$50 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

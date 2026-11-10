@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Workout Playlist Timer — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Workout Playlist Timer — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Music matched to the workout — warmup, work, cooldown, timed to the minute.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Workout Playlist Timer</h1><p>Music matched to the workout — warmup, work, cooldown, timed to the minute.</p></header>
 <main>
 <p class="muted">Problem it fixes: Gym sessions drag because the music never matched the workout timing.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Phase</label><select id="phase"><option value="Warmup">Warmup</option><option value="Workout">Workout</option><option value="Cooldown">Cooldown</option></select></div>
 <div><label>Minutes</label><input id="mins" type="number" placeholder="5"></div></div>
 <label>Music for this phase</label><input id="music" placeholder="e.g. Fast beats">
@@ -16,21 +16,6 @@
 <button class="secondary" onclick="WT.guard(clearWorkout)">Clear workout</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">A plan, not the music — queue the tracks to match the phases.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Workout Playlist Timer</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -1,31 +1,16 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Password Manager Migration Plan — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Password Manager Migration Plan — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Weak passwords, left behind — migration that finally feels doable.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Password Manager Migration Plan</h1><p>Weak passwords, left behind — migration that finally feels doable.</p></header>
 <main>
 <p class="muted">Problem it fixes: People stay with weak reused passwords because moving to a manager feels too big a job.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <button onclick="WT.guard(showMigrationSteps)">Show my migration plan</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Password Manager Migration Plan</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

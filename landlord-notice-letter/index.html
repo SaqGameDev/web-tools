@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Landlord Notice Letter — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Landlord Notice Letter — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A proper notice, in writing — no more arguing over casual texts.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Landlord Notice Letter</h1><p>A proper notice, in writing — no more arguing over casual texts.</p></header>
 <main>
 <p class="muted">Problem it fixes: Tenants and landlords argue because notices were sent as casual texts, not letters.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>From</label><input id="from" placeholder="e.g. Sara Ahmed (tenant)"></div>
 <div><label>To</label><input id="to" placeholder="e.g. Mr. Khan (landlord)"></div></div>
 <label>Notice type</label><select id="type"><option>Notice to vacate</option><option>Repair request</option><option>Rent reminder</option><option>Notice of entry</option></select>
@@ -19,21 +19,6 @@
 <div class="card" id="preview" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">Keep a copy and proof of delivery — a notice is a legal record.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Landlord Notice Letter</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

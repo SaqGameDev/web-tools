@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>App Permission Audit — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>App Permission Audit — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Permissions, checked — apps that stop reading your contacts and mic.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>App Permission Audit</h1><p>Permissions, checked — apps that stop reading your contacts and mic.</p></header>
 <main>
 <p class="muted">Problem it fixes: Apps read contacts, photos and microphones because permissions were never checked.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Checks done (tick them)</label>
 <div class="checklist"><label><input type="checkbox" class="ap"> Microphone is off for apps that do not need it</label><label><input type="checkbox" class="ap"> Camera is off for apps that do not need it</label><label><input type="checkbox" class="ap"> Contacts are off for apps that do not need them</label><label><input type="checkbox" class="ap"> Photos access is limited, not full</label><label><input type="checkbox" class="ap"> Unused apps were deleted</label><label><input type="checkbox" class="ap"> Permissions are reviewed monthly</label></div>
 <button onclick="WT.guard(showAppPermissions)">How exposed are my permissions?</button>
 <div class="card result" id="out" style="display:none"></div>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock App Permission Audit</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

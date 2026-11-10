@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Retainer Tracker — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Retainer Tracker — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Retainer hours in, hours used, hours left — never overwork for free again.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Retainer Tracker</h1><p>Retainer hours in, hours used, hours left — never overwork for free again.</p></header>
 <main>
 <p class="muted">Problem it fixes: Agencies lose track of retainer hours used and either overwork for free or underdeliver.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Retainer hours per month</label><input id="hours" type="number" value="20"></div>
 <div><label>Hourly rate for overage ($)</label><input id="rate" type="number" value="60"></div></div>
 <label>Log work — date, task, hours</label>
@@ -18,21 +18,6 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" onclick="WT.guard(clearRet)">Reset month</button>
 <p class="muted">Saved in this browser only — nothing is uploaded.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Retainer Tracker</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Logo Grid Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Logo Grid Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Your logo on a clean grid — sized and centred for cards, signs and slides.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Logo Grid Builder</h1><p>Your logo on a clean grid — sized and centred for cards, signs and slides.</p></header>
 <main>
 <p class="muted">Problem it fixes: Small brands have a logo file but no clean grid to place it on cards and signs.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Brand name</label><input id="brand" placeholder="e.g. Bright Studio"></div>
 <div><label>Brand colour</label><input id="color" type="color" value="#3355ff"></div></div>
 <label>Grid size</label><select id="grid"><option value="3">3 x 3</option><option value="4">4 x 4</option><option value="5">5 x 5</option></select>
@@ -16,21 +16,6 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">A layout guide — place your real logo file on the centre cell.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Logo Grid Builder</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JWT Decoder Tool — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>JWT Decoder Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="See inside the token — decoded on your device, never sent anywhere.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>JWT Decoder Tool</h1><p>See inside the token — decoded on your device, never sent anywhere.</p></header>
 <main>
 <p class="muted">Problem it fixes: Developers cannot see what is inside a token without pasting it into a shady site.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Paste a JWT</label><textarea id="token" rows="3" placeholder="e.g. eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"></textarea>
 <button onclick="WT.guard(decodeJwtUI)">Decode it</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Decoded in your browser only. This tool never verifies the signature.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock JWT Decoder Tool</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

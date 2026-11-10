@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salary Negotiation Letter — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Salary Negotiation Letter — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A counter-offer in writing — calm, factual, and backed by your value.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Salary Negotiation Letter</h1><p>A counter-offer in writing — calm, factual, and backed by your value.</p></header>
 <main>
 <p class="muted">Problem it fixes: Employees accept the first salary because putting a counter in writing feels risky.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Your name</label><input id="name" placeholder="e.g. Sara Ahmed"></div>
 <div><label>Role</label><input id="role" placeholder="e.g. Junior Designer"></div></div>
 <div class="row"><div><label>Offered salary</label><input id="offered" type="number" placeholder="90000"></div>
@@ -18,21 +18,6 @@
 <div class="card" id="preview" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">Calm and factual wins — this is a negotiation, not a demand.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Salary Negotiation Letter</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

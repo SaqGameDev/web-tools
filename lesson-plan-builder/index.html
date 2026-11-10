@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lesson Plan Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Lesson Plan Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A lesson plan in minutes — objectives, activities, and a check for understanding.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Lesson Plan Builder</h1><p>A lesson plan in minutes — objectives, activities, and a check for understanding.</p></header>
 <main>
 <p class="muted">Problem it fixes: Teachers spend Sunday nights building lessons from scratch without a reusable plan.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Subject</label><input id="subject" placeholder="e.g. Maths"></div>
 <div><label>Grade</label><input id="grade" placeholder="e.g. Grade 6"></div></div>
 <label>Topic</label><input id="topic" placeholder="e.g. Fractions">
@@ -20,21 +20,6 @@
 <div class="card" id="preview" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">A plan is a guide, not a script — adapt it to your class.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Lesson Plan Builder</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

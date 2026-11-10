@@ -1,34 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Client Contract Checklist — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Client Contract Checklist — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Every clause a freelance contract needs — tick them off before you start the work.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Client Contract Checklist</h1><p>Every clause a freelance contract needs — tick them off before you start the work.</p></header>
 <main>
 <p class="muted">Problem it fixes: Freelancers start work with no agreement and get burned when scope or payment changes.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <p class="muted">Tick each item your contract covers. Aim for 100% before you start work.</p>
 <div id="clauses"></div>
 <button onclick="WT.guard(checkContract)">Check my contract</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">A checklist is not a contract and not legal advice — use it to spot gaps, then get a proper agreement.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Client Contract Checklist</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gantt Chart (Simple) — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Gantt Chart (Simple) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A visual timeline for your project — tasks as bars, no heavy software.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Gantt Chart (Simple)</h1><p>A visual timeline for your project — tasks as bars, no heavy software.</p></header>
 <main>
 <p class="muted">Problem it fixes: Teams need a simple visual timeline without paying for heavy project software.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Task</label><input id="name" placeholder="e.g. Build the website"></div>
 <div><label>Start date</label><input id="start" type="date"></div></div>
 <label>End date</label><input id="end" type="date">
@@ -16,21 +16,6 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" onclick="WT.guard(clearGantt)">Clear chart</button>
 <p class="muted">Saved in this browser only — nothing is uploaded.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Gantt Chart (Simple)</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

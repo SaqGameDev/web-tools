@@ -1,35 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home Office Deduction Estimator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Home Office Deduction Estimator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Simplified or actual method — which home-office deduction is worth more to you?">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Home Office Deduction Estimator</h1><p>Simplified or actual method — which home-office deduction is worth more to you?</p></header>
 <main>
 <p class="muted">Problem it fixes: Remote workers miss a tax deduction because they never measured and priced their home office.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Home size (sq ft)</label><input id="home" type="number" value="1500"></div>
 <div><label>Office size (sq ft)</label><input id="office" type="number" value="150"></div></div>
 <label>Annual home costs — rent or mortgage interest + utilities ($)</label><input id="costs" type="number" value="18000">
 <button onclick="WT.guard(calcHomeOffice)">Estimate my deduction</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Estimates only — tax rules differ by country. The simplified method shown uses $5 per sq ft up to 300 sq ft.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Home Office Deduction Estimator</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

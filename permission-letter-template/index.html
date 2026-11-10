@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Permission Letter Template — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Permission Letter Template — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Written permission, ready — for school, club and trip.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Permission Letter Template</h1><p>Written permission, ready — for school, club and trip.</p></header>
 <main>
 <p class="muted">Problem it fixes: Schools and clubs need written permission but parents have no letter to use. Template only, not legal advice.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Parent</label><input id="parent" placeholder="e.g. Saqlain Yusuf"></div>
 <div><label>Child</label><input id="child" placeholder="e.g. Aisha"></div></div>
 <div class="row"><div><label>Activity</label><input id="activity" placeholder="e.g. School trip to the museum"></div>
@@ -17,21 +17,6 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">Template only, not legal advice — check what the school needs.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Permission Letter Template</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

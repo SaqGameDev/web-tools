@@ -1,35 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meme Maker (Simple) — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Meme Maker (Simple) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A captioned image in seconds — top text, bottom text, share it.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Meme Maker (Simple)</h1><p>A captioned image in seconds — top text, bottom text, share it.</p></header>
 <main>
 <p class="muted">Problem it fixes: People want a quick captioned image to share without installing an app.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Top text</label><input id="top" placeholder="e.g. NOBODY:">
 <label>Bottom text</label><input id="bottom" placeholder="e.g. ME AT 3AM: ONE MORE EPISODE">
 <label>Background colour</label><input id="color" type="color" value="#222222">
 <button onclick="WT.guard(buildMeme)">Make my meme</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Keep it kind — a joke that punches down is not funny.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Meme Maker (Simple)</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

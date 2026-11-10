@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Food Diary (Simple) — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Food Diary (Simple) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Write down what you eat and how you feel — the pattern shows itself.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Food Diary (Simple)</h1><p>Write down what you eat and how you feel — the pattern shows itself.</p></header>
 <main>
 <p class="muted">Problem it fixes: People who want to eat better cannot see their real eating patterns without writing them down.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>When</label><input id="when" type="time" value="12:00"></div>
 <div><label>What did you eat?</label><input id="what" placeholder="e.g. Rice, chicken, salad"></div></div>
 <label>How did you feel after?</label><select id="feel"><option>Full and energised</option><option>Okay</option><option>Still hungry</option><option>Sluggish</option><option>Bloated</option></select>
@@ -16,21 +16,6 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" onclick="WT.guard(clearDiary)">Clear diary</button>
 <p class="muted">Saved in this browser only — nothing is uploaded.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Food Diary (Simple)</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

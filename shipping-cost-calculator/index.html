@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shipping Cost Calculator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Shipping Cost Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="The real cost of shipping one order — so free shipping never quietly loses you money.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Shipping Cost Calculator</h1><p>The real cost of shipping one order — so free shipping never quietly loses you money.</p></header>
 <main>
 <p class="muted">Problem it fixes: Online sellers lose money on free shipping because the real postage cost was never worked out.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Package weight (kg)</label><input id="weight" type="number" value="2" step="any"></div>
 <div><label>Base fee per parcel ($)</label><input id="base" type="number" value="3" step="any"></div></div>
 <div class="row"><div><label>Rate per kg ($)</label><input id="rate" type="number" value="2.5" step="any"></div>
@@ -17,21 +17,6 @@
 <button onclick="WT.guard(calcShip)">Work out shipping cost</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Enter your carrier's real rates — this tool uses the numbers you give it.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Shipping Cost Calculator</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

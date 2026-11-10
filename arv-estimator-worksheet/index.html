@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARV Estimator Worksheet — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>ARV Estimator Worksheet — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="After-repair value from real sold comps — the number every flip decision stands on.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>ARV Estimator Worksheet</h1><p>After-repair value from real sold comps — the number every flip decision stands on.</p></header>
 <main>
 <p class="muted">Problem it fixes: Flippers cannot agree on after-repair value without a structured comparison of sold homes.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Renovated sold comps — one per line: Address or note | Sold price $ | Living area sq ft</label>
 <textarea id="comps" rows="3">12 New St | 240000 | 1600
 33 Fixed Ave | 255000 | 1700
@@ -17,21 +17,6 @@
 <button onclick="WT.guard(estARV)">Estimate my ARV</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">ARV is only as good as the comps — use recent renovated sales within a mile, and verify with an agent.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock ARV Estimator Worksheet</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

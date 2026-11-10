@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Roommate Agreement Template — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Roommate Agreement Template — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Bills and chores, agreed in writing — roommates who stay friends.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Roommate Agreement Template</h1><p>Bills and chores, agreed in writing — roommates who stay friends.</p></header>
 <main>
 <p class="muted">Problem it fixes: Roommates fall out over bills and chores because rules were never agreed in writing. Template only, not legal advice.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Roommate 1</label><input id="name1" placeholder="e.g. Ali"></div>
 <div><label>Roommate 2</label><input id="name2" placeholder="e.g. Omar"></div></div>
 <label>Rent split</label><input id="split" placeholder="e.g. 50/50">
@@ -16,21 +16,6 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">Template only, not legal advice — get a lawyer to check it before signing.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Roommate Agreement Template</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

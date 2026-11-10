@@ -1,34 +1,19 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cooking Time Converter — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Cooking Time Converter — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Different size, different time — adjusted, not guessed.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Cooking Time Converter</h1><p>Different size, different time — adjusted, not guessed.</p></header>
 <main>
 <p class="muted">Problem it fixes: Recipes fail when a dish is cooked at a different size or temperature without adjusting time.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Recipe time (minutes)</label><input id="time" type="number" value="60"></div>
 <div><label>Size ratio (new / recipe)</label><input id="ratio" type="number" value="1.5"></div></div>
 <button onclick="WT.guard(convertCookTime)">What is the new cooking time?</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Estimate only — check with a thermometer or a skewer, not the clock alone.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Cooking Time Converter</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

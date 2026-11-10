@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Infographic Outline Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Infographic Outline Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Good data, planned as a visual story — headline, three stats, conclusion.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Infographic Outline Builder</h1><p>Good data, planned as a visual story — headline, three stats, conclusion.</p></header>
 <main>
 <p class="muted">Problem it fixes: Good data gets ignored because it was never planned as a visual story.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Topic</label><input id="topic" placeholder="e.g. Water use in our city">
 <label>Headline stat</label><input id="s1" placeholder="e.g. 40% of water is wasted">
 <label>Stat 2</label><input id="s2" placeholder="e.g. 1 in 5 homes leaks">
@@ -18,21 +18,6 @@
 <div class="card" id="preview" style="display:none"></div>
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">An outline is a plan, not the graphic — check every number before publishing.</p>
-<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Infographic Outline Builder</h2>
-<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>

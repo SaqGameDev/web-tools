@@ -1,33 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Baby Name Meaning Lookup — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<title>Baby Name Meaning Lookup — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="The name you love — and what it actually means.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Baby Name Meaning Lookup</h1><p>The name you love — and what it actually means.</p></header>
 <main>
 <p class="muted">Problem it fixes: Parents pick a name they love without knowing what it actually means.</p>
-<p class="uses" id="usesLeft"></p>
+<p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Name</label><select id="name"><option value="Aisha">Aisha</option><option value="Ali">Ali</option><option value="Maryam">Maryam</option><option value="Muhammad">Muhammad</option><option value="Sara">Sara</option><option value="Musa">Musa</option><option value="Amara">Amara</option><option value="Adam">Adam</option></select>
 <button onclick="WT.guard(showMeaning)">What does it mean?</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">A starter list — meanings can vary by language and culture.</p>
-<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
-Your data never leaves this browser.<br>
-<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
 </main>
-<div id="paywall"><div class="box">
-<h2>Unlock Baby Name Meaning Lookup</h2>
-<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
-<p>Unlimited use, forever. No subscription. No account needed.</p>
-<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
-<p class="muted" id="payNote"></p>
-<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
-<input id="txnId" placeholder="txn_..."><br>
-<button class="secondary" onclick="WT_restore()">Restore access</button><br>
-<button class="secondary" onclick="WT_closePaywall()">Not now</button>
-</div></div>
-<script src="paddle-config.js"></script>
 <script src="app.js"></script>
 </body></html>
