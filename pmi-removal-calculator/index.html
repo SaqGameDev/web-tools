@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMI Removal Calculator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="When does the mortgage insurance stop? Work out your LTV and the money you get back.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>PMI Removal Calculator</h1><p>When does the mortgage insurance stop? Work out your LTV and the money you get back.</p></header>
+<main>
+<p class="muted">Problem it fixes: Homeowners keep paying mortgage insurance for years after they no longer need to.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Current home value ($)</label><input id="value" type="number" value="250000"></div>
+<div><label>Remaining loan balance ($)</label><input id="bal" type="number" value="210000"></div></div>
+<label>PMI cost per month ($)</label><input id="pmi" type="number" value="150">
+<button onclick="WT.guard(calcPMI)">When can I drop PMI?</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">PMI usually drops at 80% loan-to-value. Rules differ by loan type — ask your servicer.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock PMI Removal Calculator</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

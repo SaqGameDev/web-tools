@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Down Payment Saver — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Your deposit goal, broken into the exact monthly saving that gets you there on time.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Home Down Payment Saver</h1><p>Your deposit goal, broken into the exact monthly saving that gets you there on time.</p></header>
+<main>
+<p class="muted">Problem it fixes: First-time buyers have no plan for how much to save each month to reach a deposit.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Home price ($)</label><input id="price" type="number" value="300000"></div>
+<div><label>Down payment target (%)</label><input id="pct" type="number" value="20"></div></div>
+<div class="row"><div><label>Already saved ($)</label><input id="saved" type="number" value="10000"></div>
+<div><label>Months until you want to buy</label><input id="months" type="number" value="24"></div></div>
+<button onclick="WT.guard(calcDP)">Plan my deposit</button>
+<div class="card result" id="out" style="display:none"></div>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Home Down Payment Saver</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

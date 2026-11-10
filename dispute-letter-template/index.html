@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispute Letter Template — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A billing dispute, stated clearly — account, charge, amount, and the record.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Dispute Letter Template</h1><p>A billing dispute, stated clearly — account, charge, amount, and the record.</p></header>
+<main>
+<p class="muted">Problem it fixes: Billing disputes drag on because the first letter was vague and had no records attached.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Company</label><input id="company" placeholder="e.g. Power Company"></div>
+<div><label>Account number</label><input id="account" placeholder="e.g. ACC-12345"></div></div>
+<div class="row"><div><label>Disputed charge</label><input id="charge" placeholder="e.g. October bill"></div>
+<div><label>Amount</label><input id="amount" type="number" placeholder="2500"></div></div>
+<label>Why is it wrong?</label><input id="why" placeholder="e.g. I was charged twice for the same month">
+<label>Your name</label><input id="name" placeholder="e.g. Sara Ahmed">
+<button onclick="WT.guard(buildDispute)">Build my dispute letter</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">Attach your bills and receipts when you send this — records win disputes.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Dispute Letter Template</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

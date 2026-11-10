@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onboarding Checklist (New Job) — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A first-week plan — new hires who never feel lost.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Onboarding Checklist (New Job)</h1><p>A first-week plan — new hires who never feel lost.</p></header>
+<main>
+<p class="muted">Problem it fixes: New hires feel lost in week one because no one gave them a first-week plan.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Steps done (tick them)</label>
+<div class="checklist"><label><input type="checkbox" class="ob"> Meet your manager</label><label><input type="checkbox" class="ob"> Meet your team</label><label><input type="checkbox" class="ob"> Set up your laptop and accounts</label><label><input type="checkbox" class="ob"> Read the handbook</label><label><input type="checkbox" class="ob"> Learn the main tools</label><label><input type="checkbox" class="ob"> Know who to ask for help</label><label><input type="checkbox" class="ob"> Do your first small task</label><label><input type="checkbox" class="ob"> Check in at the end of week one</label></div>
+<button onclick="WT.guard(showOnboarding)">How settled am I?</button>
+<div class="card result" id="out" style="display:none"></div>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Onboarding Checklist (New Job)</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

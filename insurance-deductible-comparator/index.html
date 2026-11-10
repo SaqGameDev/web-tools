@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insurance Deductible Comparator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Low premium, high deductible — or the other way? See which is actually cheaper for you.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Insurance Deductible Comparator</h1><p>Low premium, high deductible — or the other way? See which is actually cheaper for you.</p></header>
+<main>
+<p class="muted">Problem it fixes: Policy buyers cannot tell whether a low premium with a high deductible is actually cheaper.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Option A — yearly premium ($)</label><input id="pa" type="number" value="1200"></div>
+<div><label>Option A — deductible ($)</label><input id="da" type="number" value="500"></div></div>
+<div class="row"><div><label>Option B — yearly premium ($)</label><input id="pb" type="number" value="800"></div>
+<div><label>Option B — deductible ($)</label><input id="db" type="number" value="2000"></div></div>
+<label>Claims you expect per year</label><input id="claims" type="number" value="1" step="0.5">
+<button onclick="WT.guard(calcIns)">Compare options</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Assumes each claim costs at least the deductible. Real claims vary — this is a guide, not advice.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Insurance Deductible Comparator</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

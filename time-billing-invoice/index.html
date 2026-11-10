@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Billing Invoice — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Tracked hours in, clean invoice out — bill by the hour without the admin.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Time Billing Invoice</h1><p>Tracked hours in, clean invoice out — bill by the hour without the admin.</p></header>
+<main>
+<p class="muted">Problem it fixes: Consultants who bill by the hour cannot turn tracked time into an invoice cleanly.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Your business</label><input id="biz" value="MR SAQLAIN PRODUCTIONS"></div>
+<div><label>Client</label><input id="client" placeholder="Client name"></div></div>
+<label>Time entries — one per line: Date | Task | Hours | Rate $/hr</label>
+<textarea id="entries" rows="3">2026-11-01 | Design work | 3 | 50
+2026-11-02 | Revisions | 2 | 50</textarea>
+<button onclick="WT.guard(billTime)">Build invoice</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Time Billing Invoice</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5K Training Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="From couch to 5K in 8 weeks — run a little more each week, never too much at once.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>5K Training Planner</h1><p>From couch to 5K in 8 weeks — run a little more each week, never too much at once.</p></header>
+<main>
+<p class="muted">Problem it fixes: New runners quit in week two because the plan jumped too far too fast.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Can you run for 1 minute without stopping?</label><select id="level"><option value="0">No — starting from walking</option><option value="1">Yes — 1 to 5 minutes</option><option value="2">Yes — 5 to 15 minutes</option></select>
+<button onclick="WT.guard(plan5k)">Build my 8-week plan</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Three sessions a week. Walk breaks are part of the plan, not a failure.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock 5K Training Planner</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

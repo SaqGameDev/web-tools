@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Summary Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Remember the book — title, three key ideas, your rating, saved in one card.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Book Summary Builder</h1><p>Remember the book — title, three key ideas, your rating, saved in one card.</p></header>
+<main>
+<p class="muted">Problem it fixes: Readers forget a book within weeks because the key ideas were never summarised.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Book title</label><input id="title" placeholder="e.g. Atomic Habits"></div>
+<div><label>Author</label><input id="author" placeholder="e.g. James Clear"></div></div>
+<label>Key idea 1</label><input id="i1" placeholder="e.g. Small habits compound">
+<label>Key idea 2</label><input id="i2" placeholder="e.g. Identity drives behaviour">
+<label>Key idea 3</label><input id="i3" placeholder="e.g. Environment beats willpower">
+<label>Your rating (1-5)</label><input id="rating" type="number" min="1" max="5" value="5">
+<button onclick="WT.guard(buildSummary)">Build my summary</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">Summarise in your own words — that is what makes it stick.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Book Summary Builder</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refund Policy Generator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A clear refund policy in plain words — no more arguing over returns.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Refund Policy Generator</h1><p>A clear refund policy in plain words — no more arguing over returns.</p></header>
+<main>
+<p class="muted">Problem it fixes: Shops argue over returns because no clear refund policy was ever written.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Business name</label><input id="biz" placeholder="Your business">
+<div class="row"><div><label>Return window (days)</label><input id="days" type="number" value="30"></div>
+<div><label>Who pays return shipping?</label><select id="ship"><option value="us">We pay</option><option value="customer">Customer pays</option></select></div></div>
+<label>Refund method</label><select id="method"><option value="original">Refund to original payment method</option><option value="store">Store credit</option><option value="exchange">Exchange only</option></select>
+<label>Condition for returns</label><select id="cond"><option value="unused">Unused, in original packaging</option><option value="any">Any condition</option><option value="faulty">Faulty items only</option></select>
+<button onclick="WT.guard(genRefund)">Generate my refund policy</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="copyBtn" style="display:none" onclick="navigator.clipboard.writeText(document.getElementById('preview').innerText);alert('Copied — paste it on your website.')">Copy text</button>
+<p class="muted">A starting template, not legal advice — check your local consumer law before publishing.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Refund Policy Generator</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

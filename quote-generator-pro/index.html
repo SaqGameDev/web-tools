@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote Generator Pro — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A professional customer quote in minutes — line items, tax, expiry, print-ready.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Quote Generator Pro</h1><p>A professional customer quote in minutes — line items, tax, expiry, print-ready.</p></header>
+<main>
+<p class="muted">Problem it fixes: Tradespeople lose jobs by taking days to send a quote a customer expects in an hour.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Your business</label><input id="biz" value="MR SAQLAIN PRODUCTIONS"></div>
+<div><label>Customer</label><input id="client" placeholder="Customer name"></div></div>
+<label>Quote items — one per line: Description | Qty | Price $</label>
+<textarea id="items" rows="3">Labour | 2 | 150
+Materials | 1 | 220</textarea>
+<div class="row"><div><label>Tax %</label><input id="tax" type="number" value="0" min="0"></div>
+<div><label>Valid for (days)</label><input id="valid" type="number" value="30"></div></div>
+<button onclick="WT.guard(makeQuote)">Generate quote</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Quote Generator Pro</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

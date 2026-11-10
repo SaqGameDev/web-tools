@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podcast Script Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A script so you never freeze on air — intro, three points, outro.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Podcast Script Builder</h1><p>A script so you never freeze on air — intro, three points, outro.</p></header>
+<main>
+<p class="muted">Problem it fixes: New podcasters freeze on air because no script was written.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Show name</label><input id="show" placeholder="e.g. The Shop Talk"></div>
+<div><label>Host</label><input id="host" placeholder="e.g. Sara"></div></div>
+<label>Intro (one line)</label><input id="intro" placeholder="e.g. Welcome back to the show about small business">
+<label>Point 1</label><input id="p1" placeholder="e.g. Start small, start now">
+<label>Point 2</label><input id="p2" placeholder="e.g. Your first customer is the hardest">
+<label>Point 3</label><input id="p3" placeholder="e.g. Keep the books clean">
+<label>Outro (one line)</label><input id="outro" placeholder="e.g. Thanks for listening — see you next week">
+<button onclick="WT.guard(buildPodcastScript)">Build my script</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">A script is a safety net — talk from it, do not read it word for word.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Podcast Script Builder</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wholesale Deal Analyzer — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Does the spread work? ARV, rehab and the 70% rule — your maximum offer in seconds.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Wholesale Deal Analyzer</h1><p>Does the spread work? ARV, rehab and the 70% rule — your maximum offer in seconds.</p></header>
+<main>
+<p class="muted">Problem it fixes: Wholesalers pitch deals that do not work because the spread was never checked against buyer needs.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>After-repair value — ARV ($)</label><input id="arv" type="number" value="175000"></div>
+<div><label>Rehab cost ($)</label><input id="rehab" type="number" value="42000"></div></div>
+<div class="row"><div><label>Your assignment fee ($)</label><input id="fee" type="number" value="5000"></div>
+<div><label>Asking price ($)</label><input id="ask" type="number" value="75000"></div></div>
+<button onclick="WT.guard(analyzeDeal)">Analyze this deal</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Uses the 70% rule: a buyer pays at most 70% of ARV minus rehab. Verify ARV with real sold comps.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Wholesale Deal Analyzer</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

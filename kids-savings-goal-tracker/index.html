@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kids Savings Goal Tracker — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="The goal, visible — saving learned one coin at a time.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Kids Savings Goal Tracker</h1><p>The goal, visible — saving learned one coin at a time.</p></header>
+<main>
+<p class="muted">Problem it fixes: Children never learn to save because their goal has no visible tracker.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Goal</label><input id="goal" placeholder="e.g. New bike"></div>
+<div><label>Goal amount</label><input id="amount" type="number" value="1000"></div></div>
+<label>Saved so far</label><input id="saved" type="number" value="300">
+<button onclick="WT.guard(showSavings)">How close am I?</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Save some, spend some, give some — that is the whole lesson.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Kids Savings Goal Tracker</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

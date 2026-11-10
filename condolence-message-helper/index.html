@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Condolence Message Helper — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="The right words when there are no right words — gentle, simple, and safe to send.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Condolence Message Helper</h1><p>The right words when there are no right words — gentle, simple, and safe to send.</p></header>
+<main>
+<p class="muted">Problem it fixes: People avoid writing condolences because they fear saying the wrong thing.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Who passed away</label><input id="name" placeholder="e.g. Uncle Ahmed"></div>
+<div><label>Your relationship to the family</label><input id="rel" placeholder="e.g. A close friend"></div></div>
+<label>One kind memory (optional)</label><input id="memory" placeholder="e.g. His Sunday dinners">
+<button onclick="WT.guard(makeCondolence)">Get 3 condolence messages</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Simple and sincere is always enough. Avoid advice, and avoid comparing losses.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Condolence Message Helper</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

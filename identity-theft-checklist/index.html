@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identity Theft Checklist — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Recovery, listed — identity theft that stops costing months.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Identity Theft Checklist</h1><p>Recovery, listed — identity theft that stops costing months.</p></header>
+<main>
+<p class="muted">Problem it fixes: Identity theft victims lose months because the recovery steps were never listed.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Steps done (tick them)</label>
+<div class="checklist"><label><input type="checkbox" class="it"> Fraud alert placed with the bureaus</label><label><input type="checkbox" class="it"> Credit frozen</label><label><input type="checkbox" class="it"> Police report filed</label><label><input type="checkbox" class="it"> Bank and card issuers called</label><label><input type="checkbox" class="it"> Passwords changed everywhere</label><label><input type="checkbox" class="it"> Statements checked for new accounts</label><label><input type="checkbox" class="it"> Disputes filed for fake accounts</label><label><input type="checkbox" class="it"> Credit reports monitored monthly</label></div>
+<button onclick="WT.guard(showIdentity)">How far through recovery?</button>
+<div class="card result" id="out" style="display:none"></div>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Identity Theft Checklist</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

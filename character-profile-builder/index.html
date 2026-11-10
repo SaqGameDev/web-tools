@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character Profile Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Characters with backstory — name, goal, flaw, and the wound that drives them.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Character Profile Builder</h1><p>Characters with backstory — name, goal, flaw, and the wound that drives them.</p></header>
+<main>
+<p class="muted">Problem it fixes: Fiction characters feel flat because their backstory was never written down.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Name</label><input id="name" placeholder="e.g. Mara"></div>
+<div><label>Age</label><input id="age" type="number" value="24"></div></div>
+<div class="row"><div><label>Role in the story</label><input id="role" placeholder="e.g. Lighthouse keeper"></div>
+<div><label>Goal</label><input id="goal" placeholder="e.g. Keep the light burning"></div></div>
+<div class="row"><div><label>Flaw</label><input id="flaw" placeholder="e.g. Too proud to ask for help"></div>
+<div><label>Backstory (one line)</label><input id="backstory" placeholder="e.g. Her father vanished at sea"></div></div>
+<button onclick="WT.guard(buildCharacter)">Build my character</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">A profile is a plan, not the character — let them surprise you as you write.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Character Profile Builder</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

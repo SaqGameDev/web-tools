@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Speech Helper — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A wedding speech with structure — no more dread, just prompts and a draft.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Wedding Speech Helper</h1><p>A wedding speech with structure — no more dread, just prompts and a draft.</p></header>
+<main>
+<p class="muted">Problem it fixes: Best men and fathers dread the speech because they have no structure or prompts.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Your role</label><select id="role"><option>Best man</option><option>Father of the bride</option><option>Father of the groom</option><option>Maid of honour</option><option>Friend</option></select>
+<div><label>Couple names</label><input id="couple" placeholder="e.g. Sara and Omar"></div></div>
+<label>A memory to share</label><input id="memory" placeholder="e.g. The day they met at university">
+<label>One quality you admire</label><input id="quality" placeholder="e.g. Their kindness">
+<button onclick="WT.guard(buildWeddingSpeech)">Draft my speech</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">A draft to make your own — practise it aloud, keep it under 3 minutes.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Wedding Speech Helper</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

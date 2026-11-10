@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fridge Expiry Tracker — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Expiry dates, tracked — eat it before it goes off.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Fridge Expiry Tracker</h1><p>Expiry dates, tracked — eat it before it goes off.</p></header>
+<main>
+<p class="muted">Problem it fixes: Food goes off in the fridge because expiry dates were never tracked.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Item</label><input id="item" placeholder="e.g. Milk"></div>
+<div><label>Expiry date</label><input id="expiry" type="date"></div></div>
+<button class="secondary" onclick="WT.guard(addFridge)">Add item</button>
+<button class="secondary" onclick="WT.guard(clearFridge)">Clear fridge</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Check the dates every week — use the oldest first.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Fridge Expiry Tracker</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gender Reveal Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="The surprise, the guests, the timing — the reveal, planned.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Gender Reveal Planner</h1><p>The surprise, the guests, the timing — the reveal, planned.</p></header>
+<main>
+<p class="muted">Problem it fixes: Reveal parties flop because the surprise, guests and timing were never planned.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Guests</label><input id="guests" type="number" value="20"></div>
+<div><label>Reveal method</label><select id="method"><option value="Balloon pop">Balloon pop</option><option value="Cake cut">Cake cut</option><option value="Confetti cannon">Confetti cannon</option><option value="Smoke bomb">Smoke bomb</option></select></div></div>
+<label>Date</label><input id="date" type="date">
+<button onclick="WT.guard(showReveal)">Plan the reveal</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Keep the secret in one envelope — and tell the baker, not the guests.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Gender Reveal Planner</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

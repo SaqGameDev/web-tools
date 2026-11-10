@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weight Loss Goal Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A safe deadline for your goal weight — honest weeks, honest daily deficit.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Weight Loss Goal Planner</h1><p>A safe deadline for your goal weight — honest weeks, honest daily deficit.</p></header>
+<main>
+<p class="muted">Problem it fixes: Dieters set impossible deadlines because nobody worked out a safe weekly rate.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Current weight (kg)</label><input id="now" type="number" value="90" step="any"></div>
+<div><label>Goal weight (kg)</label><input id="goal" type="number" value="80" step="any"></div></div>
+<label>Weekly loss rate (kg) — 0.5 is the safe standard</label><input id="rate" type="number" value="0.5" step="any">
+<button onclick="WT.guard(planLoss)">My weight loss plan</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">One kilogram of body fat is about 7,700 calories. Faster than 1 kg a week is not recommended without a clinician.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Weight Loss Goal Planner</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

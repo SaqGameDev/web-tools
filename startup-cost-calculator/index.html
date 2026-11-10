@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startup Cost Calculator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Add up every launch cost plus six months of runway — know the real number before you start.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Startup Cost Calculator</h1><p>Add up every launch cost plus six months of runway — know the real number before you start.</p></header>
+<main>
+<p class="muted">Problem it fixes: Founders run out of money in month two because launch costs were never added up.</p>
+<p class="uses" id="usesLeft"></p>
+<label>One-time costs — one per line: Item | Amount $</label>
+<textarea id="once" rows="4">Equipment | 2000
+Website | 500
+Licences | 300
+Initial stock | 3000</textarea>
+<label>Monthly running costs ($)</label><input id="monthly" type="number" value="1500">
+<label>Months of runway you want covered</label><input id="runway" type="number" value="6">
+<button onclick="WT.guard(calcStartup)">Add it all up</button>
+<div class="card result" id="out" style="display:none"></div>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Startup Cost Calculator</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

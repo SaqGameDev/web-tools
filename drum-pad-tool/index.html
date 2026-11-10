@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drum Pad Tool — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Tap out a rhythm anywhere — kick, snare, hi-hat and clap, in the browser.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Drum Pad Tool</h1><p>Tap out a rhythm anywhere — kick, snare, hi-hat and clap, in the browser.</p></header>
+<main>
+<p class="muted">Problem it fixes: Beat makers want to tap out a rhythm anywhere without a drum machine.</p>
+<p class="uses" id="usesLeft"></p>
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:320px">
+<button onclick="WT.guard(playPad('kick'))">KICK</button>
+<button onclick="WT.guard(playPad('snare'))">SNARE</button>
+<button onclick="WT.guard(playPad('hihat'))">HI-HAT</button>
+<button onclick="WT.guard(playPad('clap'))">CLAP</button></div>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Sound uses your browser — turn the volume up. Tap the pads or use keys 1-4.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Drum Pad Tool</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

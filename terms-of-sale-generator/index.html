@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Sale Generator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Written terms of sale — so the next dispute is settled by the document, not a negotiation.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Terms of Sale Generator</h1><p>Written terms of sale — so the next dispute is settled by the document, not a negotiation.</p></header>
+<main>
+<p class="muted">Problem it fixes: Sellers have no written terms, so every dispute becomes a negotiation.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Business name</label><input id="biz" placeholder="Your business">
+<div class="row"><div><label>Payment</label><select id="pay"><option value="upfront">Full payment upfront</option><option value="delivery">Payment on delivery</option><option value="net14">Net 14 — pay within 14 days</option></select></div>
+<div><label>Delivery time</label><input id="deliv" placeholder="e.g. 3-5 working days"></div></div>
+<label>Returns</label><select id="ret"><option value="30">Returns within 30 days</option><option value="14">Returns within 14 days</option><option value="none">No returns — all sales final</option></select>
+<button onclick="WT.guard(genTerms)">Generate my terms of sale</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="copyBtn" style="display:none" onclick="navigator.clipboard.writeText(document.getElementById('preview').innerText);alert('Copied — paste it on your website.')">Copy text</button>
+<p class="muted">A starting template, not legal advice — check your local consumer law before publishing.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Terms of Sale Generator</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

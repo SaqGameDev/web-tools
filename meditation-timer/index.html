@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meditation Timer — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A clean meditation timer — set minutes, sit down, the bell marks the end.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Meditation Timer</h1><p>A clean meditation timer — set minutes, sit down, the bell marks the end.</p></header>
+<main>
+<p class="muted">Problem it fixes: Meditators need a clean timer with intervals and no sign-up wall.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Minutes</label><input id="mins" type="number" value="10" min="1">
+<button onclick="WT.guard(startMeditation)">Start meditation</button>
+<button class="secondary" onclick="WT.guard(stopMeditation)">Stop</button>
+<div class="card" id="timer" style="display:none"><h2 id="phase">Meditating</h2><h1 id="clock">--</h1><p id="left">--</p></div>
+<p class="muted">The timer counts down on screen. Keep this page open while you sit.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Meditation Timer</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tax Refund Estimator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Will you owe money or get a refund? Estimate it now instead of finding out on tax day.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Tax Refund Estimator</h1><p>Will you owe money or get a refund? Estimate it now instead of finding out on tax day.</p></header>
+<main>
+<p class="muted">Problem it fixes: Workers have no idea whether they will owe money or get a refund until tax day arrives.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Yearly income ($)</label><input id="income" type="number" value="60000">
+<label>Tax already withheld from pay ($)</label><input id="withheld" type="number" value="9000">
+<label>Effective tax rate (%) — your total tax divided by income, as one flat rate</label><input id="rate" type="number" value="15" step="0.1">
+<label>Deductions / credits ($)</label><input id="ded" type="number" value="2000">
+<button onclick="WT.guard(calcTax)">Estimate my refund</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Rough estimate with one flat rate you enter — real tax uses brackets, deductions and your country's rules. Not tax advice.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Tax Refund Estimator</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOA Fee Comparator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Two homes, two HOA fees — which one really costs less every month?">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>HOA Fee Comparator</h1><p>Two homes, two HOA fees — which one really costs less every month?</p></header>
+<main>
+<p class="muted">Problem it fixes: Buyers compare homes by price alone and ignore HOA fees that add hundreds a month.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Home A — mortgage payment ($/mo)</label><input id="ma" type="number" value="1200"></div>
+<div><label>Home A — HOA fee ($/mo)</label><input id="ha" type="number" value="350"></div></div>
+<div class="row"><div><label>Home B — mortgage payment ($/mo)</label><input id="mb" type="number" value="1300"></div>
+<div><label>Home B — HOA fee ($/mo)</label><input id="hb" type="number" value="100"></div></div>
+<button onclick="WT.guard(compareHOA)">Compare the two homes</button>
+<div class="card result" id="out" style="display:none"></div>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock HOA Fee Comparator</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

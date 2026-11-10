@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel Budget Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Flights, stays, food and fun — totalled before the holiday, not after.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Travel Budget Planner</h1><p>Flights, stays, food and fun — totalled before the holiday, not after.</p></header>
+<main>
+<p class="muted">Problem it fixes: Holidays blow the budget because flights, stays, food and fun were never totalled.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Flights</label><input id="flights" type="number" value="500"></div>
+<div><label>Stays</label><input id="stays" type="number" value="800"></div></div>
+<div class="row"><div><label>Food</label><input id="food" type="number" value="300"></div>
+<div><label>Fun & activities</label><input id="fun" type="number" value="200"></div></div>
+<button onclick="WT.guard(calcTravelBudget)">What will the trip cost?</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Add a 10% buffer — trips always cost a little more than planned.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Travel Budget Planner</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

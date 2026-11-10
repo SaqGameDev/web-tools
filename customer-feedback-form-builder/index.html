@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Feedback Form Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A feedback form your customers will actually fill in — and the answers, collected.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Customer Feedback Form Builder</h1><p>A feedback form your customers will actually fill in — and the answers, collected.</p></header>
+<main>
+<p class="muted">Problem it fixes: Businesses never hear why customers leave because asking for feedback takes too much setup.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Your business name</label><input id="biz" placeholder="Your business">
+<label>Ask your customers</label>
+<div id="qs"></div>
+<button onclick="WT.guard(buildForm)">Build my feedback form</button>
+<div id="formWrap" style="display:none">
+<div class="card"><h3 id="formTitle"></h3><label>How was your experience? (1-5)</label><input id="rating" type="number" min="1" max="5" value="5"><label>What should we do better?</label><input id="comment" placeholder="Your feedback"><button onclick="WT.guard(submitFB)">Send feedback</button></div>
+<div class="card result" id="summary" style="display:none"></div>
+</div>
+<p class="muted">Responses are saved in this browser only — a demo of the form, not a hosted survey.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Customer Feedback Form Builder</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

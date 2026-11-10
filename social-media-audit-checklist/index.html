@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Audit Checklist — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Profiles, posts and bios, audited — accounts that stop looking neglected.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Social Media Audit Checklist</h1><p>Profiles, posts and bios, audited — accounts that stop looking neglected.</p></header>
+<main>
+<p class="muted">Problem it fixes: Accounts look neglected because no one ever audited profiles, posts and bios.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Checks done (tick them)</label>
+<div class="checklist"><label><input type="checkbox" class="au"> Profile photo up to date</label><label><input type="checkbox" class="au"> Bio is clear</label><label><input type="checkbox" class="au"> Link works</label><label><input type="checkbox" class="au"> Posted in the last week</label><label><input type="checkbox" class="au"> Old posts cleaned up</label><label><input type="checkbox" class="au"> Highlights up to date</label><label><input type="checkbox" class="au"> Replies answered</label><label><input type="checkbox" class="au"> Branding is consistent</label></div>
+<button onclick="WT.guard(showAudit)">How healthy is my account?</button>
+<div class="card result" id="out" style="display:none"></div>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Social Media Audit Checklist</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

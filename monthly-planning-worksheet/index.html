@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly Planning Worksheet — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="This month, on one page — three goals, key dates, and the one thing that matters.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Monthly Planning Worksheet</h1><p>This month, on one page — three goals, key dates, and the one thing that matters.</p></header>
+<main>
+<p class="muted">Problem it fixes: Months slip by with no plan because goals were set once in January and never revisited.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Month</label><input id="month" type="month" value="2026-12">
+<label>Top 3 goals this month</label>
+<textarea id="goals" rows="3">Launch the shop
+Read 2 books
+Walk 10,000 steps daily</textarea>
+<label>Key dates this month</label>
+<textarea id="dates" rows="3">Dec 5 — invoice due
+Dec 20 — family visit</textarea>
+<button onclick="WT.guard(buildMonth)">Build my month</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">Revisit it on the 1st of every month.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Monthly Planning Worksheet</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

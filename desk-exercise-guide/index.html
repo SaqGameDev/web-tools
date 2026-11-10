@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desk Exercise Guide — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Five minutes of movement between meetings — no gym, no changing clothes.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Desk Exercise Guide</h1><p>Five minutes of movement between meetings — no gym, no changing clothes.</p></header>
+<main>
+<p class="muted">Problem it fixes: Desk workers need simple exercises they can do between meetings without a gym.</p>
+<p class="uses" id="usesLeft"></p>
+<label>How much time do you have?</label><select id="mins"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="2">2 minutes — one quick break</option></select>
+<button onclick="WT.guard(buildDesk)">My desk break</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">All seated or standing at your desk. Stop if anything hurts.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Desk Exercise Guide</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

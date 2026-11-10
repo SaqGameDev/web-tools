@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocabulary Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="New words, reviewed in context — word, meaning, example, remembered.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Vocabulary Builder</h1><p>New words, reviewed in context — word, meaning, example, remembered.</p></header>
+<main>
+<p class="muted">Problem it fixes: Learners forget new words because they never reviewed them in context.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Word</label><input id="word" placeholder="e.g. serene"></div>
+<div><label>Meaning</label><input id="meaning" placeholder="e.g. calm and peaceful"></div></div>
+<label>Example sentence</label><input id="example" placeholder="e.g. The lake was serene at dawn">
+<button class="secondary" onclick="WT.guard(addVocab)">Add word</button>
+<button class="secondary" onclick="WT.guard(clearVocab)">Clear deck</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Review a little every day — a word used is a word kept.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Vocabulary Builder</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

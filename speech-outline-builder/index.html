@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech Outline Builder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A speech that does not ramble — opening, three points, close.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Speech Outline Builder</h1><p>A speech that does not ramble — opening, three points, close.</p></header>
+<main>
+<p class="muted">Problem it fixes: Speakers ramble because a speech was never outlined with a clear opening and close.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Topic</label><input id="topic" placeholder="e.g. Why reading matters"></div>
+<div><label>Audience</label><input id="audience" placeholder="e.g. School assembly"></div></div>
+<label>Opening hook</label><input id="hook" placeholder="e.g. Ask: who read a book this week?">
+<label>Point 1</label><input id="p1" placeholder="e.g. Reading builds focus">
+<label>Point 2</label><input id="p2" placeholder="e.g. Reading builds empathy">
+<label>Point 3</label><input id="p3" placeholder="e.g. Reading is free">
+<label>Closing line</label><input id="close" placeholder="e.g. Pick up a book tonight">
+<button onclick="WT.guard(buildSpeech)">Build my speech outline</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">An outline is a plan, not the speech — practise it aloud in your own words.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Speech Outline Builder</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLC vs Sole Proprietor Comparator — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="LLC or sole proprietor? Answer four questions and see which structure fits your risk.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>LLC vs Sole Proprietor Comparator</h1><p>LLC or sole proprietor? Answer four questions and see which structure fits your risk.</p></header>
+<main>
+<p class="muted">Problem it fixes: New founders pick a business structure blind and risk personal liability.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Yearly business revenue ($)</label><input id="rev" type="number" value="50000">
+<label>Could someone sue you over your work? (injury, damage, big contracts)</label><select id="risk"><option value="low">Low risk — little chance of claims</option><option value="med">Medium risk — possible claims</option><option value="high">High risk — likely claims or big contracts</option></select>
+<label>Do you have employees or partners?</label><select id="team"><option value="no">No — just me</option><option value="yes">Yes</option></select>
+<label>Do you want your personal assets (house, savings) protected from business debts?</label><select id="protect"><option value="yes">Yes</option><option value="no">Not worried</option></select>
+<button onclick="WT.guard(compareStruct)">Compare structures</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">General information only — not legal or tax advice. Rules differ by country and state; talk to a local professional before you register.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock LLC vs Sole Proprietor Comparator</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

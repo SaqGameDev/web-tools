@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotel Comparison Sheet — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Hotels compared on total cost — location and fees included, not just photos.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Hotel Comparison Sheet</h1><p>Hotels compared on total cost — location and fees included, not just photos.</p></header>
+<main>
+<p class="muted">Problem it fixes: Travellers pick a hotel on photos alone and regret the location and hidden fees.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Hotel</label><input id="hotel" placeholder="e.g. Grand Hotel"></div>
+<div><label>Price per night</label><input id="price" type="number" value="100"></div></div>
+<div class="row"><div><label>Nights</label><input id="nights" type="number" value="3"></div>
+<div><label>Extra fees</label><input id="fees" type="number" value="20"></div></div>
+<button class="secondary" onclick="WT.guard(addHotel)">Add hotel</button>
+<button class="secondary" onclick="WT.guard(clearHotels)">Clear all</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">Compare the total, not the nightly rate — fees change the winner.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Hotel Comparison Sheet</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

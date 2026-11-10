@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATM Safety Checklist — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Cash machines, checked — skimming that stops catching you.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>ATM Safety Checklist</h1><p>Cash machines, checked — skimming that stops catching you.</p></header>
+<main>
+<p class="muted">Problem it fixes: People get skimmed at cash machines because warning signs were never checked.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Checks done (tick them)</label>
+<div class="checklist"><label><input type="checkbox" class="atm"> I check the card slot for a skimmer</label><label><input type="checkbox" class="atm"> I check the keypad for a fake overlay</label><label><input type="checkbox" class="atm"> I cover the keypad when entering my PIN</label><label><input type="checkbox" class="atm"> I use ATMs inside banks when I can</label><label><input type="checkbox" class="atm"> I take my card and receipt with me</label><label><input type="checkbox" class="atm"> I check my balance after using an ATM</label></div>
+<button onclick="WT.guard(showAtmSafety)">How safe is my ATM habit?</button>
+<div class="card result" id="out" style="display:none"></div>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock ATM Safety Checklist</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

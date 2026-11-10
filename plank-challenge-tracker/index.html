@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plank Challenge Tracker — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="30 days from 20 seconds to 5 minutes — log every day and watch the hold grow.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Plank Challenge Tracker</h1><p>30 days from 20 seconds to 5 minutes — log every day and watch the hold grow.</p></header>
+<main>
+<p class="muted">Problem it fixes: People quit a 30-day plank challenge because progress is never recorded.</p>
+<p class="uses" id="usesLeft"></p>
+<p class="muted">Day 1 starts at 20 seconds and grows by 10 seconds a day — day 30 is 5 minutes and 10 seconds.</p>
+<label>Today is day</label><input id="day" type="number" value="1" min="1" max="30">
+<label>Seconds held today</label><input id="held" type="number" placeholder="20">
+<button class="secondary" onclick="WT.guard(logPlank)">Log today</button>
+<div class="card result" id="out" style="display:none"></div>
+<button class="secondary" onclick="WT.guard(clearPlank)">Restart challenge</button>
+<p class="muted">Saved in this browser only — nothing is uploaded.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Plank Challenge Tracker</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

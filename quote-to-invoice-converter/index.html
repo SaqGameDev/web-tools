@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote to Invoice Converter — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Accepted quote in, invoice out — same items, no retyping, no errors.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Quote to Invoice Converter</h1><p>Accepted quote in, invoice out — same items, no retyping, no errors.</p></header>
+<main>
+<p class="muted">Problem it fixes: Accepted quotes get retyped as invoices by hand, wasting time and introducing errors.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Quote number</label><input id="quote" placeholder="Q-001"></div>
+<div><label>Client</label><input id="client" placeholder="Client name"></div></div>
+<label>Quoted items — one per line: Item | Qty | Unit price $</label>
+<textarea id="items" rows="3">Website design | 1 | 1500
+Hosting setup | 1 | 100</textarea>
+<label>Payment due in (days)</label><input id="due" type="number" value="14">
+<button onclick="WT.guard(convertQI)">Convert to invoice</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Quote to Invoice Converter</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

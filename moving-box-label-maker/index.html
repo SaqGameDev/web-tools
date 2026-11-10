@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving Box Label Maker — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Big readable labels — every box found, nothing lost.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Moving Box Label Maker</h1><p>Big readable labels — every box found, nothing lost.</p></header>
+<main>
+<p class="muted">Problem it fixes: Moving boxes get lost because labels were scribbled and unreadable.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Box number</label><input id="number" type="number" value="1"></div>
+<div><label>Room</label><input id="room" placeholder="e.g. Kitchen"></div></div>
+<label>Contents</label><input id="contents" placeholder="e.g. Plates, cups, cutlery">
+<button class="secondary" onclick="WT.guard(addLabel)">Make label</button>
+<button class="secondary" onclick="WT.guard(clearLabels)">Clear labels</button>
+<div class="card result" id="out" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<p class="muted">Print big and stick on two sides — the label is read from the truck.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Moving Box Label Maker</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

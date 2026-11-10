@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign Language Alphabet Guide — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Fingerspelling, letter by letter — a simple guide to practise with.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Sign Language Alphabet Guide</h1><p>Fingerspelling, letter by letter — a simple guide to practise with.</p></header>
+<main>
+<p class="muted">Problem it fixes: Beginners want to learn fingerspelling but have no simple guide to practise with.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Letter</label><select id="letter"><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option><option value="I">I</option><option value="J">J</option><option value="K">K</option><option value="L">L</option><option value="M">M</option><option value="N">N</option><option value="O">O</option><option value="P">P</option><option value="Q">Q</option><option value="R">R</option><option value="S">S</option><option value="T">T</option><option value="U">U</option><option value="V">V</option><option value="W">W</option><option value="X">X</option><option value="Y">Y</option><option value="Z">Z</option></select>
+<button onclick="WT.guard(showSign)">Show me the sign</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">American Sign Language fingerspelling — descriptions only; practise with a video for the handshape.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Sign Language Alphabet Guide</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

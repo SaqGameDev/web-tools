@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanksgiving Dinner Planner — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Turkey, sides and guests — timed together, served together.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Thanksgiving Dinner Planner</h1><p>Turkey, sides and guests — timed together, served together.</p></header>
+<main>
+<p class="muted">Problem it fixes: Thanksgiving dinner fails when the turkey time, sides and guests were never timed together.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Turkey weight (lb)</label><input id="weight" type="number" value="12"></div>
+<div><label>Guests</label><input id="guests" type="number" value="10"></div></div>
+<button onclick="WT.guard(calcTurkey)">Plan the turkey</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">A guide, not a rule — check the turkey with a thermometer.</p>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Thanksgiving Dinner Planner</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

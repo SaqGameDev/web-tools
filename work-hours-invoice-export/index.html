@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work Hours Invoice Export — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="A month of shift hours turned into a clean invoice — and a CSV your client can open.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Work Hours Invoice Export</h1><p>A month of shift hours turned into a clean invoice — and a CSV your client can open.</p></header>
+<main>
+<p class="muted">Problem it fixes: Shift workers cannot turn a month of hours into a clean invoice for their client.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>Your name / business</label><input id="biz" value="MR SAQLAIN PRODUCTIONS"></div>
+<div><label>Client</label><input id="client" placeholder="Client name"></div></div>
+<label>Worked hours — one per line: Date | Hours | Rate $/hr | Note</label>
+<textarea id="entries" rows="4">2026-11-02 | 8 | 25 | Day shift
+2026-11-03 | 8 | 25 | Day shift
+2026-11-04 | 6 | 30 | Night shift</textarea>
+<button onclick="WT.guard(buildWHInv)">Build invoice</button>
+<div class="card" id="preview" style="display:none"></div>
+<button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
+<button class="secondary" id="csvBtn" style="display:none" onclick="WT.guard(exportCSV)">Download CSV</button>
+<div class="card noprint"><b>Full access — $10 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $10</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Work Hours Invoice Export</h2>
+<div class="price">$10 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

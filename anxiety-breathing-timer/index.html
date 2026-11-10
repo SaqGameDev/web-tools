@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anxiety Breathing Timer — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Box breathing, guided — 4 seconds in, 4 hold, 4 out, 4 hold. Calm, one breath at a time.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Anxiety Breathing Timer</h1><p>Box breathing, guided — 4 seconds in, 4 hold, 4 out, 4 hold. Calm, one breath at a time.</p></header>
+<main>
+<p class="muted">Problem it fixes: Anxious moments need a guided breathing pace, not a search for an app with an account.</p>
+<p class="uses" id="usesLeft"></p>
+<label>Cycles</label><input id="cycles" type="number" value="4" min="1" max="10">
+<button onclick="WT.guard(startBreath)">Start breathing</button>
+<button class="secondary" onclick="WT.guard(stopBreath)">Stop</button>
+<div class="card" id="timer" style="display:none"><h2 id="phase">Ready</h2><h1 id="clock">--</h1><p id="cyc">Cycle 0 of 0</p></div>
+<p class="muted">Box breathing: in 4, hold 4, out 4, hold 4. If breathing exercises make you feel worse, stop and talk to a clinician.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Anxiety Breathing Timer</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>

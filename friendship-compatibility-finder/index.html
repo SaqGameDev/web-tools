@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friendship Compatibility Finder — One-time purchase web tool | MR SAQLAIN PRODUCTIONS</title>
+<meta name="description" content="Friendship, for fun — a light-hearted check for friends.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Friendship Compatibility Finder</h1><p>Friendship, for fun — a light-hearted check for friends.</p></header>
+<main>
+<p class="muted">Problem it fixes: Friends want a light-hearted compatibility check for fun.</p>
+<p class="uses" id="usesLeft"></p>
+<div class="row"><div><label>First name</label><input id="name1" placeholder="e.g. Ali"></div>
+<div><label>Second name</label><input id="name2" placeholder="e.g. Bilal"></div></div>
+<button onclick="WT.guard(showFriendship)">How good friends are we?</button>
+<div class="card result" id="out" style="display:none"></div>
+<p class="muted">For fun only — a name game, not a real prediction.</p>
+<div class="card noprint"><b>Full access — $5 one-time.</b> No subscription, no account.
+Your data never leaves this browser.<br>
+<button onclick="document.getElementById('paywall').style.display='flex'">Unlock full access — $5</button></div>
+</main>
+<div id="paywall"><div class="box">
+<h2>Unlock Friendship Compatibility Finder</h2>
+<div class="price">$5 <span style="font-size:15px;color:#94a3b8">one-time</span></div>
+<p>Unlimited use, forever. No subscription. No account needed.</p>
+<button onclick="WT_buy()">Buy now — secure checkout (Paddle)</button>
+<p class="muted" id="payNote"></p>
+<p class="muted">Already paid? Enter your Paddle transaction ID to restore on this device:</p>
+<input id="txnId" placeholder="txn_..."><br>
+<button class="secondary" onclick="WT_restore()">Restore access</button><br>
+<button class="secondary" onclick="WT_closePaywall()">Not now</button>
+</div></div>
+<script src="paddle-config.js"></script>
+<script src="app.js"></script>
+</body></html>
