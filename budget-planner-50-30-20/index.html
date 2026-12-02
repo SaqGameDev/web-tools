@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Budget Planner 50-30-20 — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Split your income 50% needs, 30% wants, 20% savings — then track real spending against it.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Budget Planner 50-30-20</h1><p>Split your income 50% needs, 30% wants, 20% savings — then track real spending against it.</p></header>
+<header><div class="header-inner"><h1>Budget Planner 50-30-20</h1><p>Split your income 50% needs, 30% wants, 20% savings — then track real spending against it.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Most budgets fail because they are a spreadsheet nobody opens. This gives instant targets from one income number and tracks spending against them.</p>
+<p class="muted lede">Problem it fixes: Most budgets fail because they are a spreadsheet nobody opens. This gives instant targets from one income number and tracks spending against them.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Monthly income after tax ($)</label><input id="income" type="number" value="3000">
 <button onclick="WT.guard(showTargets)">Show my targets</button>
@@ -18,6 +19,7 @@
 <button class="secondary" onclick="WT.guard(addExp)">Add expense</button>
 <div class="card" id="list"></div></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

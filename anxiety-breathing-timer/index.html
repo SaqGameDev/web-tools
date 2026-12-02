@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Anxiety Breathing Timer — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Box breathing, guided — 4 seconds in, 4 hold, 4 out, 4 hold. Calm, one breath at a time.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Anxiety Breathing Timer</h1><p>Box breathing, guided — 4 seconds in, 4 hold, 4 out, 4 hold. Calm, one breath at a time.</p></header>
+<header><div class="header-inner"><h1>Anxiety Breathing Timer</h1><p>Box breathing, guided — 4 seconds in, 4 hold, 4 out, 4 hold. Calm, one breath at a time.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Anxious moments need a guided breathing pace, not a search for an app with an account.</p>
+<p class="muted lede">Problem it fixes: Anxious moments need a guided breathing pace, not a search for an app with an account.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Cycles</label><input id="cycles" type="number" value="4" min="1" max="10">
 <button onclick="WT.guard(startBreath)">Start breathing</button>
@@ -15,6 +16,7 @@
 <div class="card" id="timer" style="display:none"><h2 id="phase">Ready</h2><h1 id="clock">--</h1><p id="cyc">Cycle 0 of 0</p></div>
 <p class="muted">Box breathing: in 4, hold 4, out 4, hold 4. If breathing exercises make you feel worse, stop and talk to a clinician.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

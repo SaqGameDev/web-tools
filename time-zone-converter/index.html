@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Time Zone Converter — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Time zones, converted right — calls and meetings that stop being missed.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Time Zone Converter</h1><p>Time zones, converted right — calls and meetings that stop being missed.</p></header>
+<header><div class="header-inner"><h1>Time Zone Converter</h1><p>Time zones, converted right — calls and meetings that stop being missed.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Calls and meetings get missed because time zones were converted wrongly.</p>
+<p class="muted lede">Problem it fixes: Calls and meetings get missed because time zones were converted wrongly.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Hour (0–23)</label><input id="hour" type="number" min="0" max="23" value="14"></div>
 <div><label>Target is UTC</label><select id="offset"><option value="5">+5 (Pakistan)</option><option value="-5">-5 (US East)</option><option value="0">0 (London)</option><option value="1">+1 (Berlin)</option><option value="10">+10 (Sydney)</option></select></div></div>
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Converts from UTC to the chosen zone — daylight saving is not included.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

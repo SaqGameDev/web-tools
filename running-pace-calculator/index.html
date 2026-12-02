@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Running Pace Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="What pace hits your target time? Or what time does your pace give you? Both, instantly.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Running Pace Calculator</h1><p>What pace hits your target time? Or what time does your pace give you? Both, instantly.</p></header>
+<header><div class="header-inner"><h1>Running Pace Calculator</h1><p>What pace hits your target time? Or what time does your pace give you? Both, instantly.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Runners cannot plan a race because they do not know what pace hits their target time.</p>
+<p class="muted lede">Problem it fixes: Runners cannot plan a race because they do not know what pace hits their target time.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Distance (km)</label><input id="dist" type="number" value="10" step="any">
 <label>Target time — minutes</label><input id="mins" type="number" value="50" step="any">
@@ -17,6 +18,7 @@
 <button class="secondary" onclick="WT.guard(calcTime)">What time will I finish in?</button>
 <div class="card result" id="out2" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

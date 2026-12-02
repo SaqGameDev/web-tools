@@ -16,6 +16,6 @@ function calcTip(){
   if(bill<=0||ppl<1){alert('Enter a bill and number of people.');return;}
   var tipAmt=bill*tip/100, total=bill+tipAmt, each=total/ppl;
   if(document.getElementById('round').value==='yes') each=Math.ceil(each);
-  document.getElementById('out').innerHTML='Tip: <b>$'+tipAmt.toFixed(2)+'</b><br>Total with tip: <b>$'+total.toFixed(2)+'</b><br>Each of '+ppl+' pays: <b>$'+each.toFixed(2)+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:26px;font-weight:700;margin:4px 0">Each of '+ppl+' pays: $'+each.toFixed(2)+'</p><p>Tip: <b>$'+tipAmt.toFixed(2)+'</b> · Total with tip: <b>$'+total.toFixed(2)+'</b></p>';
   document.getElementById('out').style.display='block';
 }

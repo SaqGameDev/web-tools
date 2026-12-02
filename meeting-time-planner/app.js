@@ -14,7 +14,7 @@ var ZONES={'PKT (Pakistan, UTC+5)':5,'IST (India, UTC+5:30)':5.5,'GST (UAE, UTC+
 (function(){var mz=document.getElementById('myzone');
   mz.innerHTML=Object.keys(ZONES).map(function(z){return '<option'+(z.indexOf('PKT')===0?' selected':'')+'>'+z+'</option>';}).join('');
   document.getElementById('guests').innerHTML=Object.keys(ZONES).map(function(z){
-    return '<label style="display:inline-block;margin-right:14px"><input type="checkbox" class="gz" value="'+z+'" style="width:auto"'+(z.indexOf('GMT')===0||z.indexOf('EST')===0?' checked':'')+'> '+z+'</label>';}).join('');
+    return '<label style="display:inline-block;margin:0 14px 8px 0"><input type="checkbox" class="gz" value="'+z+'" style="width:auto"'+(z.indexOf('GMT')===0||z.indexOf('EST')===0?' checked':'')+'> '+z+'</label>';}).join('');
   var d=new Date(); d.setMinutes(d.getMinutes()-d.getTimezoneOffset());
   document.getElementById('mtime').value=d.toISOString().slice(0,16);})();
 function fmt(date){return date.toLocaleString([], {weekday:'short', hour:'2-digit', minute:'2-digit'});}

@@ -20,6 +20,6 @@ function calcCC(){
   if(r>0 && pay<=bal*r){document.getElementById('out').innerHTML='Payment $'+pay+' does not cover monthly interest ($'+(bal*r).toFixed(2)+') — the balance grows. Raise the payment.';document.getElementById('out').style.display='block';return;}
   var fixed=payoff(bal, r, pay);
   var minPay=Math.max(25, bal*0.02), mins=payoff(bal, r, minPay);
-  document.getElementById('out').innerHTML='With $'+pay+'/mo: <b>'+fixed.months+' months</b>, interest <b>$'+fixed.interest.toFixed(2)+'</b><br>With minimum payments (~$'+minPay.toFixed(0)+'/mo): <b>'+mins.months+' months</b>, interest <b>$'+mins.interest.toFixed(2)+'</b><br><b>You save $'+(mins.interest-fixed.interest).toFixed(2)+' and '+(mins.months-fixed.months)+' months by paying $'+pay+' fixed.</b>';
+  document.getElementById('out').innerHTML='With $'+pay+'/mo: <b>'+fixed.months+' months</b>, interest <b>$'+fixed.interest.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br>With minimum payments (~$'+minPay.toFixed(0)+'/mo): <b>'+mins.months+' months</b>, interest <b>$'+mins.interest.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><p style="font-size:24px;margin:8px 0 0">You save <b>$'+(mins.interest-fixed.interest).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b> and <b>'+(mins.months-fixed.months)+' months</b> by paying $'+pay+' fixed.</p>';
   document.getElementById('out').style.display='block';
 }

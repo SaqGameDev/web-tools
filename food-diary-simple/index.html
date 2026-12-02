@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Food Diary (Simple) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Write down what you eat and how you feel — the pattern shows itself.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Food Diary (Simple)</h1><p>Write down what you eat and how you feel — the pattern shows itself.</p></header>
+<header><div class="header-inner"><h1>Food Diary (Simple)</h1><p>Write down what you eat and how you feel — the pattern shows itself.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: People who want to eat better cannot see their real eating patterns without writing them down.</p>
+<p class="muted lede">Problem it fixes: People who want to eat better cannot see their real eating patterns without writing them down.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>When</label><input id="when" type="time" value="12:00"></div>
 <div><label>What did you eat?</label><input id="what" placeholder="e.g. Rice, chicken, salad"></div></div>
@@ -17,6 +18,7 @@
 <button class="secondary" onclick="WT.guard(clearDiary)">Clear diary</button>
 <p class="muted">Saved in this browser only — nothing is uploaded.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

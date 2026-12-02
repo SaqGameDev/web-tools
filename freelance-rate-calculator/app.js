@@ -16,6 +16,6 @@ function calcRate(){
   var tb=(+document.getElementById('taxb').value||0)/100;
   if(!hrs||!wks){alert('Enter billable hours and working weeks.');return;}
   var need=(sal+exp)*(1+tb), billable=hrs*wks, hourly=need/billable;
-  document.getElementById('out').innerHTML='Charge at least: <b>$'+hourly.toFixed(2)+'/hour</b><br>Day rate (8h): <b>$'+(hourly*8).toFixed(2)+'</b><br>Weekly (at '+hrs+' billable h): <b>$'+(hourly*hrs).toFixed(2)+'</b><br><br><span class="muted">That covers $'+sal.toLocaleString()+' income + $'+exp.toLocaleString()+' expenses + '+(tb*100)+'% tax/buffer, across '+billable+' billable hours.</span>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Charge at least: <b>$'+hourly.toFixed(2)+'/hour</b></p>Day rate (8h): <b>$'+(hourly*8).toFixed(2)+'</b><br>Weekly (at '+hrs+' billable h): <b>$'+(hourly*hrs).toFixed(2)+'</b><br><br><span class="muted">That covers $'+sal.toLocaleString()+' income + $'+exp.toLocaleString()+' expenses + '+(tb*100)+'% tax/buffer, across '+billable+' billable hours.</span>';
   document.getElementById('out').style.display='block';
 }

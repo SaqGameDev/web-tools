@@ -16,7 +16,7 @@ function calcCI(){
   if(t<=0){alert('Enter a number of years.');return;}
   var n=12, f=Math.pow(1+r/n, n*t), fv=P*f + (r>0 ? PMT*(f-1)/(r/n) : PMT*n*t);
   var paid=P+PMT*n*t;
-  var rows=''; for(var y=1;y<=Math.min(t,10);y++){var fy=Math.pow(1+r/n,n*y);var v=P*fy+(r>0?PMT*(fy-1)/(r/n):PMT*n*y);rows+='<tr><td>Year '+y+'</td><td>$'+v.toFixed(0)+'</td></tr>';}
-  document.getElementById('out').innerHTML='Future value: <b>$'+fv.toFixed(2)+'</b><br>You put in: $'+paid.toFixed(2)+'<br>Interest earned: <b>$'+(fv-paid).toFixed(2)+'</b><br><br><table><tr><th></th><th>Balance</th></tr>'+rows+'</table>'+(t>10?'<p class="muted">First 10 years shown.</p>':'');
+  var rows=''; for(var y=1;y<=Math.min(t,10);y++){var fy=Math.pow(1+r/n,n*y);var v=P*fy+(r>0?PMT*(fy-1)/(r/n):PMT*n*y);rows+='<tr><td>Year '+y+'</td><td>$'+v.toLocaleString('en-US',{maximumFractionDigits:0})+'</td></tr>';}
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Future value: <b>$'+fv.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>You put in: $'+paid.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'<br>Interest earned: <b>$'+(fv-paid).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br><br><table><tr><th>Year</th><th>Balance</th></tr>'+rows+'</table>'+(t>10?'<p class="muted">First 10 years shown.</p>':'');
   document.getElementById('out').style.display='block';
 }

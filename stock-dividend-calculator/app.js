@@ -17,6 +17,6 @@ function calcDiv(){
   if(sh<=0||dv<0){alert('Enter shares and dividend per share.');return;}
   var invested=sh*pr, yearly=sh*dv, yld=invested>0?yearly/invested*100:0;
   var total=0; for(var y=0;y<yrs;y++){total+=sh*dv*Math.pow(1+gr,y);}
-  document.getElementById('out').innerHTML='Invested: <b>$'+invested.toLocaleString()+'</b><br>Dividend yield: <b>'+yld.toFixed(2)+'%</b><br>Income per year now: <b>$'+yearly.toFixed(2)+'</b> ($'+(yearly/4).toFixed(2)+'/quarter, $'+(yearly/12).toFixed(2)+'/month)<br>Over '+yrs+' years at '+((gr*100).toFixed(1))+'% growth: <b>$'+total.toFixed(2)+' total dividends</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:26px;font-weight:700;margin:4px 0">Income per year: $'+yearly.toFixed(2)+'</p><p>Invested: <b>$'+invested.toLocaleString()+'</b> · Dividend yield: <b>'+yld.toFixed(2)+'%</b><br>That is $'+(yearly/4).toFixed(2)+' per quarter, $'+(yearly/12).toFixed(2)+' per month.<br>Over '+yrs+' years at '+((gr*100).toFixed(1))+'% growth: <b>$'+total.toFixed(2)+' total dividends</b></p>';
   document.getElementById('out').style.display='block';
 }

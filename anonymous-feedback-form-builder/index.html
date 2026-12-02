@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Anonymous Feedback Form Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Honest feedback, heard — teams that finally know the truth.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Anonymous Feedback Form Builder</h1><p>Honest feedback, heard — teams that finally know the truth.</p></header>
+<header><div class="header-inner"><h1>Anonymous Feedback Form Builder</h1><p>Honest feedback, heard — teams that finally know the truth.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Teams never hear honest feedback because there is no anonymous way to give it.</p>
+<p class="muted lede">Problem it fixes: Teams never hear honest feedback because there is no anonymous way to give it.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Feedback question</label><input id="question" placeholder="e.g. How can we improve?">
 <button onclick="WT.guard(buildFeedbackForm)">Build my form</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Copy the form text and paste it into your own form tool — no names are collected.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

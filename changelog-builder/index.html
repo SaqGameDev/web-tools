@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Changelog Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Releases, written up — users who actually know what changed.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Changelog Builder</h1><p>Releases, written up — users who actually know what changed.</p></header>
+<header><div class="header-inner"><h1>Changelog Builder</h1><p>Releases, written up — users who actually know what changed.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Users do not know what changed because releases were never written up.</p>
+<p class="muted lede">Problem it fixes: Users do not know what changed because releases were never written up.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Version</label><input id="version" placeholder="e.g. 1.2.0"></div>
 <div><label>Date</label><input id="date" type="date" value="2026-11-08"></div></div>
@@ -15,6 +16,7 @@
 <button onclick="WT.guard(buildChangelogUI)">Build my changelog</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

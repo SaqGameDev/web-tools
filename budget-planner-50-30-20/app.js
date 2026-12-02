@@ -28,7 +28,7 @@ function renderList(){
   var inc=+document.getElementById('income').value||0;
   var tot={Needs:0,Wants:0,Savings:0}; exps.forEach(function(e){tot[e.c]+=e.a;});
   var tgt={Needs:inc*0.5,Wants:inc*0.3,Savings:inc*0.2};
-  document.getElementById('list').innerHTML=exps.map(function(e){return '<p>'+e.n+' — $'+e.a+' ('+e.c+')</p>';}).join('')
+  document.getElementById('list').innerHTML=(exps.length?'<h3>Your spending</h3>':'')+exps.map(function(e){return '<p>'+e.n+' — $'+e.a+' ('+e.c+')</p>';}).join('')
     +'<hr><p>Needs: $'+tot.Needs+' / $'+tgt.Needs.toFixed(0)+(tot.Needs>tgt.Needs?' — <b>over target</b>':' — on track')+'</p>'
     +'<p>Wants: $'+tot.Wants+' / $'+tgt.Wants.toFixed(0)+(tot.Wants>tgt.Wants?' — <b>over target</b>':' — on track')+'</p>'
     +'<p>Savings: $'+tot.Savings+' / $'+tgt.Savings.toFixed(0)+'</p>'

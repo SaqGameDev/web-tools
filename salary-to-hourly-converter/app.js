@@ -15,6 +15,6 @@ function convS2H(){
   var wks=+document.getElementById('weeks').value||0;
   if(sal<=0||hrs<=0||wks<=0){alert('Enter salary, hours and weeks.');return;}
   var hourly=sal/(hrs*wks);
-  document.getElementById('out').innerHTML='$'+sal.toLocaleString()+'/year = <b>$'+hourly.toFixed(2)+'/hour</b><br>Per day (8h): <b>$'+(hourly*8).toFixed(2)+'</b><br>Per minute: <b>$'+(hourly/60).toFixed(2)+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">$'+sal.toLocaleString()+'/year = <b>$'+hourly.toFixed(2)+'/hour</b></p>Per day (8h): <b>$'+(hourly*8).toFixed(2)+'</b><br>Per minute: <b>$'+(hourly/60).toFixed(2)+'</b>';
   document.getElementById('out').style.display='block';
 }

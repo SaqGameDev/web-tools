@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Guitar Tuner Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="In tune, string by string — hear the note, match it, play.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Guitar Tuner Tool</h1><p>In tune, string by string — hear the note, match it, play.</p></header>
+<header><div class="header-inner"><h1>Guitar Tuner Tool</h1><p>In tune, string by string — hear the note, match it, play.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Guitars go out of tune mid-practice and there is no tuner nearby.</p>
+<p class="muted lede">Problem it fixes: Guitars go out of tune mid-practice and there is no tuner nearby.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>String</label><select id="string"><option value="E2">6th — E2 (82.41 Hz)</option><option value="A2">5th — A2 (110.00 Hz)</option><option value="D3">4th — D3 (146.83 Hz)</option><option value="G3">3rd — G3 (196.00 Hz)</option><option value="B3">2nd — B3 (246.94 Hz)</option><option value="E4">1st — E4 (329.63 Hz)</option></select>
 <button onclick="WT.guard(playString)">Play the note</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Listen and match your string to the note. This plays the target pitch — it does not listen to your guitar.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

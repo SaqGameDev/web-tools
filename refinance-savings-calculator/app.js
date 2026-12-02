@@ -21,6 +21,6 @@ function calcRefi(){
   var saveMo=mOld-mNew, breakEven=saveMo>0?costs/saveMo:Infinity;
   var totOld=mOld*cn, totNew=mNew*nn+costs;
   document.getElementById('out').innerHTML='Current payment: <b>$'+mOld.toFixed(2)+'/mo</b> — total remaining <b>$'+totOld.toFixed(0)+'</b><br>New payment: <b>$'+mNew.toFixed(2)+'/mo</b> — total with costs <b>$'+totNew.toFixed(0)+'</b><br>Monthly saving: <b>$'+saveMo.toFixed(2)+'</b><br>'
-    +(saveMo>0?('Break-even on closing costs: <b>'+breakEven.toFixed(1)+' months</b><br>'+(totNew<totOld?'<b>Refinancing saves $'+(totOld-totNew).toFixed(0)+' overall.</b>':'<b>Lower payment, but you pay $'+(totNew-totOld).toFixed(0)+' MORE overall</b> — the longer term restarts the interest clock.')):'<b>The new payment is higher — refinancing does not help at this rate.</b>');
+    +(saveMo>0?('Break-even on closing costs: <b>'+breakEven.toFixed(1)+' months</b><br>'+(totNew<totOld?'<p style="font-size:20px;margin:12px 0 0"><b>Refinancing saves $'+(totOld-totNew).toFixed(0)+' overall.</b></p>':'<p style="font-size:20px;margin:12px 0 0"><b>Lower payment, but you pay $'+(totNew-totOld).toFixed(0)+' MORE overall</b> — the longer term restarts the interest clock.</p>')):'<p style="font-size:20px;margin:12px 0 0"><b>The new payment is higher — refinancing does not help at this rate.</b></p>');
   document.getElementById('out').style.display='block';
 }

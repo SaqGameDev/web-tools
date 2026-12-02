@@ -18,7 +18,7 @@ function addSub(){var n=document.getElementById('sname').value.trim(), c=+docume
 function renderSubs(){
   var total=subs.reduce(function(s,x){return s+x.c;},0);
   var waste=subs.filter(function(x){return x.u==='no';}).reduce(function(s,x){return s+x.c;},0);
-  document.getElementById('out').innerHTML='<h3>You pay <b>$'+total.toFixed(2)+'/month ($'+(total*12).toFixed(2)+'/year)</b></h3>'
-    +subs.map(function(x){return '<p>'+x.n+' — $'+x.c+'/mo'+(x.u==='no'?' — <b>NOT USED — cancel to save $'+(x.c*12).toFixed(2)+'/yr</b>':'')+'</p>';}).join('')
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:4px 0">You pay $'+total.toFixed(2)+'/month</p><p>That is $'+(total*12).toFixed(2)+' per year.</p>'
+    +subs.map(function(x){return '<p>'+x.n+' — $'+x.c.toFixed(2)+'/mo'+(x.u==='no'?' — <b>NOT USED — cancel to save $'+(x.c*12).toFixed(2)+'/yr</b>':'')+'</p>';}).join('')
     +'<p><b>Cancelling unused ones saves $'+waste.toFixed(2)+'/mo ($'+(waste*12).toFixed(2)+'/yr).</b></p>';
   document.getElementById('out').style.display='block';}

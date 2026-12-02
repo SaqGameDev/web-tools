@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Currency Tip Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Tips, worked out — abroad, without over- or under-tipping.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Currency Tip Calculator</h1><p>Tips, worked out — abroad, without over- or under-tipping.</p></header>
+<header><div class="header-inner"><h1>Currency Tip Calculator</h1><p>Tips, worked out — abroad, without over- or under-tipping.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Travellers overtip or undertip abroad because the currency and custom were unclear.</p>
+<p class="muted lede">Problem it fixes: Travellers overtip or undertip abroad because the currency and custom were unclear.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Bill amount</label><input id="bill" type="number" value="100"></div>
 <div><label>Tip %</label><input id="pct" type="number" value="15"></div></div>
 <button onclick="WT.guard(showTip)">Work out the tip</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

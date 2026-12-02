@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Loan Payoff Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Enter any loan and see exactly when it is gone — and what it really costs you.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Loan Payoff Planner</h1><p>Enter any loan and see exactly when it is gone — and what it really costs you.</p></header>
+<header><div class="header-inner"><h1>Loan Payoff Planner</h1><p>Enter any loan and see exactly when it is gone — and what it really costs you.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Borrowers have no clear plan for which loan to attack first or when they will be debt free.</p>
+<p class="muted lede">Problem it fixes: Borrowers have no clear plan for which loan to attack first or when they will be debt free.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Loan balance ($)</label><input id="bal" type="number" value="15000"></div>
 <div><label>Annual interest rate (%)</label><input id="rate" type="number" value="9" step="0.1"></div></div>
@@ -15,6 +16,7 @@
 <button onclick="WT.guard(calcPayoff)">Plan my payoff</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Piano Keyboard Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Try piano notes before buying a keyboard — click a key, hear the note.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Piano Keyboard Tool</h1><p>Try piano notes before buying a keyboard — click a key, hear the note.</p></header>
+<header><div class="header-inner"><h1>Piano Keyboard Tool</h1><p>Try piano notes before buying a keyboard — click a key, hear the note.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Beginners want to try piano notes before buying a keyboard.</p>
+<p class="muted lede">Problem it fixes: Beginners want to try piano notes before buying a keyboard.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Note</label><select id="note"><option value="C4">C4 (Middle C)</option><option value="D4">D4</option><option value="E4">E4</option><option value="F4">F4</option><option value="G4">G4</option><option value="A4">A4 (440 Hz)</option><option value="B4">B4</option><option value="C5">C5</option></select>
 <button onclick="WT.guard(playNote)">Play the note</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Equal temperament, A4 = 440 Hz — the standard concert pitch.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Inventory Value Tracker — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="How much cash is sitting on your shelves as unsold stock? Add it up in seconds.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Inventory Value Tracker</h1><p>How much cash is sitting on your shelves as unsold stock? Add it up in seconds.</p></header>
+<header><div class="header-inner"><h1>Inventory Value Tracker</h1><p>How much cash is sitting on your shelves as unsold stock? Add it up in seconds.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Shop owners do not know how much cash is sitting on their shelves as unsold stock.</p>
+<p class="muted lede">Problem it fixes: Shop owners do not know how much cash is sitting on their shelves as unsold stock.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Stock items — one per line: Item | Qty on hand | Unit cost $</label>
 <textarea id="items" rows="4">T-shirts | 100 | 5
@@ -16,6 +17,7 @@ Caps | 200 | 3</textarea>
 <button onclick="WT.guard(calcInv)">Value my stock</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

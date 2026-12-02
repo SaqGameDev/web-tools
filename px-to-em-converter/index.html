@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>PX to EM Converter — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Pixels to em — typography that scales properly.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>PX to EM Converter</h1><p>Pixels to em — typography that scales properly.</p></header>
+<header><div class="header-inner"><h1>PX to EM Converter</h1><p>Pixels to em — typography that scales properly.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Typography scales badly because pixel sizes were never converted to em units.</p>
+<p class="muted lede">Problem it fixes: Typography scales badly because pixel sizes were never converted to em units.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Pixels</label><input id="px" type="number" value="24"></div>
 <div><label>Parent font size (px)</label><input id="base" type="number" value="16"></div></div>
 <button onclick="WT.guard(convertPxEm)">Convert to em</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

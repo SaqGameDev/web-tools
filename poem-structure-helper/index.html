@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Poem Structure Helper — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A poem with a form to follow — haiku, limerick, sonnet, or free verse, with a syllable check.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Poem Structure Helper</h1><p>A poem with a form to follow — haiku, limerick, sonnet, or free verse, with a syllable check.</p></header>
+<header><div class="header-inner"><h1>Poem Structure Helper</h1><p>A poem with a form to follow — haiku, limerick, sonnet, or free verse, with a syllable check.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Beginner poets cannot finish a poem without a form to follow.</p>
+<p class="muted lede">Problem it fixes: Beginner poets cannot finish a poem without a form to follow.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Poem form</label><select id="form"><option value="haiku">Haiku (5-7-5)</option><option value="limerick">Limerick (AABBA)</option><option value="sonnet">Sonnet (14 lines)</option><option value="free">Free verse</option></select>
 <label>Your line</label><input id="line" placeholder="e.g. The moon rises over the sea">
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Syllable counts are estimates — English is full of exceptions.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

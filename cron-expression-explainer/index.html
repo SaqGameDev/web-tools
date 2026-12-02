@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Cron Expression Explainer — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Cron, in plain English — scheduled jobs that stop failing silently.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Cron Expression Explainer</h1><p>Cron, in plain English — scheduled jobs that stop failing silently.</p></header>
+<header><div class="header-inner"><h1>Cron Expression Explainer</h1><p>Cron, in plain English — scheduled jobs that stop failing silently.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Scheduled jobs fail because cron expressions were written wrong and never explained.</p>
+<p class="muted lede">Problem it fixes: Scheduled jobs fail because cron expressions were written wrong and never explained.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Cron expression (minute hour day month weekday)</label><input id="cron" placeholder="e.g. 0 9 * * MON">
 <button onclick="WT.guard(explainCronUI)">Explain it</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Standard 5-field cron. Names like MON and JAN are accepted.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

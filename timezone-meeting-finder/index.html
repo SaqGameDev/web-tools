@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Timezone Meeting Finder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="One meeting time, every timezone — nobody joins at 3am again.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Timezone Meeting Finder</h1><p>One meeting time, every timezone — nobody joins at 3am again.</p></header>
+<header><div class="header-inner"><h1>Timezone Meeting Finder</h1><p>One meeting time, every timezone — nobody joins at 3am again.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Global teams pick meeting times that force someone to join at 3am.</p>
+<p class="muted lede">Problem it fixes: Global teams pick meeting times that force someone to join at 3am.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Meeting time (your time)</label><input id="time" type="time" value="15:00">
 <label>Your UTC offset</label><input id="mine" type="number" value="5" step="any">
@@ -16,6 +17,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Offsets are in hours from UTC. Pakistan is UTC+5, New York is UTC−5 in winter.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

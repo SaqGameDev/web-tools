@@ -15,6 +15,6 @@ function calcCar(){
   var r=(+document.getElementById('rate').value||0)/100/12, n=(+document.getElementById('years').value||0)*12;
   if(P<=0||r<=0||n<=0){alert('Enter a price, rate and term.');return;}
   var m=P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
-  document.getElementById('out').innerHTML='Monthly payment: <b>$'+m.toFixed(2)+'</b><br>Total paid: <b>$'+(m*n).toFixed(2)+'</b><br>Total interest: <b>$'+(m*n-P).toFixed(2)+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:26px;font-weight:700;margin:4px 0">Monthly payment: $'+m.toFixed(2)+'</p><p>Total paid: <b>$'+(m*n).toFixed(2)+'</b><br>Total interest: <b>$'+(m*n-P).toFixed(2)+'</b></p>';
   document.getElementById('out').style.display='block';
 }

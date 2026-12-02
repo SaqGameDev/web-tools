@@ -18,8 +18,8 @@ function addPay(){var s=document.getElementById('src').value.trim(), a=+document
 function clearPay(){if(confirm('Delete all logged payments?')){localStorage.removeItem('wt_sidehustle'); renderSH();}}
 function renderSH(){var p=SH(), total=p.reduce(function(s,x){return s+x.a;},0), bySrc={};
   p.forEach(function(x){bySrc[x.s]=(bySrc[x.s]||0)+x.a;});
-  document.getElementById('out').innerHTML='<h3>Total earned: <b>$'+total.toFixed(2)+'</b> across '+p.length+' payments</h3>'
-    +Object.keys(bySrc).map(function(s){return '<p>'+s+': $'+bySrc[s].toFixed(2)+'</p>';}).join('')
-    +'<hr>'+p.map(function(x){return '<p>'+x.d+' — '+x.s+' — $'+x.a+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Total earned: <b>$'+Number(total.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p><p>Across '+p.length+' payments</p>'
+    +Object.keys(bySrc).map(function(s){return '<p>'+s+': $'+Number(bySrc[s].toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</p>';}).join('')
+    +(p.length?'<hr>'+p.map(function(x){return '<p>'+x.d+' — '+x.s+' — $'+x.a.toLocaleString()+'</p>';}).join(''):'');
   document.getElementById('out').style.display='block';}
 renderSH();

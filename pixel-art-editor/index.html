@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Pixel Art Editor — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Draw pixel art in the browser — pick a colour, click the squares.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Pixel Art Editor</h1><p>Draw pixel art in the browser — pick a colour, click the squares.</p></header>
+<header><div class="header-inner"><h1>Pixel Art Editor</h1><p>Draw pixel art in the browser — pick a colour, click the squares.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Beginners want to draw pixel art without installing a game art program.</p>
+<p class="muted lede">Problem it fixes: Beginners want to draw pixel art without installing a game art program.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Grid size</label><select id="size"><option value="8">8 x 8</option><option value="16">16 x 16</option><option value="32">32 x 32</option></select>
 <div><label>Colour</label><input id="color" type="color" value="#ff5733"></div></div>
@@ -16,6 +17,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Click a square to paint it, click again to erase. Saved in this browser only.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

@@ -20,8 +20,8 @@ function clearExp(){if(confirm('Delete all logged expenses?')){localStorage.remo
 function renderExp(){var e=EX(), tot={};
   e.forEach(function(x){tot[x.c]=(tot[x.c]||0)+x.a;});
   var sum=e.reduce(function(s,x){return s+x.a;},0);
-  document.getElementById('list').innerHTML='<h3>Total spent: <b>$'+sum.toFixed(2)+'</b></h3>'
+  document.getElementById('list').innerHTML='<p style="font-size:26px;font-weight:700;margin:4px 0">Total spent: $'+sum.toFixed(2)+'</p>'
     +Object.keys(tot).map(function(c){return '<p>'+c+': $'+tot[c].toFixed(2)+'</p>';}).join('')
-    +'<hr>'+e.map(function(x){return '<p>'+x.d+' — '+x.n+' — $'+x.a+' ('+x.c+')</p>';}).join('');
+    +'<hr>'+e.map(function(x){return '<p>'+x.d+' — '+x.n+' — $'+x.a.toFixed(2)+' ('+x.c+')</p>';}).join('');
   document.getElementById('list').style.display='block';}
 renderExp();

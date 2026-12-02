@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Color Blind Simulator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="See your colours as colour-blind users do — protanopia, deuteranopia, tritanopia.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Color Blind Simulator</h1><p>See your colours as colour-blind users do — protanopia, deuteranopia, tritanopia.</p></header>
+<header><div class="header-inner"><h1>Color Blind Simulator</h1><p>See your colours as colour-blind users do — protanopia, deuteranopia, tritanopia.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Designers ship charts and buttons that colour-blind users cannot read.</p>
+<p class="muted lede">Problem it fixes: Designers ship charts and buttons that colour-blind users cannot read.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Pick a colour</label><input id="color" type="color" value="#ff0000">
 <label>Colour blindness type</label><select id="type"><option value="protanopia">Protanopia (no red)</option><option value="deuteranopia">Deuteranopia (no green)</option><option value="tritanopia">Tritanopia (no blue)</option></select>
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Simulation uses the Machado matrices — an approximation, not a diagnosis.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

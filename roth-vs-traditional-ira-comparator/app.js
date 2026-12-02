@@ -19,6 +19,6 @@ function calcIRA(){
   var trad=C*f*(1-tr);            // pre-tax in, taxed on withdrawal
   var roth=C*(1-tn)*f;            // taxed now, tax-free growth
   var win=trad>roth?'Traditional':'Roth';
-  document.getElementById('out').innerHTML='Traditional (taxed at withdrawal): <b>$'+trad.toFixed(0)+'</b> after tax<br>Roth (taxed now): <b>$'+roth.toFixed(0)+'</b> after tax<br><b>'+win+' wins by $'+Math.abs(trad-roth).toFixed(0)+'.</b><br><span class="muted">Rule of thumb: if your tax rate will be lower in retirement, Traditional usually wins; if higher, Roth usually wins.</span>';
+  document.getElementById('out').innerHTML='Traditional (taxed at withdrawal): <b>$'+trad.toLocaleString('en-US',{maximumFractionDigits:0})+'</b> after tax<br>Roth (taxed now): <b>$'+roth.toLocaleString('en-US',{maximumFractionDigits:0})+'</b> after tax<p style="font-size:24px;margin:8px 0 0"><b>'+win+' wins by $'+Math.abs(trad-roth).toLocaleString('en-US',{maximumFractionDigits:0})+'.</b></p><span class="muted">Rule of thumb: if your tax rate will be lower in retirement, Traditional usually wins; if higher, Roth usually wins.</span>';
   document.getElementById('out').style.display='block';
 }

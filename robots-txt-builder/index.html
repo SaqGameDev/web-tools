@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Robots Txt Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Robots.txt, written right — search engines blocked only where you mean it.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Robots Txt Builder</h1><p>Robots.txt, written right — search engines blocked only where you mean it.</p></header>
+<header><div class="header-inner"><h1>Robots Txt Builder</h1><p>Robots.txt, written right — search engines blocked only where you mean it.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Sites block search engines by accident because robots.txt was written wrong.</p>
+<p class="muted lede">Problem it fixes: Sites block search engines by accident because robots.txt was written wrong.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Paths to block (one per line)</label><textarea id="paths" rows="3" placeholder="/admin&#10;/private"></textarea>
 <label>Sitemap URL</label><input id="sitemap" placeholder="e.g. https://xplay.example/sitemap.xml">
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" id="copyBtn" style="display:none" onclick="navigator.clipboard.writeText(document.getElementById('out').innerText)">Copy robots.txt</button>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

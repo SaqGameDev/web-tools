@@ -1,21 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Secure Password Generator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Strong random passwords made on your device — nothing is sent anywhere.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Secure Password Generator</h1><p>Strong random passwords made on your device — nothing is sent anywhere.</p></header>
+<header><div class="header-inner"><h1>Secure Password Generator</h1><p>Strong random passwords made on your device — nothing is sent anywhere.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Weak reused passwords get accounts stolen. This creates a strong unique password locally, with a strength rating, in one click.</p>
+<p class="muted lede">Problem it fixes: Weak reused passwords get accounts stolen. This creates a strong unique password locally, with a strength rating, in one click.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
-<label>Length: <span id="lenV">16</span></label><input id="plen" type="range" min="8" max="64" value="16" oninput="document.getElementById('lenV').textContent=this.value">
+<label>Length: <span id="lenV">16</span> characters (8–64)</label><input id="plen" type="range" min="8" max="64" value="16" oninput="document.getElementById('lenV').textContent=this.value">
 <div class="row"><div><label><input type="checkbox" id="upper" checked style="width:auto"> Uppercase</label><label><input type="checkbox" id="digits" checked style="width:auto"> Numbers</label></div>
 <div><label><input type="checkbox" id="syms" checked style="width:auto"> Symbols</label><label><input type="checkbox" id="lower" checked style="width:auto"> Lowercase</label></div></div>
 <button onclick="WT.guard(genPw)">Generate password</button>
-<div class="card result" id="out" style="display:none"><div id="pw" style="word-break:break-all;font-size:20px"></div><div id="str" class="muted"></div>
+<div class="card result" id="out" style="display:none"><div id="pw" style="word-break:break-all;font-size:20px;font-family:monospace"></div><div id="str" class="muted"></div>
 <button class="secondary" onclick="navigator.clipboard.writeText(document.getElementById('pw').textContent);alert('Copied.')">Copy</button></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

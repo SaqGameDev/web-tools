@@ -16,6 +16,6 @@ function calcVac(){
   if(cost<=0||months<=0){alert('Enter a trip cost and months.');return;}
   var left=Math.max(0,cost-saved), monthly=left/months;
   var date=new Date(); date.setMonth(date.getMonth()+months);
-  document.getElementById('out').innerHTML='Still to save: <b>$'+left.toLocaleString()+'</b><br>Save <b>$'+monthly.toFixed(2)+'/month</b> ($'+(monthly/4.33).toFixed(2)+'/week) to travel by <b>'+date.toLocaleDateString([], {month:'long', year:'numeric'})+'</b> — debt-free.';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Save <b>$'+Number(monthly.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'/month</b> ($'+Number((monthly/4.33).toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'/week)</p>Still to save: <b>$'+left.toLocaleString()+'</b><br>That gets you travelling by <b>'+date.toLocaleDateString([], {month:'long', year:'numeric'})+'</b> — debt-free.';
   document.getElementById('out').style.display='block';
 }

@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>World Clock Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Call times, found — families across countries, finally together.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>World Clock Planner</h1><p>Call times, found — families across countries, finally together.</p></header>
+<header><div class="header-inner"><h1>World Clock Planner</h1><p>Call times, found — families across countries, finally together.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Families across countries cannot find a call time that suits everyone.</p>
+<p class="muted lede">Problem it fixes: Families across countries cannot find a call time that suits everyone.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Your time (UTC hour, 0–23)</label><input id="hour" type="number" min="0" max="23" value="14">
 <button onclick="WT.guard(showWorldClock)">Show the time everywhere</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Standard offsets only — daylight saving is not included.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

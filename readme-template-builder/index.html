@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Readme Template Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Readmes that stop looking abandoned — written in a minute.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Readme Template Builder</h1><p>Readmes that stop looking abandoned — written in a minute.</p></header>
+<header><div class="header-inner"><h1>Readme Template Builder</h1><p>Readmes that stop looking abandoned — written in a minute.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Projects look abandoned because the readme was never written.</p>
+<p class="muted lede">Problem it fixes: Projects look abandoned because the readme was never written.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Project name</label><input id="name" placeholder="e.g. XPlay"></div>
 <div><label>One-line description</label><input id="desc" placeholder="e.g. The gaming storefront for everyone"></div></div>
 <button onclick="WT.guard(buildReadmeUI)">Build my README</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

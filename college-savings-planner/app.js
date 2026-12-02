@@ -20,6 +20,6 @@ function calcCollege(){
   var grown=saved*Math.pow(1+r,yrs);
   var need=Math.max(0,total-grown);
   var n=12, f=Math.pow(1+r/n,n*yrs), monthly=r>0 ? need/((f-1)/(r/n)) : need/(n*yrs);
-  document.getElementById('out').innerHTML='Cost when college starts: <b>$'+futureYearCost.toFixed(0)+'/year</b><br>Total for '+cy+' years: <b>$'+total.toFixed(0)+'</b><br>Your savings grow to: $'+grown.toFixed(0)+'<br>Still to fund: <b>$'+need.toFixed(0)+'</b><br>Save <b>$'+monthly.toFixed(2)+'/month</b> from now.';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Save <b>$'+Number(monthly.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'/month</b> from now</p>Cost when college starts: <b>$'+Number(futureYearCost.toFixed(0)).toLocaleString()+'/year</b><br>Total for '+cy+' years: <b>$'+Number(total.toFixed(0)).toLocaleString()+'</b><br>Your savings grow to: <b>$'+Number(grown.toFixed(0)).toLocaleString()+'</b><br>Still to fund: <b>$'+Number(need.toFixed(0)).toLocaleString()+'</b>';
   document.getElementById('out').style.display='block';
 }

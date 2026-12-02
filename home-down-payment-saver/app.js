@@ -16,6 +16,6 @@ function calcDP(){
   if(price<=0||months<=0){alert('Enter a home price and months.');return;}
   var target=price*pct, left=Math.max(0,target-saved), monthly=left/months;
   var date=new Date(); date.setMonth(date.getMonth()+months);
-  document.getElementById('out').innerHTML='Deposit target ('+((pct*100).toFixed(0))+'%): <b>$'+target.toLocaleString()+'</b><br>Still to save: <b>$'+left.toLocaleString()+'</b><br>Save <b>$'+monthly.toFixed(2)+'/month</b> ($'+(monthly/4.33).toFixed(2)+'/week) to buy by <b>'+date.toLocaleDateString([], {month:'long', year:'numeric'})+'</b>.';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Save <b>$'+Number(monthly.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'/month</b> ($'+Number((monthly/4.33).toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'/week)</p>Deposit target ('+((pct*100).toFixed(0))+'%): <b>$'+target.toLocaleString()+'</b><br>Still to save: <b>$'+left.toLocaleString()+'</b><br>That gets you there by <b>'+date.toLocaleDateString([], {month:'long', year:'numeric'})+'</b>.';
   document.getElementById('out').style.display='block';
 }

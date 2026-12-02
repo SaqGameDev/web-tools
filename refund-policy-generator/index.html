@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Refund Policy Generator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A clear refund policy in plain words — no more arguing over returns.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Refund Policy Generator</h1><p>A clear refund policy in plain words — no more arguing over returns.</p></header>
+<header><div class="header-inner"><h1>Refund Policy Generator</h1><p>A clear refund policy in plain words — no more arguing over returns.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Shops argue over returns because no clear refund policy was ever written.</p>
+<p class="muted lede">Problem it fixes: Shops argue over returns because no clear refund policy was ever written.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Business name</label><input id="biz" placeholder="Your business">
 <div class="row"><div><label>Return window (days)</label><input id="days" type="number" value="30"></div>
@@ -19,6 +20,7 @@
 <button class="secondary" id="copyBtn" style="display:none" onclick="navigator.clipboard.writeText(document.getElementById('preview').innerText);alert('Copied — paste it on your website.')">Copy text</button>
 <p class="muted">A starting template, not legal advice — check your local consumer law before publishing.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

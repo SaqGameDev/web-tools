@@ -23,6 +23,6 @@ function convert(){var c=document.getElementById('cat').value, v=+document.getEl
   if(c==='temp'){var cel=f==='C'?v:f==='F'?(v-32)*5/9:v-273.15;
     res=t==='C'?cel:t==='F'?cel*9/5+32:cel+273.15;}
   else res=v*U[c][f]/U[c][t];
-  document.getElementById('out').innerHTML='<b>'+v+' '+f+' = '+res.toFixed(4).replace(/0+$/,'').replace(/\.$/,'')+' '+t+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:22px;margin:0"><b>'+v+' '+f+' = '+res.toFixed(4).replace(/0+$/,'').replace(/\.$/,'')+' '+t+'</b></p>';
   document.getElementById('out').style.display='block';
 }

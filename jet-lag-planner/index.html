@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Jet Lag Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Sleep planned around the new time zone — day one works, not wasted.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Jet Lag Planner</h1><p>Sleep planned around the new time zone — day one works, not wasted.</p></header>
+<header><div class="header-inner"><h1>Jet Lag Planner</h1><p>Sleep planned around the new time zone — day one works, not wasted.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Long flights ruin the first two days because sleep was never planned around the new time zone.</p>
+<p class="muted lede">Problem it fixes: Long flights ruin the first two days because sleep was never planned around the new time zone.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Home time zone (UTC offset)</label><input id="home" type="number" value="5"></div>
 <div><label>Destination time zone (UTC offset)</label><input id="dest" type="number" value="-5"></div></div>
@@ -16,6 +17,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">A guide, not medical advice — shift sleep gradually for big changes.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

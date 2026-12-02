@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Character Counter — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Characters counted live — with spaces, without, and against your limit.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Character Counter</h1><p>Characters counted live — with spaces, without, and against your limit.</p></header>
+<header><div class="header-inner"><h1>Character Counter</h1><p>Characters counted live — with spaces, without, and against your limit.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Social posts and forms get rejected for going over a character limit nobody counted.</p>
+<p class="muted lede">Problem it fixes: Social posts and forms get rejected for going over a character limit nobody counted.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Paste your text</label>
 <textarea id="text" rows="6" placeholder="Paste text here..."></textarea>
@@ -15,6 +16,7 @@
 <button onclick="WT.guard(countChars)">Count characters</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

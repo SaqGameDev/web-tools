@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Stopwatch & Lap Tracker — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A stopwatch with laps — start, lap, stop, and every split is recorded.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Stopwatch & Lap Tracker</h1><p>A stopwatch with laps — start, lap, stop, and every split is recorded.</p></header>
+<header><div class="header-inner"><h1>Stopwatch & Lap Tracker</h1><p>A stopwatch with laps — start, lap, stop, and every split is recorded.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Coaches and runners need lap times recorded without a sports watch.</p>
+<p class="muted lede">Problem it fixes: Coaches and runners need lap times recorded without a sports watch.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <button onclick="WT.guard(startWatch)">Start</button>
 <button class="secondary" onclick="WT.guard(lapWatch)">Lap</button>
@@ -17,6 +18,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Laps are recorded to the tenth of a second.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

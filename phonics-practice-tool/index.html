@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Phonics Practice Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Letter sounds, practised in order — early readers, step by step.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Phonics Practice Tool</h1><p>Letter sounds, practised in order — early readers, step by step.</p></header>
+<header><div class="header-inner"><h1>Phonics Practice Tool</h1><p>Letter sounds, practised in order — early readers, step by step.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Early readers struggle because letter sounds were never practised in order.</p>
+<p class="muted lede">Problem it fixes: Early readers struggle because letter sounds were never practised in order.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Letter or sound</label><select id="letter"><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option><option value="I">I</option><option value="J">J</option><option value="K">K</option><option value="L">L</option><option value="M">M</option><option value="N">N</option><option value="O">O</option><option value="P">P</option><option value="Q">Q</option><option value="R">R</option><option value="S" selected>S</option><option value="T">T</option><option value="U">U</option><option value="V">V</option><option value="W">W</option><option value="X">X</option><option value="Y">Y</option><option value="Z">Z</option><option value="CH">CH</option><option value="SH">SH</option><option value="TH">TH</option></select>
 <button onclick="WT.guard(showPhonic)">What sound does it make?</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Sounds, not letter names — say the sound, then the word.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

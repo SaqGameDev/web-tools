@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Chord Chart Builder — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A clean chord chart for a song — type the chords, transpose in one tap.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Chord Chart Builder</h1><p>A clean chord chart for a song — type the chords, transpose in one tap.</p></header>
+<header><div class="header-inner"><h1>Chord Chart Builder</h1><p>A clean chord chart for a song — type the chords, transpose in one tap.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Guitarists need a clean chord chart for a song without drawing it by hand.</p>
+<p class="muted lede">Problem it fixes: Guitarists need a clean chord chart for a song without drawing it by hand.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Song title</label><input id="title" placeholder="e.g. River Song">
 <label>Chords (space separated)</label><input id="chords" placeholder="e.g. C G Am F">
@@ -17,6 +18,7 @@
 <button class="secondary" id="printBtn" style="display:none" onclick="window.print()">Print / Save as PDF</button>
 <p class="muted">Transpose moves every chord by the same number of semitones — sharps shown as #.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

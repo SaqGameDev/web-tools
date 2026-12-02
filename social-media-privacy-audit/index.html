@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Social Media Privacy Audit — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Strangers, locked out — posts that only friends see.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Social Media Privacy Audit</h1><p>Strangers, locked out — posts that only friends see.</p></header>
+<header><div class="header-inner"><h1>Social Media Privacy Audit</h1><p>Strangers, locked out — posts that only friends see.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Strangers see personal posts because privacy settings were never audited.</p>
+<p class="muted lede">Problem it fixes: Strangers see personal posts because privacy settings were never audited.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Checks done (tick them)</label>
 <div class="checklist"><label><input type="checkbox" class="sm"> Profile is private or friends-only</label><label><input type="checkbox" class="sm"> Old public posts were reviewed</label><label><input type="checkbox" class="sm"> Tagging needs approval</label><label><input type="checkbox" class="sm"> Location is not shared in posts</label><label><input type="checkbox" class="sm"> Third-party apps were removed</label><label><input type="checkbox" class="sm"> Friend list is not public</label><label><input type="checkbox" class="sm"> Stories are friends-only</label><label><input type="checkbox" class="sm"> Search engines cannot find the profile</label></div>
 <button onclick="WT.guard(showSocialAudit)">Audit my social privacy</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

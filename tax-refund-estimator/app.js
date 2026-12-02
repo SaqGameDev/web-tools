@@ -15,6 +15,6 @@ function calcTax(){
   var rate=(+document.getElementById('rate').value||0)/100, ded=+document.getElementById('ded').value||0;
   if(inc<=0){alert('Enter your yearly income.');return;}
   var owed=Math.max(0, inc*rate-ded), diff=wh-owed;
-  document.getElementById('out').innerHTML='Estimated tax owed: <b>$'+owed.toFixed(2)+'</b><br>Already withheld: $'+wh.toFixed(2)+'<br>'+(diff>=0?'<b>Refund: $'+diff.toFixed(2)+'</b> — you overpaid.':'<b>You owe: $'+(-diff).toFixed(2)+'</b> — set it aside now.');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">'+(diff>=0?'<b>Refund: $'+Number(diff.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b> — you overpaid.':'<b>You owe: $'+Number((-diff).toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b> — set it aside now.')+'</p>Estimated tax owed: <b>$'+Number(owed.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br>Already withheld: $'+Number(wh.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
   document.getElementById('out').style.display='block';
 }

@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Net Worth Tracker — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="One number that tells you if you are getting richer or poorer — tracked privately.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Net Worth Tracker</h1><p>One number that tells you if you are getting richer or poorer — tracked privately.</p></header>
+<header><div class="header-inner"><h1>Net Worth Tracker</h1><p>One number that tells you if you are getting richer or poorer — tracked privately.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: People cannot tell if they are getting richer or poorer without one number tracking it all.</p>
+<p class="muted lede">Problem it fixes: People cannot tell if they are getting richer or poorer without one number tracking it all.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
-<label>Add asset — name, value $</label><div class="row"><div><input id="aname" placeholder="e.g. Savings account"></div><div><input id="aval" type="number" placeholder="5000"></div></div>
+<label>Add asset — name, value $</label><div class="row"><div><input id="aname" aria-label="Asset name" placeholder="e.g. Savings account"></div><div><input id="aval" type="number" aria-label="Asset value in dollars" placeholder="5000"></div></div>
 <button class="secondary" onclick="WT.guard(addAsset)">+ Add asset</button>
-<label>Add liability — name, value $</label><div class="row"><div><input id="lname" placeholder="e.g. Car loan"></div><div><input id="lval" type="number" placeholder="8000"></div></div>
+<label>Add liability — name, value $</label><div class="row"><div><input id="lname" aria-label="Liability name" placeholder="e.g. Car loan"></div><div><input id="lval" type="number" aria-label="Liability value in dollars" placeholder="8000"></div></div>
 <button class="secondary" onclick="WT.guard(addLiab)">+ Add liability</button>
 <button onclick="WT.guard(showNW)">Calculate net worth</button>
 <div class="card result" id="out" style="display:none"></div>
@@ -19,6 +20,7 @@
 <div class="card" id="snaps" style="display:none"></div>
 <p class="muted">Saved in this browser only — nothing is uploaded.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

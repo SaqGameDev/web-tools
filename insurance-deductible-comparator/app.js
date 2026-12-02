@@ -15,6 +15,6 @@ function calcIns(){
   var pb=+document.getElementById('pb').value||0, db=+document.getElementById('db').value||0;
   var claims=+document.getElementById('claims').value||0;
   var costA=pa+claims*da, costB=pb+claims*db;
-  document.getElementById('out').innerHTML='Option A expected yearly cost: <b>$'+costA.toFixed(0)+'</b> ($'+pa+' premium + '+claims+' × $'+da+' deductible)<br>Option B expected yearly cost: <b>$'+costB.toFixed(0)+'</b> ($'+pb+' premium + '+claims+' × $'+db+' deductible)<br><br><b>'+(costA<costB?'Option A wins by $'+(costB-costA).toFixed(0)+'/year.':'Option B wins by $'+(costA-costB).toFixed(0)+'/year.')+'</b><br><span class="muted">With 0 claims, A costs $'+pa+' and B costs $'+pb+' — the cheap premium wins only if you rarely claim.</span>';
+  document.getElementById('out').innerHTML='Option A expected yearly cost: <b>$'+costA.toFixed(0)+'</b> ($'+pa+' premium + '+claims+' × $'+da+' deductible)<br>Option B expected yearly cost: <b>$'+costB.toFixed(0)+'</b> ($'+pb+' premium + '+claims+' × $'+db+' deductible)<p style="font-size:20px;margin:12px 0 0"><b>'+(costA<costB?'Option A wins by $'+(costB-costA).toFixed(0)+'/year.':'Option B wins by $'+(costA-costB).toFixed(0)+'/year.')+'</b></p><span class="muted">With 0 claims, A costs $'+pa+' and B costs $'+pb+' — the cheap premium wins only if you rarely claim.</span>';
   document.getElementById('out').style.display='block';
 }

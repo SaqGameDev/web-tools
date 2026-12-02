@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Fasting Schedule Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Pick a fasting plan that fits your week — then see the whole week at a glance.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Fasting Schedule Planner</h1><p>Pick a fasting plan that fits your week — then see the whole week at a glance.</p></header>
+<header><div class="header-inner"><h1>Fasting Schedule Planner</h1><p>Pick a fasting plan that fits your week — then see the whole week at a glance.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Beginners pick a fasting plan at random instead of one that fits their week.</p>
+<p class="muted lede">Problem it fixes: Beginners pick a fasting plan at random instead of one that fits their week.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Plan</label><select id="plan"><option value="16:8">16:8 daily — fast 16h every day</option><option value="5:2">5:2 — eat normally 5 days, ~500 cal on 2 days</option><option value="OMAD">OMAD — one meal a day</option><option value="alt">Alternate day — fast every other day</option></select>
 <label>Which days are your busy days? (fasting is hardest then)</label><input id="busy" value="Saturday, Sunday">
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Fasting is not for everyone — see the note on the fasting timer tool.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

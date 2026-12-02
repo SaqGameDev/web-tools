@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Water Intake Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="How much water do you actually need a day? By bodyweight, not guesswork.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Water Intake Calculator</h1><p>How much water do you actually need a day? By bodyweight, not guesswork.</p></header>
+<header><div class="header-inner"><h1>Water Intake Calculator</h1><p>How much water do you actually need a day? By bodyweight, not guesswork.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: People stay mildly dehydrated all day because they never worked out how much to drink.</p>
+<p class="muted lede">Problem it fixes: People stay mildly dehydrated all day because they never worked out how much to drink.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Bodyweight (kg)</label><input id="kg" type="number" value="80" step="any"></div>
 <div><label>Activity</label><select id="act"><option value="0">Normal day</option><option value="0.5">Active — extra 0.5L</option><option value="1">Very active / hot day — extra 1L</option></select></div></div>
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">General guidance — 35ml per kg of bodyweight. People with kidney or heart conditions should ask a clinician.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Resting Heart Rate Tracker — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Log your resting heart rate each morning — spot the trend before your body complains.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Resting Heart Rate Tracker</h1><p>Log your resting heart rate each morning — spot the trend before your body complains.</p></header>
+<header><div class="header-inner"><h1>Resting Heart Rate Tracker</h1><p>Log your resting heart rate each morning — spot the trend before your body complains.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: People miss early warning signs because resting heart rate is never logged over time.</p>
+<p class="muted lede">Problem it fixes: People miss early warning signs because resting heart rate is never logged over time.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Date</label><input id="date" type="date"></div>
 <div><label>Resting heart rate (bpm)</label><input id="bpm" type="number" placeholder="60"></div></div>
@@ -16,6 +17,7 @@
 <button class="secondary" onclick="WT.guard(clearRHR)">Clear log</button>
 <p class="muted">Saved in this browser only — nothing is uploaded. A rising trend over days can mean illness or overtraining — see a clinician if worried.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

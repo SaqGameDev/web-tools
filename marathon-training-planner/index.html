@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Marathon Training Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="From your current mileage to marathon day — a weekly ramp that respects the 10% rule.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Marathon Training Planner</h1><p>From your current mileage to marathon day — a weekly ramp that respects the 10% rule.</p></header>
+<header><div class="header-inner"><h1>Marathon Training Planner</h1><p>From your current mileage to marathon day — a weekly ramp that respects the 10% rule.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: First marathoners have no weekly mileage plan and get injured or underprepared.</p>
+<p class="muted lede">Problem it fixes: First marathoners have no weekly mileage plan and get injured or underprepared.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Current weekly mileage (km)</label><input id="now" type="number" value="20" step="any"></div>
 <div><label>Weeks until race day</label><input id="weeks" type="number" value="16"></div></div>
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Builds mileage by about 10% a week, then tapers the last 3 weeks. A plan, not medical advice — see a clinician before a marathon.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

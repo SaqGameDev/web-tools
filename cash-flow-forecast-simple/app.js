@@ -17,7 +17,7 @@ function forecastCF(){
   var rows='', low=cash, lowM=0, bal=cash;
   for(var m=1;m<=months;m++){bal+=inc-cost; if(bal<low){low=bal; lowM=m;}
     rows+='<tr><td>Month '+m+'</td><td>$'+inc.toLocaleString()+'</td><td>$'+cost.toLocaleString()+'</td><td>$'+bal.toLocaleString()+'</td></tr>';}
-  var warn=low<0?'<p><b>Warning: cash goes negative in month '+lowM+' (lowest $'+low.toLocaleString()+'). Cut costs or bring income forward before then.</b></p>':'<p><b>Cash stays positive — lowest point $'+low.toLocaleString()+' in month '+lowM+'.</b></p>';
-  document.getElementById('out').innerHTML='<table><tr><th></th><th>In</th><th>Out</th><th>Balance</th></tr>'+rows+'</table>'+warn;
+  var warn=low<0?'<p style="font-size:18px;margin:12px 0 0"><b>Warning: cash goes negative in month '+lowM+' (lowest $'+low.toLocaleString()+'). Cut costs or bring income forward before then.</b></p>':'<p style="font-size:18px;margin:12px 0 0"><b>Cash stays positive — lowest point $'+low.toLocaleString()+' in month '+lowM+'.</b></p>';
+  document.getElementById('out').innerHTML='<table><tr><th>Month</th><th>In</th><th>Out</th><th>Balance</th></tr>'+rows+'</table>'+warn;
   document.getElementById('out').style.display='block';
 }

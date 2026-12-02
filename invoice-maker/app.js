@@ -11,7 +11,7 @@ window.WT = {
 
 
 function addRow(d='',q=1,p=0){var d2=document.createElement('div');d2.className='row';
-d2.innerHTML='<div><input class="d" placeholder="Description" value="'+d+'"></div><div style="display:flex;gap:8px"><input class="q" type="number" value="'+q+'" min="1"><input class="p" type="number" value="'+p+'" min="0" step="0.01"></div>';
+d2.innerHTML='<div><input class="d" aria-label="Item description" placeholder="Description" value="'+d+'"></div><div style="display:flex;gap:8px"><input class="q" aria-label="Quantity" type="number" value="'+q+'" min="1"><input class="p" aria-label="Price" type="number" value="'+p+'" min="0" step="0.01"></div>';
 document.getElementById('items').appendChild(d2);}
 addRow('Design work',1,50);addRow('Revisions',2,25);
 function money(n){return '$'+n.toFixed(2);}

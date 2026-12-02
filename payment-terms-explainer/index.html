@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Payment Terms Explainer — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Net 30, Net 90, 50% upfront — what each term really means for your cash flow.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Payment Terms Explainer</h1><p>Net 30, Net 90, 50% upfront — what each term really means for your cash flow.</p></header>
+<header><div class="header-inner"><h1>Payment Terms Explainer</h1><p>Net 30, Net 90, 50% upfront — what each term really means for your cash flow.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Small businesses accept bad payment terms they do not understand, then wait 90 days to be paid.</p>
+<p class="muted lede">Problem it fixes: Small businesses accept bad payment terms they do not understand, then wait 90 days to be paid.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Payment term on the contract</label><select id="term"><option value="receipt">Due on receipt</option><option value="net7">Net 7 — pay within 7 days</option><option value="net14">Net 14 — pay within 14 days</option><option value="net30" selected>Net 30 — pay within 30 days</option><option value="net60">Net 60 — pay within 60 days</option><option value="net90">Net 90 — pay within 90 days</option><option value="half">50% upfront, 50% on delivery</option><option value="cod">Cash on delivery</option></select>
 <label>Invoice amount ($)</label><input id="amt" type="number" value="2000">
@@ -15,6 +16,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">General information only — not legal advice. Always get payment terms in writing.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

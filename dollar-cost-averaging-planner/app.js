@@ -16,6 +16,6 @@ function calcDCA(){
   if(PMT<=0||t<=0){alert('Enter a monthly amount and years.');return;}
   var n=12, f=Math.pow(1+r/n, n*t), fv=r>0 ? PMT*(f-1)/(r/n) : PMT*n*t;
   var paid=PMT*n*t;
-  document.getElementById('out').innerHTML='You invest: <b>$'+paid.toLocaleString()+'</b> over '+t+' years<br>At '+((r*100).toFixed(1))+'% average return it grows to: <b>$'+fv.toFixed(0)+'</b><br>Growth: <b>$'+(fv-paid).toFixed(0)+'</b><br><span class="muted">DCA means buying every month whatever the price — no timing needed.</span>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">It grows to: <b>$'+Number(fv.toFixed(0)).toLocaleString()+'</b></p>You invest <b>$'+paid.toLocaleString()+'</b> over '+t+' years at '+((r*100).toFixed(1))+'% average return.<br>Growth: <b>$'+Number((fv-paid).toFixed(0)).toLocaleString()+'</b><br><span class="muted">DCA means buying every month whatever the price — no timing needed.</span>';
   document.getElementById('out').style.display='block';
 }

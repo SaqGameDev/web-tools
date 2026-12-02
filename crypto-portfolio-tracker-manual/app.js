@@ -21,7 +21,7 @@ function clearCoins(){if(confirm('Delete the whole portfolio?')){localStorage.re
 function renderCoins(){var c=CO();
   var val=c.reduce(function(s,x){return s+x.amt*x.cur;},0), cost=c.reduce(function(s,x){return s+x.amt*x.buy;},0);
   var gain=val-cost;
-  document.getElementById('out').innerHTML='<h3>Portfolio value: <b>$'+val.toLocaleString(undefined,{maximumFractionDigits:2})+'</b></h3>'
+  document.getElementById('out').innerHTML='<p style="font-size:26px;font-weight:700;margin:4px 0">Portfolio value: $'+val.toLocaleString(undefined,{maximumFractionDigits:2})+'</p>'
     +c.map(function(x){var v=x.amt*x.cur, g=v-x.amt*x.buy; return '<p>'+x.coin+' — '+x.amt+' × $'+x.cur+' = $'+v.toFixed(2)+' ('+(g>=0?'+':'')+'$'+g.toFixed(2)+')</p>';}).join('')
     +'<p>Total gain/loss: <b>'+(gain>=0?'+':'')+'$'+gain.toFixed(2)+'</b></p>';
   document.getElementById('out').style.display='block';}

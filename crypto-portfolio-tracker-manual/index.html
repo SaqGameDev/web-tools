@@ -1,22 +1,24 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Crypto Portfolio Tracker (Manual) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="See your whole crypto portfolio and gains without handing data to any exchange app.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Crypto Portfolio Tracker (Manual)</h1><p>See your whole crypto portfolio and gains without handing data to any exchange app.</p></header>
+<header><div class="header-inner"><h1>Crypto Portfolio Tracker (Manual)</h1><p>See your whole crypto portfolio and gains without handing data to any exchange app.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Crypto holders cannot see their total holdings and gains without handing data to an exchange app.</p>
+<p class="muted lede">Problem it fixes: Crypto holders cannot see their total holdings and gains without handing data to an exchange app.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Add holding — coin, amount, buy price $, current price $ (enter manually)</label>
-<div class="row"><div><input id="coin" placeholder="e.g. BTC"></div><div><input id="camt" type="number" placeholder="0.5" step="any"></div></div>
-<div class="row"><div><input id="cbuy" type="number" placeholder="Buy price $" step="any"></div><div><input id="ccur" type="number" placeholder="Current price $" step="any"></div></div>
+<div class="row"><div><input id="coin" aria-label="Coin symbol" placeholder="e.g. BTC"></div><div><input id="camt" type="number" aria-label="Amount held" placeholder="0.5" step="any"></div></div>
+<div class="row"><div><input id="cbuy" type="number" aria-label="Buy price in dollars" placeholder="Buy price $" step="any"></div><div><input id="ccur" type="number" aria-label="Current price in dollars" placeholder="Current price $" step="any"></div></div>
 <button onclick="WT.guard(addCoin)">Add holding</button>
 <div class="card result" id="out" style="display:none"></div>
 <button class="secondary" onclick="WT.guard(clearCoins)">Clear portfolio</button>
 <p class="muted">Prices are entered by you — no live feed, no account, nothing leaves your browser.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

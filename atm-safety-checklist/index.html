@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>ATM Safety Checklist — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Cash machines, checked — skimming that stops catching you.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>ATM Safety Checklist</h1><p>Cash machines, checked — skimming that stops catching you.</p></header>
+<header><div class="header-inner"><h1>ATM Safety Checklist</h1><p>Cash machines, checked — skimming that stops catching you.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: People get skimmed at cash machines because warning signs were never checked.</p>
+<p class="muted lede">Problem it fixes: People get skimmed at cash machines because warning signs were never checked.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Checks done (tick them)</label>
 <div class="checklist"><label><input type="checkbox" class="atm"> I check the card slot for a skimmer</label><label><input type="checkbox" class="atm"> I check the keypad for a fake overlay</label><label><input type="checkbox" class="atm"> I cover the keypad when entering my PIN</label><label><input type="checkbox" class="atm"> I use ATMs inside banks when I can</label><label><input type="checkbox" class="atm"> I take my card and receipt with me</label><label><input type="checkbox" class="atm"> I check my balance after using an ATM</label></div>
 <button onclick="WT.guard(showAtmSafety)">How safe is my ATM habit?</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

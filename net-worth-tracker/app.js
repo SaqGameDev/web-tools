@@ -24,7 +24,7 @@ function NWtotal(key){return NW(key).reduce(function(s,x){return s+x.v;},0);}
 function showNW(){
   var A=NWtotal('wt_nw_assets'), L=NWtotal('wt_nw_liab'), nw=A-L;
   var list=function(key){return NW(key).map(function(x){return '<p>'+x.n+' — $'+x.v.toLocaleString()+'</p>';}).join('')||'<p class="muted">None yet.</p>';};
-  document.getElementById('out').innerHTML='<h3>Assets ($'+A.toLocaleString()+')</h3>'+list('wt_nw_assets')+'<h3>Liabilities ($'+L.toLocaleString()+')</h3>'+list('wt_nw_liab')+'<h3>Net worth: <b>$'+nw.toLocaleString()+'</b></h3>';
+  document.getElementById('out').innerHTML='<h3>Assets ($'+A.toLocaleString()+')</h3>'+list('wt_nw_assets')+'<h3>Liabilities ($'+L.toLocaleString()+')</h3>'+list('wt_nw_liab')+'<p style="font-size:26px;font-weight:700;margin:12px 0 4px">Net worth: $'+nw.toLocaleString()+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('snapBtn').style.display='inline-block'; renderSnaps();
 }

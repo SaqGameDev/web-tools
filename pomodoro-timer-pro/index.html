@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Pomodoro Timer Pro — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="25 minutes of focus, 5 of rest — four rounds, then a long break. No sign-up.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Pomodoro Timer Pro</h1><p>25 minutes of focus, 5 of rest — four rounds, then a long break. No sign-up.</p></header>
+<header><div class="header-inner"><h1>Pomodoro Timer Pro</h1><p>25 minutes of focus, 5 of rest — four rounds, then a long break. No sign-up.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Workers lose focus in long stretches because work is never broken into timed sprints with breaks.</p>
+<p class="muted lede">Problem it fixes: Workers lose focus in long stretches because work is never broken into timed sprints with breaks.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Focus minutes</label><input id="focus" type="number" value="25" min="1">
 <label>Break minutes</label><input id="brk" type="number" value="5" min="1">
@@ -16,6 +17,7 @@
 <div class="card" id="timer" style="display:none"><h2 id="phase">Ready</h2><h1 id="clock">--</h1><p id="round">Pomodoro 0 of 4</p></div>
 <p class="muted">After 4 focus rounds you get a long break (15 minutes). Keep this page open.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

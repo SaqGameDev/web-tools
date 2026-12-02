@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Growth Chart Tracker (Kids) — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Height and weight over time, in one simple record to show at checkups.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Growth Chart Tracker (Kids)</h1><p>Height and weight over time, in one simple record to show at checkups.</p></header>
+<header><div class="header-inner"><h1>Growth Chart Tracker (Kids)</h1><p>Height and weight over time, in one simple record to show at checkups.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Parents worry about growth but have no simple record of height and weight over time.</p>
+<p class="muted lede">Problem it fixes: Parents worry about growth but have no simple record of height and weight over time.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Date</label><input id="date" type="date"></div>
 <div><label>Age (months)</label><input id="age" type="number" placeholder="12"></div></div>
@@ -18,6 +19,7 @@
 <button class="secondary" onclick="WT.guard(clearGrowth)">Clear log</button>
 <p class="muted">Saved in this browser only — nothing is uploaded. A record, not a medical assessment — ask your clinician about percentiles.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

@@ -12,7 +12,7 @@ window.WT = {
 
 var FEES=[['Monthly maintenance fee',10],['ATM fee (other banks)',3],['Overdraft fee',35],['Paper statement fee',5],['Wire transfer fee',25],['Foreign transaction fee',3],['Minimum balance fee',12],['Replacement card fee',10],['Account inactivity fee',5],['Cheque book fee',15]];
 (function(){document.getElementById('fees').innerHTML=FEES.map(function(f,i){
-  return '<label><input type="checkbox" class="fc" data-amt="'+f[1]+'" style="width:auto"> '+f[0]+' — $<input type="number" class="fa" value="'+f[1]+'" style="width:80px;display:inline"> / month</label>';}).join('');})();
+  return '<label><input type="checkbox" class="fc" data-amt="'+f[1]+'" style="width:auto"> '+f[0]+' — $<input type="number" class="fa" value="'+f[1]+'" aria-label="Monthly amount in dollars for '+f[0]+'" min="0" step="any" style="width:90px;display:inline"> / month</label>';}).join('');})();
 function auditFees(){
   var total=0, picked=[];
   document.querySelectorAll('.fc').forEach(function(c,i){

@@ -15,6 +15,6 @@ function calcLate(){
   var rate=(+document.getElementById('rate').value||0)/100, fee=+document.getElementById('fee').value||0;
   if(amt<=0||days<0){alert('Enter an invoice amount and days overdue.');return;}
   var interest=amt*rate*days/365, total=amt+interest+fee;
-  document.getElementById('out').innerHTML='Original invoice: $'+amt.toFixed(2)+'<br>Interest ('+days+' days): $'+interest.toFixed(2)+'<br>Flat late fee: $'+fee.toFixed(2)+'<br><b>Total now due: $'+total.toFixed(2)+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Total now due: <b>$'+Number(total.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>Original invoice: $'+Number(amt.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'<br>Interest ('+days+' days): $'+Number(interest.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'<br>Flat late fee: $'+Number(fee.toFixed(2)).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
   document.getElementById('out').style.display='block';
 }

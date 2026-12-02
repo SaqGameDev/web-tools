@@ -1,22 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Wedding Budget Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Set the budget, track every vendor, and see instantly what is left before you overspend.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Wedding Budget Planner</h1><p>Set the budget, track every vendor, and see instantly what is left before you overspend.</p></header>
+<header><div class="header-inner"><h1>Wedding Budget Planner</h1><p>Set the budget, track every vendor, and see instantly what is left before you overspend.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Couples blow their wedding budget because costs are spread across dozens of vendors with no tracker.</p>
+<p class="muted lede">Problem it fixes: Couples blow their wedding budget because costs are spread across dozens of vendors with no tracker.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Total wedding budget ($)</label><input id="budget" type="number" value="15000">
-<label>Add cost — item, amount $, category</label>
-<div class="row"><div><input id="iname" placeholder="e.g. Venue"></div><div><input id="iamt" type="number" placeholder="5000"></div></div>
+<div class="row"><div><label>Item</label><input id="iname" placeholder="e.g. Venue" aria-label="Cost item"></div><div><label>Amount ($)</label><input id="iamt" type="number" placeholder="5000" aria-label="Cost amount in dollars"></div></div>
 <label>Category</label><select id="icat"><option>Venue</option><option>Catering</option><option>Photo/Video</option><option>Dress & suits</option><option>Decor</option><option>Music</option><option>Other</option></select>
-<button class="secondary" onclick="WT.guard(addCost)">Add cost</button>
-<div class="card result" id="out" style="display:none"></div>
+<button onclick="WT.guard(addCost)">Add cost</button>
+<div class="card result" id="out" style="display:none;overflow-wrap:anywhere"></div>
 <p class="muted">Saved in this browser only — nothing is uploaded.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

@@ -16,6 +16,6 @@ function splitPay(){
   var total=parts.reduce(function(s,p){return s+p[1];},0);
   if(pay<=0){alert('Enter a paycheck amount.');return;}
   if(total!==100){document.getElementById('out').innerHTML='Your percentages add to '+total+'% — they must add to 100%. Adjust them and try again.';document.getElementById('out').style.display='block';return;}
-  document.getElementById('out').innerHTML=parts.map(function(p){return p[0]+': <b>$'+(pay*p[1]/100).toFixed(2)+'</b> ('+p[1]+'%)';}).join('<br>');
+  document.getElementById('out').innerHTML='<table><tr><th>Bucket</th><th>Share</th><th>Amount</th></tr>'+parts.map(function(p){return '<tr><td>'+p[0]+'</td><td>'+p[1]+'%</td><td><b>$'+(pay*p[1]/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></td></tr>';}).join('')+'</table><p style="font-size:20px;margin:8px 0 0">Total split: <b>$'+pay.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>';
   document.getElementById('out').style.display='block';
 }

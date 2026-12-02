@@ -15,6 +15,6 @@ function convH2S(){
   var wks=+document.getElementById('weeks').value||0;
   if(rate<=0||hrs<=0||wks<=0){alert('Enter rate, hours and weeks.');return;}
   var yearly=rate*hrs*wks;
-  document.getElementById('out').innerHTML='$'+rate+'/hour = <b>$'+yearly.toLocaleString(undefined,{maximumFractionDigits:2})+' per year</b><br>Per month: <b>$'+(yearly/12).toFixed(2)+'</b><br>Per week: <b>$'+(rate*hrs).toFixed(2)+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">$'+rate+'/hour = <b>$'+yearly.toLocaleString(undefined,{maximumFractionDigits:2})+' per year</b></p>Per month: <b>$'+(yearly/12).toFixed(2)+'</b><br>Per week: <b>$'+(rate*hrs).toFixed(2)+'</b>';
   document.getElementById('out').style.display='block';
 }

@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>EXIF Viewer Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="See what is hidden inside your photo — size, dimensions, and EXIF presence.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>EXIF Viewer Tool</h1><p>See what is hidden inside your photo — size, dimensions, and EXIF presence.</p></header>
+<header><div class="header-inner"><h1>EXIF Viewer Tool</h1><p>See what is hidden inside your photo — size, dimensions, and EXIF presence.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Photographers cannot check camera settings hidden inside a photo file.</p>
+<p class="muted lede">Problem it fixes: Photographers cannot check camera settings hidden inside a photo file.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Choose a photo (JPEG)</label><input id="file" type="file" accept="image/*">
 <button onclick="WT.guard(viewExif)">View my photo info</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Your photo never leaves this browser. This reads the file header only — it does not decode full camera settings.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

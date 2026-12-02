@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Debt Snowball Planner — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="List your debts smallest first and watch the snowball roll them away one by one.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Debt Snowball Planner</h1><p>List your debts smallest first and watch the snowball roll them away one by one.</p></header>
+<header><div class="header-inner"><h1>Debt Snowball Planner</h1><p>List your debts smallest first and watch the snowball roll them away one by one.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: People with several debts feel overwhelmed and need a simple order to pay them off one by one.</p>
+<p class="muted lede">Problem it fixes: People with several debts feel overwhelmed and need a simple order to pay them off one by one.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Debts — one per line: Name | Balance $ | APR % | Minimum payment $</label>
 <textarea id="debts" rows="4">Store card | 800 | 24 | 40
@@ -17,6 +18,7 @@ Car loan | 9000 | 8 | 220</textarea>
 <button onclick="WT.guard(calcSnowball)">Build my snowball</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

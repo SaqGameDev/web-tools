@@ -31,6 +31,6 @@ function calcSnowball(){
     if(target && remaining>0){var p2=Math.min(remaining, target.bal); target.bal-=p2; remaining-=p2;}
     ds.filter(function(d){return d.bal<=0.005 && order.indexOf(d.name)<0;}).forEach(function(d){order.push(d.name);});
   }
-  document.getElementById('out').innerHTML='Pay off in this order: <b>'+order.join(' → ')+'</b><br>Debt-free in: <b>'+months+' months ('+(months/12).toFixed(1)+' years)</b><br>Total interest paid: <b>$'+totalInterest.toFixed(2)+'</b><br><span class="muted">Snowball rule: minimums on everything, every spare dollar at the smallest balance.</span>';
+  document.getElementById('out').innerHTML='Pay off in this order: <b>'+order.join(' → ')+'</b><br><p style="font-size:24px;margin:8px 0">Debt-free in: <b>'+months+' months ('+(months/12).toFixed(1)+' years)</b></p>Total interest paid: <b>$'+totalInterest.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br><span class="muted">Snowball rule: minimums on everything, every spare dollar at the smallest balance.</span>';
   document.getElementById('out').style.display='block';
 }

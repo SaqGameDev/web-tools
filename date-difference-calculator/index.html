@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Date Difference Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Days between dates, counted — no more counting by hand.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Date Difference Calculator</h1><p>Days between dates, counted — no more counting by hand.</p></header>
+<header><div class="header-inner"><h1>Date Difference Calculator</h1><p>Days between dates, counted — no more counting by hand.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Counting days between two dates by hand is slow and error prone.</p>
+<p class="muted lede">Problem it fixes: Counting days between two dates by hand is slow and error prone.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>From</label><input id="from" type="date" value="2026-11-08"></div>
 <div><label>To</label><input id="to" type="date" value="2026-12-25"></div></div>
 <button onclick="WT.guard(showDifference)">How many days?</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

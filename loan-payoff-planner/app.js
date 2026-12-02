@@ -18,6 +18,6 @@ function calcPayoff(){
   var b=bal, months=0, interest=0;
   while(b>0 && months<600){var intr=b*r; var p=Math.min(pay, b+intr); interest+=intr; b=b+intr-p; months++;}
   var date=new Date(); date.setMonth(date.getMonth()+months);
-  document.getElementById('out').innerHTML='Debt-free in: <b>'+months+' months ('+(months/12).toFixed(1)+' years)</b><br>Payoff date: <b>'+date.toLocaleDateString([], {month:'long', year:'numeric'})+'</b><br>Total interest paid: <b>$'+interest.toFixed(2)+'</b><br>Total paid: <b>$'+(bal+interest).toFixed(2)+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Debt-free in: <b>'+months+' months ('+(months/12).toFixed(1)+' years)</b></p>Payoff date: <b>'+date.toLocaleDateString([], {month:'long', year:'numeric'})+'</b><br>Total interest paid: <b>$'+interest.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br>Total paid: <b>$'+(bal+interest).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b>';
   document.getElementById('out').style.display='block';
 }

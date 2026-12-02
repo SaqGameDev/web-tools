@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>GPA Calculator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Your GPA, worked out properly — grades weighted by credits.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>GPA Calculator</h1><p>Your GPA, worked out properly — grades weighted by credits.</p></header>
+<header><div class="header-inner"><h1>GPA Calculator</h1><p>Your GPA, worked out properly — grades weighted by credits.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Students cannot work out their GPA when grades are weighted differently.</p>
+<p class="muted lede">Problem it fixes: Students cannot work out their GPA when grades are weighted differently.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Course</label><input id="course" placeholder="e.g. Maths"></div>
 <div><label>Grade</label><select id="grade"><option value="4">A (4.0)</option><option value="3">B (3.0)</option><option value="2">C (2.0)</option><option value="1">D (1.0)</option><option value="0">F (0.0)</option></select></div></div>
@@ -17,6 +18,7 @@
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">4.0 scale — check your school rules, some use a different scale.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

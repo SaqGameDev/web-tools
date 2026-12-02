@@ -19,6 +19,6 @@ function calcLB(){
   var P=price-down, m=P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
   var buyCost=down+m*n-resid;
   var years=n/12, leaseCost=lease*12*years;
-  document.getElementById('out').innerHTML='Buying over '+years+' years: down $'+down.toLocaleString()+' + payments $'+(m*n).toFixed(0)+' − car still worth $'+resid.toLocaleString()+' = <b>$'+buyCost.toFixed(0)+'</b><br>Leasing over the same '+years+' years: <b>$'+leaseCost.toFixed(0)+'</b> (and you own nothing at the end)<br><br><b>'+(buyCost<leaseCost?'Buying wins by $'+(leaseCost-buyCost).toFixed(0)+'.':'Leasing wins by $'+(buyCost-leaseCost).toFixed(0)+'.')+'</b>';
+  document.getElementById('out').innerHTML='Buying over '+years+' years: down $'+down.toLocaleString()+' + payments $'+(m*n).toFixed(0)+' − car still worth $'+resid.toLocaleString()+' = <b>$'+buyCost.toFixed(0)+'</b><br>Leasing over the same '+years+' years: <b>$'+leaseCost.toFixed(0)+'</b> (and you own nothing at the end)<p style="font-size:20px;margin:12px 0 0"><b>'+(buyCost<leaseCost?'Buying wins by $'+(leaseCost-buyCost).toFixed(0)+'.':'Leasing wins by $'+(buyCost-leaseCost).toFixed(0)+'.')+'</b></p>';
   document.getElementById('out').style.display='block';
 }

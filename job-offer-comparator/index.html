@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Job Offer Comparator — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Salary is not the whole offer — compare the full package.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Job Offer Comparator</h1><p>Salary is not the whole offer — compare the full package.</p></header>
+<header><div class="header-inner"><h1>Job Offer Comparator</h1><p>Salary is not the whole offer — compare the full package.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Candidates pick the higher salary and miss that the other offer has better benefits.</p>
+<p class="muted lede">Problem it fixes: Candidates pick the higher salary and miss that the other offer has better benefits.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <div class="row"><div><label>Offer A salary</label><input id="salaryA" type="number" value="50000"></div>
 <div><label>Offer A benefits value</label><input id="benefitsA" type="number" value="5000"></div></div>
@@ -16,6 +17,7 @@
 <button onclick="WT.guard(compareOffers)">Compare the offers</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

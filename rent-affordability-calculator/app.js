@@ -16,6 +16,6 @@ function calcRent(){
   if(inc<=0){alert('Enter your monthly take-home pay.');return;}
   var max30=inc*0.30, pct=rent/inc*100, left=inc-rent-debts;
   var verdict=pct<=30?'Affordable — within the 30% rule.':pct<=40?'Stretch — over 30%, tight but possible if other spending is low.':'Too much — over 40% of take-home. You will struggle.';
-  document.getElementById('out').innerHTML='30% rule max rent: <b>$'+max30.toFixed(0)+'</b><br>This rent is <b>'+pct.toFixed(1)+'%</b> of your take-home.<br>Left after rent + debts: <b>$'+left.toFixed(0)+'/month</b> for everything else.<br><br><b>'+verdict+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px"><b>'+verdict+'</b></p>30% rule max rent: <b>$'+Number(max30.toFixed(0)).toLocaleString()+'</b><br>This rent is <b>'+pct.toFixed(1)+'%</b> of your take-home.<br>Left after rent + debts: <b>$'+Number(left.toFixed(0)).toLocaleString()+'/month</b> for everything else.';
   document.getElementById('out').style.display='block';
 }

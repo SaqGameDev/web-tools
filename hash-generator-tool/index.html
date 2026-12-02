@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Hash Generator Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="A quick hash — no command line, no waiting.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Hash Generator Tool</h1><p>A quick hash — no command line, no waiting.</p></header>
+<header><div class="header-inner"><h1>Hash Generator Tool</h1><p>A quick hash — no command line, no waiting.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Developers need a quick hash of a string without running a command.</p>
+<p class="muted lede">Problem it fixes: Developers need a quick hash of a string without running a command.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Text to hash</label><input id="text" placeholder="e.g. hello">
 <button onclick="WT.guard(hashTextUI)">Hash it (SHA-256)</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Uses your browser crypto — needs a secure page (https or localhost).</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

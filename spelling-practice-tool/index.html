@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Spelling Practice Tool — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Spelling that targets your weak list — add the words, practise them.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Spelling Practice Tool</h1><p>Spelling that targets your weak list — add the words, practise them.</p></header>
+<header><div class="header-inner"><h1>Spelling Practice Tool</h1><p>Spelling that targets your weak list — add the words, practise them.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Children misspell the same words because practice never targeted their weak list.</p>
+<p class="muted lede">Problem it fixes: Children misspell the same words because practice never targeted their weak list.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Add a word to practise</label><input id="word" placeholder="e.g. receive">
 <button class="secondary" onclick="WT.guard(addSpellingWord)">Add word</button>
@@ -17,6 +18,7 @@
 <button class="secondary" onclick="WT.guard(clearSpelling)">Clear word list</button>
 <p class="muted">Practise the words you get wrong — that is the whole list.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

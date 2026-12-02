@@ -20,6 +20,6 @@ function calcRvB(){
   var bal=P; for(var i=0;i<months;i++){bal-= (m-bal*r);}
   var equity=down+(P-bal), buyTotal=ownMonthly*months-equity;
   var verdict=buyTotal<rentTotal?'Buying wins by $'+(rentTotal-buyTotal).toFixed(0)+' over '+stay+' years.':'Renting wins by $'+(buyTotal-rentTotal).toFixed(0)+' over '+stay+' years.';
-  document.getElementById('out').innerHTML='Renting total: <b>$'+rentTotal.toFixed(0)+'</b><br>Buying total cost (after equity built): <b>$'+buyTotal.toFixed(0)+'</b><br>Monthly owning cost: $'+ownMonthly.toFixed(0)+' vs rent $'+rent+'<br><br><b>'+verdict+'</b>';
+  document.getElementById('out').innerHTML='Renting total: <b>$'+rentTotal.toFixed(0)+'</b><br>Buying total cost (after equity built): <b>$'+buyTotal.toFixed(0)+'</b><br>Monthly owning cost: $'+ownMonthly.toFixed(0)+' vs rent $'+rent+'<br><br><p style="font-size:19px;margin:12px 0 0"><b>'+verdict+'</b></p>';
   document.getElementById('out').style.display='block';
 }

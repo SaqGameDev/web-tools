@@ -15,6 +15,6 @@ function calcTakeHome(){
   var tax=(+document.getElementById('tax').value||0)/100, ded=+document.getElementById('ded').value||0;
   if(gross<=0){alert('Enter a gross salary.');return;}
   var taxAmt=gross*tax, net=gross-taxAmt-ded;
-  document.getElementById('out').innerHTML='Take-home per year: <b>$'+net.toFixed(2)+'</b><br>Per month: <b>$'+(net/12).toFixed(2)+'</b><br>Per week: <b>$'+(net/52).toFixed(2)+'</b><br>Per working day: <b>$'+(net/260).toFixed(2)+'</b><br><br><span class="muted">Tax: $'+taxAmt.toFixed(2)+' • Other deductions: $'+ded.toFixed(2)+'</span>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Take-home per year: <b>$'+net.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>Per month: <b>$'+(net/12).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br>Per week: <b>$'+(net/52).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br>Per working day: <b>$'+(net/260).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br><br><span class="muted">Tax: $'+taxAmt.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+' • Other deductions: $'+ded.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</span>';
   document.getElementById('out').style.display='block';
 }

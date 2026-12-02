@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Survey Results Chart Maker — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Answers, as a chart — survey results anyone can read.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Survey Results Chart Maker</h1><p>Answers, as a chart — survey results anyone can read.</p></header>
+<header><div class="header-inner"><h1>Survey Results Chart Maker</h1><p>Answers, as a chart — survey results anyone can read.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Survey answers sit in a table because no one turned them into a chart.</p>
+<p class="muted lede">Problem it fixes: Survey answers sit in a table because no one turned them into a chart.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Question</label><input id="question" placeholder="e.g. Do you like our store?">
 <label>Answers with counts (Answer:count, comma separated)</label><input id="answers" placeholder="e.g. Yes:10, No:4, Maybe:6">
 <button onclick="WT.guard(makeSurveyChart)">Make my chart</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

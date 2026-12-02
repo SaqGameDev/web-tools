@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Bank Fee Audit Checklist — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Tick the fees your bank charges and see the hidden yearly total — then cut it.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Bank Fee Audit Checklist</h1><p>Tick the fees your bank charges and see the hidden yearly total — then cut it.</p></header>
+<header><div class="header-inner"><h1>Bank Fee Audit Checklist</h1><p>Tick the fees your bank charges and see the hidden yearly total — then cut it.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Hidden bank fees eat savings because account holders never audit their own statements.</p>
+<p class="muted lede">Problem it fixes: Hidden bank fees eat savings because account holders never audit their own statements.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <p class="muted">Tick every fee your bank charges, edit the amount to match your statement, and see the yearly total.</p>
 <div id="fees"></div>
 <button onclick="WT.guard(auditFees)">Audit my fees</button>
 <div class="card result" id="out" style="display:none"></div>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

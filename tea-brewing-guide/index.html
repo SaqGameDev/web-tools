@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f172a">
 <title>Tea Brewing Guide — Free web tool | MR SAQLAIN PRODUCTIONS</title>
 <meta name="description" content="Temperature and steep time, by tea — bitter tea, never again.">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Tea Brewing Guide</h1><p>Temperature and steep time, by tea — bitter tea, never again.</p></header>
+<header><div class="header-inner"><h1>Tea Brewing Guide</h1><p>Temperature and steep time, by tea — bitter tea, never again.</p></div></header>
 <main>
-<p class="muted">Problem it fixes: Tea tastes bitter because temperature and steep time were wrong for the type.</p>
+<p class="muted lede">Problem it fixes: Tea tastes bitter because temperature and steep time were wrong for the type.</p>
 <p class="muted">Free to use — part of the XPlay Web Tools subscription ($18/month).</p>
 <label>Tea type</label><select id="tea"><option value="green">Green</option><option value="black">Black</option><option value="white">White</option><option value="herbal">Herbal</option><option value="oolong">Oolong</option></select>
 <button onclick="WT.guard(showTea)">How do I brew it?</button>
 <div class="card result" id="out" style="display:none"></div>
 <p class="muted">Boiling water burns green tea — cooler water, shorter steep.</p>
 </main>
+<footer><p class="muted"><a href="https://saqgamedev.github.io/web-tools/">← All 1000 free web tools</a> · MR SAQLAIN PRODUCTIONS</p></footer>
 <script src="app.js"></script>
-<p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p>
+<div class="container"><p class="muted">More free tools, games, ebooks and designs on <a href="https://xplay.mrsaqlainproductions.com">XPlay</a> — the store by MR SAQLAIN PRODUCTIONS.</p></div>
 </body></html>

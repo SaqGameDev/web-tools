@@ -12,7 +12,7 @@ window.WT = {
 
 function addOffer(){var n=document.querySelectorAll('#offers .off').length; if(n>=3){alert('Three offers is enough to compare.');return;}
   var d=document.createElement('div'); d.className='off card';
-  d.innerHTML='<label>Offer '+(n+1)+' — lender, rate %, years, fees $</label><div class="row"><div><input class="ln" placeholder="Bank A"></div><div><input class="rt" type="number" value="9" step="0.1"></div></div><div class="row"><div><input class="yr" type="number" value="3"></div><div><input class="fe" type="number" value="0"></div></div>';
+  d.innerHTML='<label>Offer '+(n+1)+' — lender, rate %, years, fees $</label><div class="row"><div><input class="ln" aria-label="Lender name" placeholder="Bank A"></div><div><input class="rt" type="number" aria-label="Interest rate percent per year" placeholder="Rate %" value="9" step="0.1"></div></div><div class="row"><div><input class="yr" type="number" aria-label="Term in years" placeholder="Years" value="3"></div><div><input class="fe" type="number" aria-label="Fees in dollars" placeholder="Fees $" value="0"></div></div>';
   document.getElementById('offers').appendChild(d);}
 addOffer(); addOffer();
 function compareLoans(){
@@ -24,6 +24,6 @@ function compareLoans(){
   rows.sort(function(a,b){return a.total-b.total;});
   document.getElementById('out').innerHTML='<table><tr><th>Offer</th><th>Monthly</th><th>Total cost</th></tr>'
     +rows.map(function(r,i){return '<tr><td>'+r.name+(i===0?' <b>— cheapest</b>':'')+'</td><td>$'+r.monthly.toFixed(2)+'</td><td>$'+r.total.toFixed(2)+'</td></tr>';}).join('')+'</table>'
-    +'<p><b>Cheapest ('+rows[0].name+') saves $'+(rows[rows.length-1].total-rows[0].total).toFixed(2)+' vs the priciest.</b></p>';
+    +'<p style="font-size:20px;font-weight:700">Cheapest ('+rows[0].name+') saves $'+(rows[rows.length-1].total-rows[0].total).toFixed(2)+' vs the priciest.</p>';
   document.getElementById('out').style.display='block';
 }
