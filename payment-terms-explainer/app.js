@@ -24,6 +24,6 @@ function explainTerms(){
   var amt=+document.getElementById('amt').value||0;
   var date=new Date(); date.setDate(date.getDate()+t.days);
   var warn=t.w>=3?'<b>Warning: this term is risky for a small business.</b> ':t.w===2?'Acceptable, but watch your cash flow. ':'Good term — low risk. ';
-  document.getElementById('out').innerHTML='<p>'+t.d+'</p><p>On a $'+amt.toLocaleString()+' invoice'+(t.days?' you would be paid around <b>'+date.toLocaleDateString([], {month:'long', day:'numeric', year:'numeric'})+'</b>':' you are paid straight away')+'.</p><p>'+warn+'If you must accept a long term, add a late-fee clause and a discount for early payment.</p>';
+  document.getElementById('out').innerHTML='<p>'+t.d+'</p><p>On a $'+amt.toLocaleString()+' invoice'+(t.days?' you would be paid around <span style="font-size:20px"><b>'+date.toLocaleDateString([], {month:'long', day:'numeric', year:'numeric'})+'</b></span>':' you are paid straight away')+'.</p><p>'+warn+'If you must accept a long term, add a late-fee clause and a discount for early payment.</p>';
   document.getElementById('out').style.display='block';
 }

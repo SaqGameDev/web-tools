@@ -18,6 +18,6 @@ function checkContract(){
   boxes.forEach(function(b){if(b.checked)done++;});
   var pct=Math.round(done/boxes.length*100);
   var msg=pct===100?'Contract covers everything on the list — good to go.':pct>=70?'Mostly covered — add the missing '+(boxes.length-done)+' clause(s) before you sign.':'Too many gaps — do not start work until the missing clauses are added.';
-  document.getElementById('out').innerHTML='<b>'+done+' of '+boxes.length+' clauses covered ('+pct+'%)</b><br>'+msg;
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px"><b>'+done+' of '+boxes.length+' clauses covered ('+pct+'%)</b></p>'+msg;
   document.getElementById('out').style.display='block';
 }

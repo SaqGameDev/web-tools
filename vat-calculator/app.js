@@ -13,10 +13,11 @@ window.WT = {
 function calcVAT(){
   var amt=+document.getElementById('amt').value||0, rate=(+document.getElementById('rate').value||0)/100;
   var dir=document.getElementById('dir').value;
+  var fmt=function(n){return n.toLocaleString([],{minimumFractionDigits:2,maximumFractionDigits:2});};
   if(amt<=0){alert('Enter an amount.');return;}
   if(dir==='add'){var vat=amt*rate;
-    document.getElementById('out').innerHTML='VAT: <b>$'+vat.toFixed(2)+'</b><br>Total with VAT: <b>$'+(amt+vat).toFixed(2)+'</b>';}
+    document.getElementById('out').innerHTML='VAT: <b>$'+fmt(vat)+'</b><p style="font-size:24px;margin:8px 0 0">Total with VAT: <b>$'+fmt(amt+vat)+'</b></p>';}
   else {var base=amt/(1+rate), vat2=amt-base;
-    document.getElementById('out').innerHTML='Price before VAT: <b>$'+base.toFixed(2)+'</b><br>VAT included: <b>$'+vat2.toFixed(2)+'</b>';}
+    document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Price before VAT: <b>$'+fmt(base)+'</b></p>VAT included: <b>$'+fmt(vat2)+'</b>';}
   document.getElementById('out').style.display='block';
 }
