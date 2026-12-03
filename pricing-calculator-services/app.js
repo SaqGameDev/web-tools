@@ -15,6 +15,7 @@ function priceService(){
   var mat=+document.getElementById('mat').value||0, margin=(+document.getElementById('margin').value||0)/100;
   if(cost<=0||hours<=0){alert('Enter your hourly cost and hours.');return;}
   var base=cost*hours+mat, price=base*(1+margin);
-  document.getElementById('out').innerHTML='True cost of the job: <b>$'+base.toFixed(2)+'</b> ($'+(cost*hours).toFixed(2)+' labour + $'+mat.toFixed(2)+' materials)<br>With '+((margin*100).toFixed(0))+'% profit: <b>charge $'+price.toFixed(2)+'</b><br>Profit on the job: <b>$'+(price-base).toFixed(2)+'</b>';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='True cost of the job: <b>$'+m(base)+'</b> ($'+m(cost*hours)+' labour + $'+m(mat)+' materials)<br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">With '+((margin*100).toFixed(0))+'% profit: charge $'+m(price)+'</p>Profit on the job: <b>$'+m(price-base)+'</b>';
   document.getElementById('out').style.display='block';
 }

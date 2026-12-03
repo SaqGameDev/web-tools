@@ -18,8 +18,8 @@ function buildWHInv(){
   var total=WHROWS.reduce(function(s,r){return s+r.h*r.r;},0);
   var hours=WHROWS.reduce(function(s,r){return s+r.h;},0);
   document.getElementById('preview').innerHTML='<h3>INVOICE — WORKED HOURS</h3><p><b>From:</b> '+document.getElementById('biz').value+'<br><b>To:</b> '+(document.getElementById('client').value||'—')+'<br><b>Date:</b> '+new Date().toLocaleDateString()+'</p><table><tr><th>Date</th><th>Hours</th><th>Rate</th><th>Note</th><th>Amount</th></tr>'
-    +WHROWS.map(function(r){return '<tr><td>'+r.d+'</td><td>'+r.h+'</td><td>$'+r.r.toFixed(2)+'</td><td>'+r.n+'</td><td>$'+(r.h*r.r).toFixed(2)+'</td></tr>';}).join('')
-    +'</table><p>Total hours: <b>'+hours+'</b><br><b>Total due: $'+total.toFixed(2)+'</b></p>';
+    +WHROWS.map(function(r){return '<tr><td>'+r.d+'</td><td>'+r.h+'</td><td>$'+r.r.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</td><td>'+r.n+'</td><td>$'+(r.h*r.r).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</td></tr>';}).join('')
+    +'</table><p>Total hours: <b>'+hours+'</b></p><p style="font-size:24px;font-weight:700;margin:8px 0">Total due: $'+total.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
   document.getElementById('csvBtn').style.display='inline-block';

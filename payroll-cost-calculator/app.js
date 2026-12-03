@@ -16,6 +16,7 @@ function calcPayroll(){
   var other=+document.getElementById('other').value||0;
   if(n<=0||sal<=0){alert('Enter employees and salary.');return;}
   var salTotal=n*sal, taxTotal=salTotal*tax, benTotal=n*ben, total=salTotal+taxTotal+benTotal+other;
-  document.getElementById('out').innerHTML='Salaries: <b>$'+salTotal.toLocaleString()+'/yr</b><br>Employer tax: $'+taxTotal.toLocaleString()+'/yr<br>Benefits: $'+benTotal.toLocaleString()+'/yr<br>Other: $'+other.toLocaleString()+'/yr<br><b>Total payroll cost: $'+total.toLocaleString()+'/yr ($'+(total/12).toFixed(2)+'/month)</b><br>True cost per employee: <b>$'+(total/n).toFixed(2)+'/yr</b> — vs $'+sal.toLocaleString()+' salary alone.';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='Salaries: <b>$'+m(salTotal)+'/yr</b><br>Employer tax: $'+m(taxTotal)+'/yr<br>Benefits: $'+m(benTotal)+'/yr<br>Other: $'+m(other)+'/yr<br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">Total payroll cost: $'+m(total)+'/yr</p><p style="margin:0 0 8px">($'+m(total/12)+'/month)</p>True cost per employee: <b>$'+m(total/n)+'/yr</b> — vs $'+m(sal)+' salary alone.';
   document.getElementById('out').style.display='block';
 }

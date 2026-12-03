@@ -20,8 +20,9 @@ function clearBill(){if(confirm('Clear all logged hours?')){localStorage.removeI
 function renderHB(){var b=HB(), byClient={};
   b.forEach(function(x){byClient[x.c]=byClient[x.c]||{h:0,v:0}; byClient[x.c].h+=x.h; byClient[x.c].v+=x.h*x.r;});
   var total=Object.keys(byClient).reduce(function(s,c){return s+byClient[c].v;},0);
-  document.getElementById('out').innerHTML='<h3>Unbilled total: <b>$'+total.toFixed(2)+'</b></h3>'
-    +Object.keys(byClient).map(function(c){return '<p>'+c+': '+byClient[c].h+'h — $'+byClient[c].v.toFixed(2)+'</p>';}).join('')
-    +'<hr>'+b.map(function(x){return '<p>'+x.d+' — '+x.c+' — '+x.t+' — '+x.h+'h × $'+x.r+' = $'+(x.h*x.r).toFixed(2)+'</p>';}).join('');
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Unbilled total: <b>$'+m(total)+'</b></h3>'
+    +Object.keys(byClient).map(function(c){return '<p>'+c+': '+byClient[c].h+'h — $'+m(byClient[c].v)+'</p>';}).join('')
+    +'<hr>'+b.map(function(x){return '<p>'+x.d+' — '+x.c+' — '+x.t+' — '+x.h+'h × $'+x.r+' = $'+m(x.h*x.r)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderHB();

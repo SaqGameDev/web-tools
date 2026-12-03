@@ -16,6 +16,7 @@ function calcEmp(){
   var hrs=+document.getElementById('hrs').value||0;
   if(sal<=0){alert('Enter a salary.');return;}
   var total=sal+sal*tax+ben+equip, hourly=hrs>0?total/(hrs*52):0;
-  document.getElementById('out').innerHTML='Salary: $'+sal.toLocaleString()+'<br>Employer tax: $'+(sal*tax).toLocaleString()+'<br>Benefits: $'+ben.toLocaleString()+'<br>Equipment + training: $'+equip.toLocaleString()+'<br><b>True first-year cost: $'+total.toLocaleString()+'</b> ($'+(total/12).toFixed(2)+'/month)<br>That is <b>$'+hourly.toFixed(2)+' per working hour</b> — not $'+(sal/(hrs*52)).toFixed(2)+'.';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='Salary: $'+m(sal)+'<br>Employer tax: $'+m(sal*tax)+'<br>Benefits: $'+m(ben)+'<br>Equipment + training: $'+m(equip)+'<br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">True first-year cost: $'+m(total)+'</p><p style="margin:0 0 8px">($'+m(total/12)+'/month)</p>That is <b>$'+m(hourly)+' per working hour</b> — not $'+m(sal/(hrs*52))+'.';
   document.getElementById('out').style.display='block';
 }
