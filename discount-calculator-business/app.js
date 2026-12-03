@@ -15,6 +15,6 @@ function calcDisc(){
   var qty=+document.getElementById('qty').value||1;
   if(price<=0){alert('Enter an original price.');return;}
   var sale=price*(1-disc), save=price-sale;
-  document.getElementById('out').innerHTML='Sale price each: <b>$'+sale.toFixed(2)+'</b><br>You save: <b>$'+save.toFixed(2)+'</b> per item ('+((disc*100).toFixed(0))+'%)<br>Total for '+qty+': <b>$'+(sale*qty).toFixed(2)+'</b> (was $'+(price*qty).toFixed(2)+')';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Sale price each: <b>$'+sale.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>You save: <b>$'+save.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b> per item ('+((disc*100).toFixed(0))+'%)<br>Total for '+qty+': <b>$'+(sale*qty).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b> (was $'+(price*qty).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+')';
   document.getElementById('out').style.display='block';
 }

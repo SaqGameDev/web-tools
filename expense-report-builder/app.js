@@ -20,7 +20,7 @@ function addExpR(){var d=document.getElementById('edate').value, s=document.getE
 function buildReport(){var e=ER(), total=e.reduce(function(s,x){return s+x.a;},0), byCat={};
   e.forEach(function(x){byCat[x.c]=(byCat[x.c]||0)+x.a;});
   document.getElementById('preview').innerHTML='<h3>EXPENSE REPORT</h3><p><b>Employee:</b> '+(document.getElementById('emp').value||'—')+'<br><b>Company:</b> '+(document.getElementById('co').value||'—')+'<br><b>Date:</b> '+new Date().toLocaleDateString()+'</p><table><tr><th>Date</th><th>Description</th><th>Category</th><th>Amount</th></tr>'
-    +e.map(function(x){return '<tr><td>'+x.d+'</td><td>'+x.s+'</td><td>'+x.c+'</td><td>$'+x.a.toFixed(2)+'</td></tr>';}).join('')
-    +'</table><p>'+Object.keys(byCat).map(function(c){return c+': $'+byCat[c].toFixed(2);}).join(' • ')+'</p><p><b>Total to reimburse: $'+total.toFixed(2)+'</b></p>';
+    +e.map(function(x){return '<tr><td>'+x.d+'</td><td>'+x.s+'</td><td>'+x.c+'</td><td>$'+x.a.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</td></tr>';}).join('')
+    +'</table><p>'+Object.keys(byCat).map(function(c){return c+': $'+byCat[c].toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}).join(' • ')+'</p><p style="font-size:24px;margin:12px 0 0"><b>Total to reimburse: $'+total.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';}

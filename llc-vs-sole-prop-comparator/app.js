@@ -25,6 +25,6 @@ function compareStruct(){
     +'<tr><td>Personal liability</td><td>You are the business — your assets are at risk</td><td>Business is separate — your assets are shielded</td></tr>'
     +'<tr><td>Tax</td><td>Simple, on your personal return</td><td>Flexible — can stay simple or elect corporate tax</td></tr>'
     +'<tr><td>Credibility</td><td>Fine for small gigs</td><td>Looks more established to clients and banks</td></tr></table>'
-    +'<p><b>For you: '+win+' looks like the better fit</b> (score LLC '+llc+' vs sole prop '+sole+').</p>';
+    +'<p style="font-size:20px;margin:12px 0 0"><b>For you: '+win+' looks like the better fit</b> (score LLC '+llc+' vs sole prop '+sole+').</p>';
   document.getElementById('out').style.display='block';
 }

@@ -15,8 +15,8 @@ function calcTax2(){
   var dir=document.getElementById('dir').value;
   if(amt<=0){alert('Enter an amount.');return;}
   if(dir==='add'){var tax=amt*rate;
-    document.getElementById('out').innerHTML='Tax: <b>$'+tax.toFixed(2)+'</b><br>Total with tax: <b>$'+(amt+tax).toFixed(2)+'</b>';}
+    document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Total with tax: <b>$'+(amt+tax).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>Tax: <b>$'+tax.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b>';}
   else {var base=amt/(1+rate), tax2=amt-base;
-    document.getElementById('out').innerHTML='Price before tax: <b>$'+base.toFixed(2)+'</b><br>Tax included: <b>$'+tax2.toFixed(2)+'</b>';}
+    document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Price before tax: <b>$'+base.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>Tax included: <b>$'+tax2.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b>';}
   document.getElementById('out').style.display='block';
 }

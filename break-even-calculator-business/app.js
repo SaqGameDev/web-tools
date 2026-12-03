@@ -16,6 +16,6 @@ function calcBE(){
   var margin=price-vc;
   if(margin<=0){document.getElementById('out').innerHTML='Your price ($'+price+') does not cover the variable cost ($'+vc+') — every sale loses money. Raise the price or cut the cost first.';document.getElementById('out').style.display='block';return;}
   var units=Math.ceil(fixed/margin), revenue=units*price;
-  document.getElementById('out').innerHTML='Profit per unit: <b>$'+margin.toFixed(2)+'</b><br>Break-even: <b>'+units+' units per month</b><br>Break-even revenue: <b>$'+revenue.toFixed(2)+'/month</b> ('+(units/30).toFixed(1)+' a day)<br><span class="muted">Sell more than '+units+' a month and every extra sale is profit.</span>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Break-even: <b>'+units.toLocaleString()+' units per month</b></p>Profit per unit: <b>$'+margin.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b><br>Break-even revenue: <b>$'+revenue.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'/month</b> ('+(units/30).toFixed(1)+' a day)<br><span class="muted">Sell more than '+units+' a month and every extra sale is profit.</span>';
   document.getElementById('out').style.display='block';
 }

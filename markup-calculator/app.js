@@ -14,6 +14,6 @@ function calcMarkup(){
   var cost=+document.getElementById('cost').value||0, mk=(+document.getElementById('markup').value||0)/100;
   if(cost<=0){alert('Enter a cost.');return;}
   var price=cost*(1+mk);
-  document.getElementById('out').innerHTML='Selling price: <b>$'+price.toFixed(2)+'</b><br>Profit per sale: <b>$'+(price-cost).toFixed(2)+'</b>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Selling price: <b>$'+price.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>Profit per sale: <b>$'+(price-cost).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b>';
   document.getElementById('out').style.display='block';
 }
