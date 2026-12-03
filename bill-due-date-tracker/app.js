@@ -20,8 +20,8 @@ function clearBills(){if(confirm('Delete all bills?')){localStorage.removeItem('
 function renderBills(){var b=BL().sort(function(x,y){return x.d-y.d;});
   var today=new Date().getDate();
   var total=b.reduce(function(s,x){return s+x.a;},0);
-  document.getElementById('out').innerHTML='<h3>Total bills: <b>$'+total.toFixed(2)+'/month</b></h3>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Total bills: <b>$'+total.toFixed(2)+'/month</b></p>'
     +b.map(function(x){var due=x.d>=today?x.d-today:x.d+30-today;
-      return '<p>Day '+x.d+' — '+x.n+' — $'+x.a+(due<=3?' — <b>due in '+due+' day'+(due===1?'':'s')+'!</b>':' — due in '+due+' days')+'</p>';}).join('');
+      return '<p>Day '+x.d+' — '+x.n+' — $'+x.a.toFixed(2)+(due<=3?' — <b>due in '+due+' day'+(due===1?'':'s')+'!</b>':' — due in '+due+' days')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBills();

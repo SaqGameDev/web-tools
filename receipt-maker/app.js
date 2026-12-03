@@ -18,7 +18,7 @@ function makeReceipt(){
   var no='R-'+Date.now().toString().slice(-6);
   document.getElementById('preview').innerHTML='<h3>RECEIPT '+no+'</h3><p><b>Seller:</b> '+document.getElementById('seller').value+'<br><b>Customer:</b> '+(document.getElementById('buyer').value||'—')+'<br><b>Date:</b> '+new Date().toLocaleDateString()+'<br><b>Paid by:</b> '+document.getElementById('pm').value+'</p><table><tr><th>Item</th><th>Qty</th><th>Price</th><th>Amount</th></tr>'
     +rows.map(function(r){return '<tr><td>'+r.d+'</td><td>'+r.q+'</td><td>$'+r.pr.toFixed(2)+'</td><td>$'+(r.q*r.pr).toFixed(2)+'</td></tr>';}).join('')
-    +'</table><p><b>Total paid: $'+total.toFixed(2)+'</b></p><p class="muted">Thank you for your purchase.</p>';
+    +'</table><p style="font-size:20px;margin:12px 0 0"><b>Total paid: $'+total.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p><p class="muted">Thank you for your purchase.</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

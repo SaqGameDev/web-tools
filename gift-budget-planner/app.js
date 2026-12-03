@@ -18,8 +18,8 @@ function addPerson(){var n=document.getElementById('pname').value.trim(), a=+doc
 function clearGift(){if(confirm('Clear the gift list?')){localStorage.removeItem('wt_gifts'); renderGB();}}
 function renderGB(){var p=GB(), budget=+document.getElementById('budget').value||0;
   var total=p.reduce(function(s,x){return s+x.a;},0);
-  document.getElementById('out').innerHTML='<h3>Budget: $'+budget+' — Planned: <b>$'+total+'</b> — Left: <b>$'+(budget-total)+'</b></h3>'
-    +p.map(function(x){return '<p>'+x.n+' — $'+x.a+'</p>';}).join('')
-    +(total>budget?'<p><b>Over budget by $'+(total-budget)+' — trim a gift.</b></p>':'');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Left to spend: <b>$'+(budget-total).toLocaleString()+'</b></p>Budget: $'+budget.toLocaleString()+' — Planned: <b>$'+total.toLocaleString()+'</b><br>'
+    +p.map(function(x){return '<p>'+x.n+' — $'+x.a.toLocaleString()+'</p>';}).join('')
+    +(total>budget?'<p><b>Over budget by $'+(total-budget).toLocaleString()+' — trim a gift.</b></p>':'');
   document.getElementById('out').style.display='block';}
 renderGB();

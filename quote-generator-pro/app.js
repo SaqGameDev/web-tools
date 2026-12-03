@@ -19,7 +19,7 @@ function makeQuote(){
   var exp=new Date(); exp.setDate(exp.getDate()+(+document.getElementById('valid').value||0));
   document.getElementById('preview').innerHTML='<h3>QUOTE</h3><p><b>From:</b> '+document.getElementById('biz').value+'<br><b>To:</b> '+(document.getElementById('client').value||'—')+'<br><b>Date:</b> '+new Date().toLocaleDateString()+'<br><b>Valid until:</b> '+exp.toLocaleDateString()+'</p><table><tr><th>Item</th><th>Qty</th><th>Price</th><th>Amount</th></tr>'
     +rows.map(function(r){return '<tr><td>'+r.d+'</td><td>'+r.q+'</td><td>$'+r.pr.toFixed(2)+'</td><td>$'+(r.q*r.pr).toFixed(2)+'</td></tr>';}).join('')
-    +'</table><p>Subtotal: $'+sub.toFixed(2)+'<br>Tax: $'+tax.toFixed(2)+'<br><b>Quote total: $'+total.toFixed(2)+'</b></p>';
+    +'</table><p>Subtotal: $'+sub.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'<br>Tax: $'+tax.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</p><p style="font-size:20px;margin:12px 0 0"><b>Quote total: $'+total.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
