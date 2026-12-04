@@ -18,7 +18,7 @@ function addDream(){var d=document.getElementById('dream').value.trim();
   document.getElementById('dream').value=''; renderVB();}
 function clearBoard(){if(confirm('Clear the whole board?')){localStorage.removeItem('wt_vision'); renderVB();}}
 function renderVB(){var b=VB();
-  document.getElementById('out').innerHTML='<h3>MY VISION BOARD — '+b.length+' dream(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MY VISION BOARD — '+b.length+' dream(s)</h3>'
     +b.map(function(x){return '<p style="border-left:4px solid #2563eb;padding-left:8px"><b>'+x.d+'</b> — '+x.a+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderVB();

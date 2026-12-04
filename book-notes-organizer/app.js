@@ -18,7 +18,7 @@ function addNote(){var b=document.getElementById('book').value.trim(), n=documen
   document.getElementById('note').value=''; renderBN();}
 function clearNotes(){if(confirm('Clear all notes?')){localStorage.removeItem('wt_booknotes'); renderBN();}}
 function renderBN(){var a=BN();
-  document.getElementById('out').innerHTML='<h3>'+a.length+' note(s) saved</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+a.length+' note(s) saved</h3>'
     +a.map(function(x){return '<p><b>'+x.b+'</b>'+(x.p?' (p.'+x.p+')':'')+' — '+x.n+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBN();

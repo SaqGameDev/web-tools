@@ -14,7 +14,7 @@ function buildMonth(){
   var month=document.getElementById('month').value||'';
   var goals=document.getElementById('goals').value.split('\n').filter(function(x){return x.trim();});
   var dates=document.getElementById('dates').value.split('\n').filter(function(x){return x.trim();});
-  document.getElementById('preview').innerHTML='<h3>PLAN FOR '+month+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">PLAN FOR '+month+'</h3>'
     +'<p><b>Goals:</b></p>'+goals.map(function(x,i){return '<p>'+(i+1)+'. '+x.trim()+'</p>';}).join('')
     +'<p><b>Key dates:</b></p>'+dates.map(function(x){return '<p>• '+x.trim()+'</p>';}).join('');
   document.getElementById('preview').style.display='block';

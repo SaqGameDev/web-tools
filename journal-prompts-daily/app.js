@@ -24,7 +24,7 @@ var PROMPTS=[
 function showPrompt(){
   var day=Math.floor(Date.now()/86400000);
   var p=PROMPTS[day%PROMPTS.length];
-  document.getElementById('out').innerHTML='<h3>Prompt for today</h3><p><b>'+p+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>Prompt for today</h3><p style="font-size:24px"><b>'+p+'</b></p>';
   document.getElementById('out').style.display='block';
 }
 function saveEntry(){var e=document.getElementById('entry').value.trim();

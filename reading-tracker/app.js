@@ -11,6 +11,7 @@ window.WT = {
 
 
 function BK(){try{return JSON.parse(localStorage.getItem('wt_books')||'[]');}catch(e){return [];}}
+function m(n,mn,mx){return n.toLocaleString('en-US',{minimumFractionDigits:mn,maximumFractionDigits:mx});}
 function addBook(){var b=document.getElementById('book').value.trim(), total=+document.getElementById('total').value||0, page=+document.getElementById('page').value||0;
   if(!b||!total){alert('Enter a book and total pages.');return;}
   var books=BK(); var found=books.find(function(x){return x.b===b;});
@@ -19,6 +20,6 @@ function addBook(){var b=document.getElementById('book').value.trim(), total=+do
 function clearBooks(){if(confirm('Clear all books?')){localStorage.removeItem('wt_books'); renderBK();}}
 function renderBK(){var books=BK();
   document.getElementById('out').innerHTML='<h3>'+books.length+' book(s) on the go</h3>'
-    +books.map(function(x){var pct=Math.min(100,Math.round(x.page/x.total*100)); return '<p><b>'+x.b+'</b> — page '+x.page+' of '+x.total+' ('+pct+'%) — '+(x.total-x.page)+' pages left</p>';}).join('');
+    +books.map(function(x){var pct=Math.min(100,Math.round(x.page/x.total*100)); return '<p><b>'+x.b+'</b> — page '+m(x.page,0,0)+' of '+m(x.total,0,0)+' (<span style="font-size:26px">'+pct+'%</span>) — '+m(x.total-x.page,0,0)+' pages left</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBK();

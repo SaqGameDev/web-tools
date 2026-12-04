@@ -18,7 +18,7 @@ function addGratitude(){var t=document.getElementById('items').value.trim();
   document.getElementById('items').value=''; renderGJ();}
 function clearGratitude(){if(confirm('Clear the whole journal?')){localStorage.removeItem('wt_gratitude'); renderGJ();}}
 function renderGJ(){var g=GJ();
-  document.getElementById('out').innerHTML='<h3>'+g.length+' day(s) of gratitude</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+g.length+' day(s) of gratitude</h3>'
     +g.slice(-5).reverse().map(function(x){return '<p><b>'+x.d+':</b><br>'+x.t.replace(/\n/g,'<br>')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderGJ();
