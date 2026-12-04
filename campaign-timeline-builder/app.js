@@ -15,6 +15,6 @@ function makeTimeline(){
   var launch=document.getElementById('launch').value;
   var tasks=document.getElementById('tasks').value.split(',').map(function(s){return s.trim();}).filter(function(s){return s;});
   if(!campaign||!launch||!tasks.length){alert('Fill in campaign, launch date and tasks.');return;}
-  document.getElementById('out').innerHTML='<h3>CAMPAIGN TIMELINE — '+campaign+'</h3><p>Launch: '+launch+'.</p><ol><li>'+tasks.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CAMPAIGN TIMELINE — '+campaign+'</h3><p>Launch: '+launch+'.</p><ol><li>'+tasks.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

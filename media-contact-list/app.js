@@ -19,6 +19,6 @@ function addMediaContact(){
   if(!name||!outlet||!email){alert('Fill in name, outlet and email.');return;}
   var list=loadMediaContacts(); list.push({name:name, outlet:outlet, email:email});
   localStorage.setItem('wt_mediacontacts', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>MEDIA CONTACTS</h3><p>'+list.length+' contact(s) on your list.</p><p>Latest: '+name+' at '+outlet+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEDIA CONTACTS</h3><p>'+list.length+' contact(s) on your list.</p><p>Latest: '+name+' at '+outlet+'.</p>';
   document.getElementById('out').style.display='block';
 }

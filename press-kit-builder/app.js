@@ -15,7 +15,7 @@ function makePressKit(){
   var contact=document.getElementById('contact').value.trim();
   var tagline=document.getElementById('tagline').value.trim();
   if(!brand||!contact||!tagline){alert('Fill in brand, contact and tagline.');return;}
-  document.getElementById('out').innerHTML='<h3>PRESS KIT — '+brand+'</h3><p>'+tagline+'.</p><p>Press contact: '+contact+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PRESS KIT — '+brand+'</h3><p>'+tagline+'.</p><p>Press contact: '+contact+'.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

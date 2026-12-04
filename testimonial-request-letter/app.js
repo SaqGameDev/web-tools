@@ -15,7 +15,7 @@ function makeTestimonialRequest(){
   var customer=document.getElementById('customer').value.trim();
   var product=document.getElementById('product').value.trim();
   if(!business||!customer||!product){alert('Fill in business, customer and product.');return;}
-  document.getElementById('out').innerHTML='<h3>TESTIMONIAL REQUEST LETTER (DRAFT)</h3><p>Dear '+customer+',</p><p>Thank you for buying '+product+' from '+business+'. Would you share a few words about it? Your testimonial helps other players find us.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TESTIMONIAL REQUEST LETTER (DRAFT)</h3><p>Dear '+customer+',</p><p>Thank you for buying '+product+' from '+business+'. Would you share a few words about it? Your testimonial helps other players find us.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

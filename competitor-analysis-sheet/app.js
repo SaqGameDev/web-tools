@@ -16,7 +16,7 @@ function makeCompetitorSheet(){
   var strength=document.getElementById('strength').value.trim();
   var weakness=document.getElementById('weakness').value.trim();
   if(!yours||!competitor||!strength||!weakness){alert('Fill in all fields.');return;}
-  document.getElementById('out').innerHTML='<h3>COMPETITOR ANALYSIS</h3><p><b>'+yours+'</b> vs <b>'+competitor+'</b>.</p><p>Their strength: '+strength+'. Their weakness: '+weakness+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COMPETITOR ANALYSIS</h3><p><b>'+yours+'</b> vs <b>'+competitor+'</b>.</p><p>Their strength: '+strength+'. Their weakness: '+weakness+'.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

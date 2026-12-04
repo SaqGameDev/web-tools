@@ -16,7 +16,7 @@ function makePersona(){
   var job=document.getElementById('job').value.trim();
   var pain=document.getElementById('pain').value.trim();
   if(!name||!age||!job||!pain){alert('Fill in name, age, job and pain.');return;}
-  document.getElementById('out').innerHTML='<h3>CUSTOMER PERSONA — '+name+'</h3><p>Age '+age+', '+job+'. Biggest pain: '+pain+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CUSTOMER PERSONA — '+name+'</h3><p>Age '+age+', '+job+'. Biggest pain: '+pain+'.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

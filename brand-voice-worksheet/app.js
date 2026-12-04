@@ -15,7 +15,7 @@ function makeBrandVoice(){
   var tone=document.getElementById('tone').value;
   var words=document.getElementById('words').value.trim();
   if(!brand||!words){alert('Fill in brand and three words.');return;}
-  document.getElementById('out').innerHTML='<h3>BRAND VOICE — '+brand+'</h3><p>Tone: '+tone+'. Voice words: '+words+'.</p><p>Use this voice in every post, email and ad.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BRAND VOICE — '+brand+'</h3><p>Tone: '+tone+'. Voice words: '+words+'.</p><p>Use this voice in every post, email and ad.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
