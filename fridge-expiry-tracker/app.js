@@ -20,7 +20,7 @@ function addFridge(){var item=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; renderFridge();}
 function clearFridge(){if(confirm('Clear the whole fridge?')){localStorage.removeItem('wt_fridge'); renderFridge();}}
 function renderFridge(){var a=FR().sort(function(x,y){return x.expiry<y.expiry?-1:1;});
-  document.getElementById('out').innerHTML='<h3>FRIDGE — '+a.length+' item(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FRIDGE — '+a.length+' item(s)</h3>'
     +a.map(function(i){var d=daysUntil(i.expiry); return '<p>'+i.item+' — expires '+i.expiry+' ('+(d<0?'expired '+Math.abs(d)+' day(s) ago':d===0?'today':d+' day(s) left')+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFridge();

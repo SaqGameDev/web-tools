@@ -21,7 +21,7 @@ function addPantry(){var item=document.getElementById('item').value.trim();
 function clearPantry(){if(confirm('Clear the whole pantry?')){localStorage.removeItem('wt_pantry'); renderPantry();}}
 function renderPantry(){var a=PN();
   var low=lowStock(a);
-  document.getElementById('out').innerHTML='<h3>PANTRY — '+a.length+' item(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PANTRY — '+a.length+' item(s)</h3>'
     +(low.length?'<p><b>Low stock:</b> '+low.map(function(i){return i.item;}).join(', ')+'</p>':'')
     +a.map(function(i){return '<p>'+i.item+' — '+i.qty+'</p>';}).join('');
   document.getElementById('out').style.display='block';}

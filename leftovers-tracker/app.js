@@ -20,7 +20,7 @@ function addLeftover(){var dish=document.getElementById('dish').value.trim();
   document.getElementById('dish').value=''; renderLeftovers();}
 function clearLeftovers(){if(confirm('Clear all leftovers?')){localStorage.removeItem('wt_leftovers'); renderLeftovers();}}
 function renderLeftovers(){var a=LO();
-  document.getElementById('out').innerHTML='<h3>LEFTOVERS — '+a.length+' dish(es)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LEFTOVERS — '+a.length+' dish(es)</h3>'
     +a.map(function(l){var age=ageDays(l.cooked); return '<p>'+l.dish+' — cooked '+l.cooked+' ('+age+' day(s) ago)'+(age>=3?' — <b>eat today or throw it out</b>':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderLeftovers();

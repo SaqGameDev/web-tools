@@ -18,7 +18,7 @@ function addGrocery(){var item=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; renderGrocery();}
 function clearGrocery(){if(confirm('Clear the whole list?')){localStorage.removeItem('wt_grocery'); renderGrocery();}}
 function renderGrocery(){var a=GL();
-  document.getElementById('out').innerHTML='<h3>GROCERY LIST — '+a.length+' item(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GROCERY LIST — '+a.length+' item(s)</h3>'
     +a.map(function(i){return '<p>['+i.cat+'] '+i.item+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

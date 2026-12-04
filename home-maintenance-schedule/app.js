@@ -21,7 +21,7 @@ function addMaintenance(){var task=document.getElementById('task').value.trim();
   document.getElementById('task').value=''; renderMaintenance();}
 function clearMaintenance(){if(confirm('Clear all tasks?')){localStorage.removeItem('wt_maintenance'); renderMaintenance();}}
 function renderMaintenance(){var a=HM();
-  document.getElementById('out').innerHTML='<h3>HOME MAINTENANCE — '+a.length+' task(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HOME MAINTENANCE — '+a.length+' task(s)</h3>'
     +a.map(function(t){return '<p>'+t.task+' — every '+t.interval+' months, next due '+nextDue(t.last, t.interval)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderMaintenance();

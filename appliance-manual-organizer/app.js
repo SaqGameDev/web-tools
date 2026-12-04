@@ -11,6 +11,7 @@ window.WT = {
 
 
 function AM(){try{return JSON.parse(localStorage.getItem('wt_manuals')||'[]');}catch(e){return [];}}
+function heroH(t){return '<h3 style="font-size:24px">'+t+'</h3>';}
 function findManual(manuals, query){var q=query.toLowerCase(); return manuals.filter(function(m){return m.appliance.toLowerCase().indexOf(q)>=0||m.model.toLowerCase().indexOf(q)>=0;});}
 function addManual(){var appliance=document.getElementById('appliance').value.trim();
   var model=document.getElementById('model').value.trim();
@@ -21,12 +22,12 @@ function addManual(){var appliance=document.getElementById('appliance').value.tr
 function searchManuals(){var q=document.getElementById('search').value.trim();
   if(!q){alert('Enter what to search for.');return;}
   var found=findManual(AM(), q);
-  document.getElementById('out').innerHTML='<h3>MANUALS — "'+q+'"</h3>'
+  document.getElementById('out').innerHTML=heroH('MANUALS — "'+q+'"')
     +(found.length?found.map(function(m){return '<p><b>'+m.appliance+' ('+m.model+'):</b> '+(m.where||'location not noted')+'</p>';}).join(''):'<p>No manual logged for that.</p>');
   document.getElementById('out').style.display='block';}
 function clearManuals(){if(confirm('Clear all manuals?')){localStorage.removeItem('wt_manuals'); renderManuals();}}
 function renderManuals(){var a=AM();
-  document.getElementById('out').innerHTML='<h3>APPLIANCE MANUALS — '+a.length+' logged</h3>'
+  document.getElementById('out').innerHTML=heroH('APPLIANCE MANUALS — '+a.length+' logged')
     +a.map(function(m){return '<p><b>'+m.appliance+' ('+m.model+'):</b> '+(m.where||'location not noted')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderManuals();

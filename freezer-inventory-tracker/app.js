@@ -19,7 +19,7 @@ function addFreezer(){var item=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; renderFreezer();}
 function clearFreezer(){if(confirm('Clear the whole freezer?')){localStorage.removeItem('wt_freezer'); renderFreezer();}}
 function renderFreezer(){var a=FZ().sort(function(x,y){return x.frozen<y.frozen?-1:1;});
-  document.getElementById('out').innerHTML='<h3>FREEZER — '+a.length+' item(s), oldest first</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FREEZER — '+a.length+' item(s), oldest first</h3>'
     +a.map(function(i){return '<p>'+i.item+' — frozen '+i.frozen+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFreezer();

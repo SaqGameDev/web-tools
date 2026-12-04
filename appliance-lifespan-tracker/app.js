@@ -18,6 +18,6 @@ function calcLifespan(){
   if(isNaN(bought)||isNaN(lifespan)){alert('Enter a bought year and a lifespan.');return;}
   var year=new Date().getFullYear();
   var left=remainingLife(bought, lifespan, year);
-  document.getElementById('out').innerHTML='<h3>LIFESPAN — '+appliance+'</h3><p>Bought '+bought+', expected life '+lifespan+' years.</p><p>'+(left>0?'About <b>'+left+' year(s)</b> left.':left===0?'Due for replacement this year.':'Past its expected life by '+Math.abs(left)+' year(s) — budget for a replacement.')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LIFESPAN — '+appliance+'</h3><p>Bought '+bought+', expected life '+lifespan+' years.</p><p>'+(left>0?'About <b>'+left+' year(s)</b> left.':left===0?'Due for replacement this year.':'Past its expected life by '+Math.abs(left)+' year(s) — budget for a replacement.')+'</p>';
   document.getElementById('out').style.display='block';
 }
