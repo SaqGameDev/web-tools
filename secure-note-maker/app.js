@@ -26,6 +26,6 @@ function makeSecureNote(){
   var pass=document.getElementById('pass').value;
   if(!note||!pass){alert('Fill in a note and a passphrase.');return;}
   var code=encodeNote(note, pass);
-  document.getElementById('out').innerHTML='<h3>SECURE NOTE</h3><p>Scrambled: <b>'+code+'</b></p><p>Keep the passphrase — only it unscrambles this note.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SECURE NOTE</h3><p>Scrambled: <b>'+code+'</b></p><p>Keep the passphrase — only it unscrambles this note.</p>';
   document.getElementById('out').style.display='block';
 }

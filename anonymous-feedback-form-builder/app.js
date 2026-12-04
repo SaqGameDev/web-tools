@@ -17,6 +17,6 @@ function buildFeedbackForm(){
   var question=document.getElementById('question').value.trim();
   if(!question){alert('Type a feedback question.');return;}
   var form=buildForm(question);
-  document.getElementById('out').innerHTML='<h3>ANONYMOUS FEEDBACK FORM</h3><p>'+form.replace(/\n/g, '<br>')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ANONYMOUS FEEDBACK FORM</h3><p>'+form.replace(/\n/g, '<br>')+'</p>';
   document.getElementById('out').style.display='block';
 }

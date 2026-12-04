@@ -21,6 +21,6 @@ function fileSteps(){
 }
 function showFileSteps(){
   var steps=fileSteps();
-  document.getElementById('out').innerHTML='<h3>FILE ENCRYPTION GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FILE ENCRYPTION GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

@@ -21,6 +21,6 @@ function incognitoFacts(){
 }
 function showIncognitoFacts(){
   var facts=incognitoFacts();
-  document.getElementById('out').innerHTML='<h3>PRIVATE BROWSING — THE TRUTH</h3><ol><li>'+facts.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PRIVATE BROWSING — THE TRUTH</h3><ol><li>'+facts.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

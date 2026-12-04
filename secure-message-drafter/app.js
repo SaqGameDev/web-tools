@@ -20,6 +20,6 @@ function checkDraft(){
   if(!msg){alert('Type a message to check.');return;}
   var result=draftCheck(msg);
   var verdict=result.sensitive ? 'Contains sensitive words — remove them or send through a secure channel.' : 'No sensitive words spotted — still double-check before sending.';
-  document.getElementById('out').innerHTML='<h3>MESSAGE DRAFT</h3><p>'+result.words+' word(s).</p><p>'+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3>MESSAGE DRAFT</h3><p style="font-size:24px">'+result.words+' word(s).</p><p>'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

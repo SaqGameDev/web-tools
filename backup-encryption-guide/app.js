@@ -21,6 +21,6 @@ function backupSteps(){
 }
 function showBackupSteps(){
   var steps=backupSteps();
-  document.getElementById('out').innerHTML='<h3>BACKUP ENCRYPTION GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BACKUP ENCRYPTION GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }
