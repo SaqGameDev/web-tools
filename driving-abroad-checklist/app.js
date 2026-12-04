@@ -16,10 +16,10 @@ function renderDriving(){
   var done=JSON.parse(localStorage.getItem('wt_driving')||'[]');
   document.getElementById('checks').innerHTML=DRIVING.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleDriving('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Driving abroad item: '+c+'" '+(on?'checked':'')+' onchange="toggleDriving('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, DRIVING.length);
-  document.getElementById('out').innerHTML='<h3>DRIVING ABROAD — '+pct+'%</h3><p>'+done.length+' of '+DRIVING.length+' checks done.'+(pct===100?' Ready to drive.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">DRIVING ABROAD — '+pct+'%</h3><p>'+done.length+' of '+DRIVING.length+' checks done.'+(pct===100?' Ready to drive.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleDriving(i){

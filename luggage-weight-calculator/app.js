@@ -22,7 +22,7 @@ function clearBags(){if(confirm('Clear all bags?')){localStorage.removeItem('wt_
 function renderBags(){var a=LG();
   var allowance=parseFloat(document.getElementById('allowance').value)||23;
   var total=totalWeight(a);
-  document.getElementById('out').innerHTML='<h3>LUGGAGE — '+a.length+' bag(s), '+total+' kg total</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LUGGAGE — '+a.length+' bag(s), '+total+' kg total</h3>'
     +a.map(function(b){return '<p>'+b.bag+' — '+b.weight+' kg</p>';}).join('')
     +'<p>'+(total>allowance?'<b>Over the '+allowance+' kg allowance by '+(Math.round((total-allowance)*100)/100)+' kg — move items or pay excess.</b>':'Within the '+allowance+' kg allowance.')+'</p>';
   document.getElementById('out').style.display='block';}

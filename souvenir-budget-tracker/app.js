@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function SB(){try{return JSON.parse(localStorage.getItem('wt_souvenirs')||'[]');}catch(e){return [];}}
 function remainingBudget(budget, spent){return Math.round((budget-spent)*100)/100;}
 function addSouvenir(){var person=document.getElementById('person').value.trim();
@@ -21,7 +22,7 @@ function addSouvenir(){var person=document.getElementById('person').value.trim()
   document.getElementById('person').value=''; renderSouvenirs();}
 function clearSouvenirs(){if(confirm('Clear all budgets?')){localStorage.removeItem('wt_souvenirs'); renderSouvenirs();}}
 function renderSouvenirs(){var a=SB();
-  document.getElementById('out').innerHTML='<h3>SOUVENIR BUDGETS — '+a.length+' person(s)</h3>'
-    +a.map(function(s){return '<p>'+s.person+' — budget '+s.budget+', spent '+s.spent+', <b>'+remainingBudget(s.budget, s.spent)+' left</b></p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SOUVENIR BUDGETS — '+a.length+' person(s)</h3>'
+    +a.map(function(s){return '<p>'+s.person+' — budget '+m(s.budget,2)+', spent '+m(s.spent,2)+', <b>'+m(remainingBudget(s.budget, s.spent),2)+' left</b></p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderSouvenirs();

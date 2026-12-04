@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function CR(){try{return JSON.parse(localStorage.getItem('wt_carrental')||'[]');}catch(e){return [];}}
 function rentalTotal(daily, days, insurance){return daily*days+insurance;}
 function addRental(){var company=document.getElementById('company').value.trim();
@@ -22,7 +23,7 @@ function addRental(){var company=document.getElementById('company').value.trim()
   document.getElementById('company').value=''; renderRentals();}
 function clearRentals(){if(confirm('Clear all rentals?')){localStorage.removeItem('wt_carrental'); renderRentals();}}
 function renderRentals(){var a=CR().sort(function(x,y){return rentalTotal(x.daily,x.days,x.insurance)-rentalTotal(y.daily,y.days,y.insurance);});
-  document.getElementById('out').innerHTML='<h3>CAR RENTALS — cheapest first, '+a.length+' compared</h3>'
-    +a.map(function(r){return '<p>'+r.company+' — '+r.daily+' x '+r.days+' days + '+r.insurance+' insurance = <b>'+rentalTotal(r.daily, r.days, r.insurance)+'</b></p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CAR RENTALS — cheapest first, '+a.length+' compared</h3>'
+    +a.map(function(r){return '<p>'+r.company+' — '+m(r.daily,2)+' x '+r.days+' days + '+m(r.insurance,2)+' insurance = <b>'+m(rentalTotal(r.daily, r.days, r.insurance),2)+'</b></p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderRentals();

@@ -16,10 +16,10 @@ function renderSafety(){
   var done=JSON.parse(localStorage.getItem('wt_safety')||'[]');
   document.getElementById('checks').innerHTML=SAFETY.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleSafety('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Travel safety check: '+c+'" '+(on?'checked':'')+' onchange="toggleSafety('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, SAFETY.length);
-  document.getElementById('out').innerHTML='<h3>TRAVEL SAFETY — '+pct+'%</h3><p>'+done.length+' of '+SAFETY.length+' checks done.'+(pct===100?' Travel safe.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">TRAVEL SAFETY — '+pct+'%</h3><p>'+done.length+' of '+SAFETY.length+' checks done.'+(pct===100?' Travel safe.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleSafety(i){

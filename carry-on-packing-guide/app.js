@@ -17,6 +17,6 @@ function checkCarryOn(){
   var depth=parseFloat(document.getElementById('depth').value);
   if(isNaN(length)||isNaN(width)||isNaN(depth)){alert('Enter length, width and depth.');return;}
   var fits=fitsCarryOn(length, width, depth);
-  document.getElementById('out').innerHTML='<h3>CARRY-ON — '+length+' × '+width+' × '+depth+' cm</h3><p>'+(fits?'<b>Fits</b> the usual 55 × 40 × 20 cm limit.':'<b>Does NOT fit</b> the usual 55 × 40 × 20 cm limit — check your airline or use a smaller bag.')+'</p><p>Liquids: 100 ml containers in one clear 1-litre bag.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CARRY-ON — '+length+' × '+width+' × '+depth+' cm</h3><p>'+(fits?'<b>Fits</b> the usual 55 × 40 × 20 cm limit.':'<b>Does NOT fit</b> the usual 55 × 40 × 20 cm limit — check your airline or use a smaller bag.')+'</p><p>Liquids: 100 ml containers in one clear 1-litre bag.</p>';
   document.getElementById('out').style.display='block';
 }

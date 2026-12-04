@@ -19,7 +19,7 @@ function addScrapPage(){var day=parseInt(document.getElementById('day').value,10
   document.getElementById('items').value=''; renderScrap();}
 function clearScrap(){if(confirm('Clear the plan?')){localStorage.removeItem('wt_scrapbook'); renderScrap();}}
 function renderScrap(){var a=SP().sort(function(x,y){return x.day-y.day;});
-  document.getElementById('out').innerHTML='<h3>SCRAPBOOK PLAN — '+a.length+' page(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SCRAPBOOK PLAN — '+a.length+' page(s)</h3>'
     +a.map(function(p){return '<p><b>Day '+p.day+':</b> '+p.items+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

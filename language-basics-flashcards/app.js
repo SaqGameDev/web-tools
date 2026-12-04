@@ -15,7 +15,7 @@ function flashcard(lang, word){return WORDS[lang][word];}
 function showFlashcards(){
   var lang=document.getElementById('lang').value;
   var w=WORDS[lang];
-  document.getElementById('out').innerHTML='<h3>FLASHCARDS — '+lang+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FLASHCARDS — '+lang+'</h3>'
     +Object.keys(w).map(function(k){return '<p>'+k+' — <b>'+w[k]+'</b></p>';}).join('');
   document.getElementById('out').style.display='block';
 }
