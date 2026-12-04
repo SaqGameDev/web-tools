@@ -23,6 +23,6 @@ function showFaviconChecks(){
   var site=document.getElementById('site').value.trim();
   if(!site){alert('Fill in the site URL.');return;}
   var checks=faviconChecks(site);
-  document.getElementById('out').innerHTML='<h3>FAVICON CHECKLIST — '+site+'</h3><ol><li>'+checks.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAVICON CHECKLIST — '+site+'</h3><ol><li>'+checks.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

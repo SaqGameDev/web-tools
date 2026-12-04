@@ -10,14 +10,15 @@ window.WT = {
 };
 
 
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function budgetCheck(budget, current){
-  if(current<=budget){return 'Inside budget — '+current+' KB of '+budget+' KB.';}
-  return 'Over budget by '+(current-budget)+' KB.';
+  if(current<=budget){return 'Inside budget — '+m(current,0,2)+' KB of '+m(budget,0,2)+' KB.';}
+  return 'Over budget by '+m(current-budget,0,2)+' KB.';
 }
 function showBudget(){
   var budget=parseFloat(document.getElementById('budget').value);
   var current=parseFloat(document.getElementById('current').value);
   if(isNaN(budget)||isNaN(current)){alert('Fill in budget and current weight.');return;}
-  document.getElementById('out').innerHTML='<h3>PERFORMANCE BUDGET</h3><p>'+budgetCheck(budget, current)+'</p>';
+  document.getElementById('out').innerHTML='<h3>PERFORMANCE BUDGET</h3><p style="font-size:24px">'+budgetCheck(budget, current)+'</p>';
   document.getElementById('out').style.display='block';
 }

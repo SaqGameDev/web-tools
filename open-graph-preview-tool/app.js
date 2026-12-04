@@ -19,6 +19,6 @@ function showOgPreview(){
   var image=document.getElementById('image').value.trim();
   if(!title||!desc||!image){alert('Fill in title, description and image URL.');return;}
   var card=ogPreview(title, desc, image);
-  document.getElementById('out').innerHTML='<h3>OPEN GRAPH PREVIEW</h3><p><b>'+card.title+'</b></p><p>'+card.desc+'</p><p><img src="'+card.image+'" alt="Preview image" style="max-width:100%"></p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">OPEN GRAPH PREVIEW</h3><p><b>'+card.title+'</b></p><p>'+card.desc+'</p><p><img src="'+card.image+'" alt="Preview image" style="max-width:100%"></p>';
   document.getElementById('out').style.display='block';
 }

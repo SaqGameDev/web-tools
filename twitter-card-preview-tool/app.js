@@ -19,6 +19,6 @@ function showTwitterCard(){
   var handle=document.getElementById('handle').value.trim();
   if(!title||!desc||!handle){alert('Fill in title, description and handle.');return;}
   var card=twitterCard(title, desc, handle);
-  document.getElementById('out').innerHTML='<h3>X CARD PREVIEW</h3><p><b>'+card.title+'</b> — '+card.handle+'</p><p>'+card.desc+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">X CARD PREVIEW</h3><p><b>'+card.title+'</b> — '+card.handle+'</p><p>'+card.desc+'</p>';
   document.getElementById('out').style.display='block';
 }

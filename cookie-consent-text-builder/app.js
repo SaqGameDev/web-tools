@@ -17,6 +17,6 @@ function makeCookieText(){
   var name=document.getElementById('name').value.trim();
   var email=document.getElementById('email').value.trim();
   if(!name||!email){alert('Fill in site name and contact email.');return;}
-  document.getElementById('out').innerHTML='<h3>COOKIE CONSENT TEXT</h3><p>'+cookieText(name, email)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COOKIE CONSENT TEXT</h3><p>'+cookieText(name, email)+'</p>';
   document.getElementById('out').style.display='block';
 }

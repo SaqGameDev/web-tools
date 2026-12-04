@@ -18,6 +18,6 @@ function buildSchemaUI(){
   var type=document.getElementById('type').value;
   var desc=document.getElementById('desc').value.trim();
   if(!name||!desc){alert('Fill in business name and description.');return;}
-  document.getElementById('out').innerHTML='<h3>SCHEMA MARKUP (JSON-LD)</h3><pre>'+buildSchema(name, type, desc)+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SCHEMA MARKUP (JSON-LD)</h3><pre>'+buildSchema(name, type, desc)+'</pre>';
   document.getElementById('out').style.display='block';
 }

@@ -19,6 +19,6 @@ function makeMetaTags(){
   var keywords=document.getElementById('keywords').value.trim();
   if(!title||!desc||!keywords){alert('Fill in title, description and keywords.');return;}
   var tags=metaTags(title, desc, keywords);
-  document.getElementById('out').innerHTML='<h3>META TAGS</h3><pre>'+tags.replace(/</g,'&lt;')+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">META TAGS</h3><pre>'+tags.replace(/</g,'&lt;')+'</pre>';
   document.getElementById('out').style.display='block';
 }
