@@ -18,7 +18,7 @@ function clearNotes(){if(confirm('Clear the notes?')){localStorage.removeItem('w
 function renderNotes(){var raw=localStorage.getItem('wt_meeting_notes');
   if(!raw){document.getElementById('preview').innerHTML='<h3>No notes saved yet.</h3>'; document.getElementById('preview').style.display='block'; document.getElementById('printBtn').style.display='none'; return;}
   var n=JSON.parse(raw);
-  document.getElementById('preview').innerHTML='<h3>'+n.t+' — '+n.d+'</h3><p><b>Attendees:</b> '+n.a+'</p><p><b>Decisions:</b> '+n.dec+'</p><p><b>Actions:</b> '+n.act+'</p>';
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">'+n.t+' — '+n.d+'</h3><p><b>Attendees:</b> '+n.a+'</p><p><b>Decisions:</b> '+n.dec+'</p><p><b>Actions:</b> '+n.act+'</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';}
 renderNotes();

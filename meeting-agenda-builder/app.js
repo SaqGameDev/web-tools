@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(x,a,b){return x.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function AG(){try{return JSON.parse(localStorage.getItem('wt_agenda')||'[]');}catch(e){return [];}}
 function addAgenda(){var t=document.getElementById('topic').value.trim();
   if(!t){alert('Enter a topic.');return;}
@@ -19,8 +20,8 @@ function addAgenda(){var t=document.getElementById('topic').value.trim();
 function clearAgenda(){if(confirm('Clear the whole agenda?')){localStorage.removeItem('wt_agenda'); renderAG();}}
 function renderAG(){var a=AG();
   var total=a.reduce(function(s,x){return s+x.m;},0);
-  document.getElementById('preview').innerHTML='<h3>MEETING AGENDA — '+total+' minutes total</h3>'
-    +a.map(function(x,i){return '<p>'+(i+1)+'. '+x.t+' — '+x.m+' min'+(x.o?' — '+x.o:'')+'</p>';}).join('');
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">MEETING AGENDA — '+m(total,0,0)+' minutes total</h3>'
+    +a.map(function(x,i){return '<p>'+(i+1)+'. '+x.t+' — '+m(x.m,0,0)+' min'+(x.o?' — '+x.o:'')+'</p>';}).join('');
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}
 renderAG();

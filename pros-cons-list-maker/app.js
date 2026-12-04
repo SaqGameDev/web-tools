@@ -22,7 +22,7 @@ function addCon(){var c=document.getElementById('con').value.trim();
 function clearPC(){if(confirm('Clear the whole list?')){localStorage.removeItem('wt_proscons'); renderPC();}}
 function renderPC(){var d=PC();
   var dec=document.getElementById('decision').value||'Your decision';
-  document.getElementById('out').innerHTML='<h3>'+dec+' — '+d.pros.length+' pros, '+d.cons.length+' cons</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+dec+' — '+d.pros.length+' pros, '+d.cons.length+' cons</h3>'
     +'<p><b>Pros:</b></p>'+d.pros.map(function(x){return '<p>+ '+x+'</p>';}).join('')
     +'<p><b>Cons:</b></p>'+d.cons.map(function(x){return '<p>− '+x+'</p>';}).join('');
   document.getElementById('out').style.display='block';}

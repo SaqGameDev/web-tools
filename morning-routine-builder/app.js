@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function fmtNum(x,a,b){return x.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function buildMorning(){
   var wake=document.getElementById('wake').value||'06:00';
   var parts=wake.split(':'); var min=(+parts[0])*60+(+parts[1]);
@@ -22,6 +23,6 @@ function buildMorning(){
     rows+='<p><b>'+fmt(min)+'</b> — '+line.trim()+'</p>';
     min+=mins;
   });
-  document.getElementById('out').innerHTML='<h3>YOUR MORNING — '+total+' minutes, done by '+fmt(min)+'</h3>'+rows;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">YOUR MORNING — '+fmtNum(total,0,0)+' minutes, done by '+fmt(min)+'</h3>'+rows;
   document.getElementById('out').style.display='block';
 }

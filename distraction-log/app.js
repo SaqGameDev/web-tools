@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function fmt(x,a,b){return x.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function DL(){try{return JSON.parse(localStorage.getItem('wt_distractions')||'[]');}catch(e){return [];}}
 function addDistraction(){var w=document.getElementById('what').value.trim(), m=+document.getElementById('mins').value||0;
   if(!w||!m){alert('Enter what interrupted you and minutes lost.');return;}
@@ -20,7 +21,7 @@ function renderDL(){var d=DL();
   var total=d.reduce(function(s,x){return s+x.m;},0);
   var counts={}; d.forEach(function(x){counts[x.w]=(counts[x.w]||0)+x.m;});
   var top=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a];})[0]||'—';
-  document.getElementById('out').innerHTML='<h3>'+d.length+' interruption(s) — <b>'+total+' minutes lost</b></h3><p>Biggest thief: <b>'+top+'</b></p>'
-    +d.map(function(x){return '<p>'+x.w+' — '+x.m+' min</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+d.length+' interruption(s) — <b>'+fmt(total,0,0)+' minutes lost</b></h3><p>Biggest thief: <b>'+top+'</b></p>'
+    +d.map(function(x){return '<p>'+x.w+' — '+fmt(x.m,0,0)+' min</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderDL();

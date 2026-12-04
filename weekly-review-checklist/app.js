@@ -19,6 +19,6 @@ function saveReview(){
 function renderReview(){var raw=localStorage.getItem('wt_review');
   if(!raw)return;
   var r=JSON.parse(raw);
-  document.getElementById('out').innerHTML='<h3>Weekly review — '+r.d+'</h3><p><b>Win:</b> '+r.win+'</p><p><b>Lesson:</b> '+r.lesson+'</p><p><b>Next week:</b> '+r.next+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Weekly review — '+r.d+'</h3><p><b>Win:</b> '+r.win+'</p><p><b>Lesson:</b> '+r.lesson+'</p><p><b>Next week:</b> '+r.next+'</p>';
   document.getElementById('out').style.display='block';}
 renderReview();

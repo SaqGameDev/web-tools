@@ -24,6 +24,6 @@ function buildEvening(){
     rows+='<p><b>'+fmt(start)+'</b> — '+line.trim()+'</p>';
     start+=mins;
   });
-  document.getElementById('out').innerHTML='<h3>YOUR EVENING — start at '+fmt(bedMin-total)+', in bed by '+bed+'</h3>'+rows;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">YOUR EVENING — start at '+fmt(bedMin-total)+', in bed by '+bed+'</h3>'+rows;
   document.getElementById('out').style.display='block';
 }

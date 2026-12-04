@@ -20,6 +20,6 @@ function clearThoughts(){if(confirm('Clear the whole dump?')){localStorage.remov
 function renderBD(){var b=BD();
   function bucket(name){var items=b.filter(function(x){return x.bucket===name;});
     return '<h3>'+name.toUpperCase()+' ('+items.length+')</h3>'+items.map(function(x){return '<p>• '+x.t+'</p>';}).join('');}
-  document.getElementById('out').innerHTML=bucket('Do')+bucket('Delegate')+bucket('Defer')+bucket('Delete');
+  document.getElementById('out').innerHTML='<p style="font-size:24px"><b>'+b.length+' thought(s) sorted</b></p>'+bucket('Do')+bucket('Delegate')+bucket('Defer')+bucket('Delete');
   document.getElementById('out').style.display='block';}
 renderBD();

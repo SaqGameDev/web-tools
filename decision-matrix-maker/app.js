@@ -17,6 +17,6 @@ function scoreMatrix(){
   var b=+document.getElementById('b1').value*w1/100 + +document.getElementById('b2').value*w2/100;
   var an=document.getElementById('aName').value, bn=document.getElementById('bName').value;
   var winner=a>=b?an:bn;
-  document.getElementById('out').innerHTML='<h3>'+an+': '+a.toFixed(1)+' / 10</h3><h3>'+bn+': '+b.toFixed(1)+' / 10</h3><p><b>Best choice: '+winner+'.</b></p>';
+  document.getElementById('out').innerHTML='<h3>'+an+': '+a.toFixed(1)+' / 10</h3><h3>'+bn+': '+b.toFixed(1)+' / 10</h3><p style="font-size:24px"><b>Best choice: '+winner+'.</b></p>';
   document.getElementById('out').style.display='block';
 }
