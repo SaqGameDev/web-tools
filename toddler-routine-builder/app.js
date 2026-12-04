@@ -19,7 +19,7 @@ function addRoutine(){var activity=document.getElementById('activity').value.tri
   document.getElementById('activity').value=''; renderRoutine();}
 function clearRoutine(){if(confirm('Clear the routine?')){localStorage.removeItem('wt_toddlerroutine'); renderRoutine();}}
 function renderRoutine(){var a=TR().sort(function(x,y){return x.time<y.time?-1:1;});
-  document.getElementById('out').innerHTML='<h3>TODDLER ROUTINE — '+a.length+' block(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TODDLER ROUTINE — '+a.length+' block(s)</h3>'
     +a.map(function(r){return '<p><b>'+r.time+':</b> '+r.activity+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderRoutine();

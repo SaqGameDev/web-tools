@@ -17,7 +17,7 @@ function addPotty(){var a=PT(); a.push({result:document.getElementById('result')
 function clearPotty(){if(confirm('Clear the log?')){localStorage.removeItem('wt_potty'); renderPotty();}}
 function renderPotty(){var a=PT();
   var successes=a.filter(function(p){return p.result==='Success';}).length;
-  document.getElementById('out').innerHTML='<h3>POTTY TRAINING — '+a.length+' attempt(s), '+successes+' success(es), '+successRate(successes, a.length)+'%</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">POTTY TRAINING — '+a.length+' attempt(s), '+successes+' success(es), '+successRate(successes, a.length)+'%</h3>'
     +a.map(function(p){return '<p>'+p.date+' — '+p.result+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPotty();

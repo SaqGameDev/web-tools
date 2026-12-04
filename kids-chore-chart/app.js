@@ -20,8 +20,8 @@ function addChore(){var child=document.getElementById('child').value.trim();
 function clearChores(){if(confirm('Clear the chart?')){localStorage.removeItem('wt_chores'); renderChores();}}
 function renderChores(){var a=KC();
   var done=a.filter(function(c){return c.done;}).length;
-  document.getElementById('out').innerHTML='<h3>CHORE CHART — '+a.length+' chore(s), '+done+' done</h3>'
-    +a.map(function(c,i){return '<p><input type="checkbox" '+(c.done?'checked':'')+' onchange="toggleChore('+i+')"> '+c.chore+' — '+c.child+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CHORE CHART — '+a.length+' chore(s), '+done+' done</h3>'
+    +a.map(function(c,i){return '<p><input type="checkbox" aria-label="Chore: '+c.chore+' — '+c.child+'" '+(c.done?'checked':'')+' onchange="toggleChore('+i+')"> '+c.chore+' — '+c.child+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 function toggleChore(i){var a=KC(); a[i].done=!a[i].done; localStorage.setItem('wt_chores', JSON.stringify(a)); renderChores();}
 renderChores();

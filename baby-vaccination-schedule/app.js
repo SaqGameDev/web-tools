@@ -14,7 +14,7 @@ function addDays(dateStr, days){var d=new Date(dateStr); d.setDate(d.getDate()+d
 function showVaccines(){
   var birth=document.getElementById('birth').value;
   if(!birth){alert('Enter a birth date.');return;}
-  document.getElementById('out').innerHTML='<h3>VACCINATION SCHEDULE — born '+birth+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VACCINATION SCHEDULE — born '+birth+'</h3>'
     +'<p>6 weeks: '+addDays(birth, 42)+'</p>'
     +'<p>10 weeks: '+addDays(birth, 70)+'</p>'
     +'<p>14 weeks: '+addDays(birth, 98)+'</p>'

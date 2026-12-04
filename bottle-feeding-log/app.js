@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function BO(){try{return JSON.parse(localStorage.getItem('wt_bottles')||'[]');}catch(e){return [];}}
 function bottleTotal(bottles){return bottles.reduce(function(n,b){return n+b.amount;},0);}
 function addBottle(){var amount=parseFloat(document.getElementById('amount').value);
@@ -18,7 +19,7 @@ function addBottle(){var amount=parseFloat(document.getElementById('amount').val
   localStorage.setItem('wt_bottles', JSON.stringify(a)); renderBottles();}
 function clearBottles(){if(confirm('Clear the log?')){localStorage.removeItem('wt_bottles'); renderBottles();}}
 function renderBottles(){var a=BO();
-  document.getElementById('out').innerHTML='<h3>BOTTLE FEEDING — '+a.length+' bottle(s), '+bottleTotal(a)+' ml total</h3>'
-    +a.map(function(b){return '<p>'+b.amount+' ml ('+b.time+')</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BOTTLE FEEDING — '+a.length+' bottle(s), '+m(bottleTotal(a),0)+' ml total</h3>'
+    +a.map(function(b){return '<p>'+m(b.amount,0)+' ml ('+b.time+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBottles();

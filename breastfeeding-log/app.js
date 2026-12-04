@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function BF(){try{return JSON.parse(localStorage.getItem('wt_feeds')||'[]');}catch(e){return [];}}
 function addFeed(){var minutes=parseFloat(document.getElementById('minutes').value);
   if(isNaN(minutes)){alert('Enter minutes.');return;}
@@ -19,8 +20,8 @@ function clearFeeds(){if(confirm('Clear the log?')){localStorage.removeItem('wt_
 function renderFeeds(){var a=BF();
   var total=a.reduce(function(n,f){return n+f.minutes;},0);
   var last=a.length?a[a.length-1]:null;
-  document.getElementById('out').innerHTML='<h3>BREASTFEEDING — '+a.length+' feed(s), '+total+' minutes total</h3>'
-    +(last?'<p>Last feed: '+last.side+' side, '+last.minutes+' minutes ('+last.time+'). Next time, start on the '+(last.side==='Left'?'right':'left')+' side.</p>':'')
-    +a.map(function(f){return '<p>'+f.side+' — '+f.minutes+' minutes ('+f.time+')</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BREASTFEEDING — '+a.length+' feed(s), '+m(total,0)+' minutes total</h3>'
+    +(last?'<p>Last feed: '+last.side+' side, '+m(last.minutes,0)+' minutes ('+last.time+'). Next time, start on the '+(last.side==='Left'?'right':'left')+' side.</p>':'')
+    +a.map(function(f){return '<p>'+f.side+' — '+m(f.minutes,0)+' minutes ('+f.time+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFeeds();

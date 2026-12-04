@@ -20,7 +20,7 @@ function clearGrowth(){if(confirm('Clear the log?')){localStorage.removeItem('wt
 function renderGrowth(){var a=GR();
   var last=a.length?a[a.length-1]:null;
   document.getElementById('out').innerHTML='<h3>BABY GROWTH — '+a.length+' measurement(s)</h3>'
-    +(last?'<p>Latest: '+last.weight+' kg, '+last.height+' cm ('+last.date+').</p>':'')
+    +(last?'<p style="font-size:24px">Latest: '+last.weight+' kg, '+last.height+' cm ('+last.date+').</p>':'')
     +a.map(function(g){return '<p>'+g.date+' — '+g.weight+' kg, '+g.height+' cm</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderGrowth();

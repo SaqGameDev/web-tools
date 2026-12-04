@@ -14,6 +14,6 @@ var LUNCH_IDEAS={Monday:'Chicken wrap and apple slices.', Tuesday:'Pasta salad w
 function lunchIdea(day){return LUNCH_IDEAS[day];}
 function showLunchIdea(){
   var day=document.getElementById('day').value;
-  document.getElementById('out').innerHTML='<h3>LUNCH IDEA — '+day+'</h3><p>'+lunchIdea(day)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LUNCH IDEA — '+day+'</h3><p>'+lunchIdea(day)+'</p>';
   document.getElementById('out').style.display='block';
 }

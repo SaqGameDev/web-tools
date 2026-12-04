@@ -19,7 +19,7 @@ function addHomework(){var subject=document.getElementById('subject').value.trim
   document.getElementById('subject').value=''; renderHomework();}
 function clearHomework(){if(confirm('Clear the schedule?')){localStorage.removeItem('wt_homework'); renderHomework();}}
 function renderHomework(){var a=HW();
-  document.getElementById('out').innerHTML='<h3>HOMEWORK SCHEDULE — '+a.length+' slot(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HOMEWORK SCHEDULE — '+a.length+' slot(s)</h3>'
     +a.map(function(h){return '<p><b>'+h.day+' '+h.time+':</b> '+h.subject+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderHomework();
