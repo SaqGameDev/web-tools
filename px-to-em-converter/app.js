@@ -15,6 +15,6 @@ function convertPxEm(){
   var px=parseFloat(document.getElementById('px').value);
   var base=parseFloat(document.getElementById('base').value);
   if(isNaN(px)||isNaN(base)||base===0){alert('Fill in pixels and parent size.');return;}
-  document.getElementById('out').innerHTML='<h3>PX TO EM</h3><p>'+px+'px = <b>'+pxToEm(px, base)+'em</b> at a '+base+'px parent.</p>';
+  document.getElementById('out').innerHTML='<h3>PX TO EM</h3><p style="font-size:24px">'+px+'px = <b>'+pxToEm(px, base)+'em</b> at a '+base+'px parent.</p>';
   document.getElementById('out').style.display='block';
 }

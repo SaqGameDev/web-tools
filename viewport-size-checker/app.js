@@ -13,6 +13,6 @@ window.WT = {
 function viewportText(w, h){return w+' x '+h+' px';}
 function showViewport(){
   var w=window.innerWidth, h=window.innerHeight;
-  document.getElementById('out').innerHTML='<h3>VIEWPORT SIZE</h3><p><b>'+viewportText(w, h)+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>VIEWPORT SIZE</h3><p style="font-size:24px"><b>'+viewportText(w, h)+'</b></p>';
   document.getElementById('out').style.display='block';
 }

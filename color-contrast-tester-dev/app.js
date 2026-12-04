@@ -25,6 +25,6 @@ function showContrast(){
   var bg=document.getElementById('bg').value;
   var ratio=contrastRatio(fg, bg);
   var verdict=ratio>=4.5 ? 'Passes WCAG AA for normal text.' : (ratio>=3 ? 'Passes WCAG AA for large text only.' : 'Fails WCAG AA — darken the text or lighten the background.');
-  document.getElementById('out').innerHTML='<h3>CONTRAST RATIO</h3><p><b>'+ratio+':1</b> — '+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3>CONTRAST RATIO</h3><p style="font-size:24px"><b>'+ratio+':1</b> — '+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

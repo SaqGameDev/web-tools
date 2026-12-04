@@ -19,6 +19,6 @@ function generateUuid(){
 }
 function makeUuid(){
   var id=generateUuid();
-  document.getElementById('out').innerHTML='<h3>UUID</h3><p>'+id+'</p>';
+  document.getElementById('out').innerHTML='<h3>UUID</h3><p style="font-size:24px">'+id+'</p>';
   document.getElementById('out').style.display='block';
 }

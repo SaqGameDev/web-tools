@@ -10,10 +10,11 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function dateToUnix(iso){return Math.floor(Date.parse(iso)/1000);}
 function convertUnixTime(){
   var iso=document.getElementById('date').value;
   if(!iso){alert('Pick a date and time.');return;}
-  document.getElementById('out').innerHTML='<h3>UNIX TIME</h3><p><b>'+dateToUnix(iso)+'</b> seconds since 1 Jan 1970.</p>';
+  document.getElementById('out').innerHTML='<h3>UNIX TIME</h3><p style="font-size:24px"><b>'+m(dateToUnix(iso),0)+'</b> seconds since 1 Jan 1970.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -32,6 +32,6 @@ function explainCron(expr){
 function explainCronUI(){
   var expr=document.getElementById('cron').value.trim();
   if(!expr){alert('Fill in the cron expression.');return;}
-  document.getElementById('out').innerHTML='<h3>CRON EXPLAINED</h3><p>'+explainCron(expr)+'</p>';
+  document.getElementById('out').innerHTML='<h3>CRON EXPLAINED</h3><p style="font-size:24px">'+explainCron(expr)+'</p>';
   document.getElementById('out').style.display='block';
 }

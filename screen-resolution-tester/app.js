@@ -13,6 +13,6 @@ window.WT = {
 function resolutionText(w, h){return w+' x '+h+' px';}
 function showResolution(){
   var w=window.screen.width, h=window.screen.height;
-  document.getElementById('out').innerHTML='<h3>SCREEN RESOLUTION</h3><p><b>'+resolutionText(w, h)+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>SCREEN RESOLUTION</h3><p style="font-size:24px"><b>'+resolutionText(w, h)+'</b></p>';
   document.getElementById('out').style.display='block';
 }

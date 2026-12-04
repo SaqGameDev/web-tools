@@ -25,6 +25,6 @@ function makeLorem(){
     words[0]=words[0].charAt(0).toUpperCase()+words[0].slice(1);
     html+='<p>'+words.join(' ')+'.</p>';
   }
-  document.getElementById('out').innerHTML='<h3>LOREM IPSUM</h3>'+html;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LOREM IPSUM</h3>'+html;
   document.getElementById('out').style.display='block';
 }

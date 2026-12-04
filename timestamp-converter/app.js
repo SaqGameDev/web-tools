@@ -14,6 +14,6 @@ function timestampToDate(ms){return new Date(ms).toISOString();}
 function convertTimestamp(){
   var ms=parseFloat(document.getElementById('ts').value);
   if(isNaN(ms)){alert('Fill in the timestamp.');return;}
-  document.getElementById('out').innerHTML='<h3>DATE</h3><p>'+timestampToDate(ms)+'</p>';
+  document.getElementById('out').innerHTML='<h3>DATE</h3><p style="font-size:24px">'+timestampToDate(ms)+'</p>';
   document.getElementById('out').style.display='block';
 }
