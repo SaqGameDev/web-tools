@@ -15,6 +15,6 @@ function formatMLA(){
   var year=document.getElementById('year').value||'n.d.';
   var title=document.getElementById('title').value.trim()||'Title';
   var source=document.getElementById('source').value.trim()||'Source';
-  document.getElementById('out').innerHTML='<h3>MLA citation</h3><p>'+author+'. "'+title+'." <i>'+source+'</i>, '+year+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MLA citation</h3><p>'+author+'. "'+title+'." <i>'+source+'</i>, '+year+'.</p>';
   document.getElementById('out').style.display='block';
 }

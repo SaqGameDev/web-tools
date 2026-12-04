@@ -19,7 +19,7 @@ function addRef(){var a=document.getElementById('author').value.trim(), t=docume
 function clearRefs(){if(confirm('Clear the whole list?')){localStorage.removeItem('wt_bib'); renderBB();}}
 function renderBB(){var b=BB().sort(function(x,y){return x.a<y.a?-1:1;});
   var rows=b.map(function(x){return x.s==='APA'?'<p>'+x.a+' ('+x.y+'). <i>'+x.t+'</i>.</p>':'<p>'+x.a+'. "'+x.t+'." '+x.y+'.</p>';}).join('');
-  document.getElementById('preview').innerHTML='<h3>BIBLIOGRAPHY — '+b.length+' reference(s)</h3>'+rows;
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">BIBLIOGRAPHY — '+b.length+' reference(s)</h3>'+rows;
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display=b.length?'inline-block':'none';}
 renderBB();

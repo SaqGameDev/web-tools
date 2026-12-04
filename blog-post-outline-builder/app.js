@@ -14,7 +14,7 @@ function buildBlogOutline(){
   var topic=document.getElementById('topic').value.trim()||'Topic';
   var audience=document.getElementById('audience').value.trim()||'readers';
   var points=[1,2,3].map(function(i){return document.getElementById('p'+i).value.trim();}).filter(function(x){return x;});
-  document.getElementById('preview').innerHTML='<h3>BLOG OUTLINE — '+topic+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">BLOG OUTLINE — '+topic+'</h3>'
     +'<p><b>Title idea:</b> How to '+topic+' — A Guide for '+audience+'</p>'
     +'<p><b>Hook:</b> open with a problem '+audience+' know well.</p>'
     +points.map(function(p,i){return '<p><b>Point '+(i+1)+':</b> '+p+'</p>';}).join('')

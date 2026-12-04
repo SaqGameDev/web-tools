@@ -16,7 +16,7 @@ function buildPlot(){
   var goal=document.getElementById('goal').value.trim();
   var obstacle=document.getElementById('obstacle').value.trim();
   var climax=document.getElementById('climax').value.trim();
-  document.getElementById('preview').innerHTML='<h3>PLOT — '+title+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">PLOT — '+title+'</h3>'
     +'<p><b>Act 1 — Setup:</b> meet '+hero+'. '+(goal?'Their goal: '+goal+'.':'')+'</p>'
     +'<p><b>Act 2 — Conflict:</b> '+(obstacle?'the obstacle: '+obstacle+'.':'things get harder.')+'</p>'
     +'<p><b>Act 3 — Climax:</b> '+(climax?climax:'the hero faces the final test.')+'</p>'

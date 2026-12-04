@@ -19,7 +19,7 @@ function genHeadlines(){
    'Secrets':['The Secret to '+topic+' Nobody Tells You','What the Pros Know About '+topic,'The Hidden Truth About '+topic,'7 '+topic+' Secrets That Actually Work','Inside the World of '+topic],
    'Numbers':['10 Ways to Improve Your '+topic,'5 Numbers That Explain '+topic,'7 '+topic+' Facts You Should Know','3 Steps to Better '+topic,'10 '+topic+' Ideas Worth Trying']};
   var list=templates[angle];
-  document.getElementById('out').innerHTML='<h3>10 HEADLINES — '+topic+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">10 HEADLINES — '+topic+'</h3>'
     +list.concat(list.slice(0,5).map(function(h){return h.replace(topic, topic+' in 2026');})).map(function(h,i){return '<p>'+(i+1)+'. '+h+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }

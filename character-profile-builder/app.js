@@ -17,7 +17,7 @@ function buildCharacter(){
   var goal=document.getElementById('goal').value.trim()||'';
   var flaw=document.getElementById('flaw').value.trim()||'';
   var back=document.getElementById('backstory').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>CHARACTER — '+name+', '+age+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">CHARACTER — '+name+', '+age+'</h3>'
     +(role?'<p><b>Role:</b> '+role+'</p>':'')
     +(goal?'<p><b>Goal:</b> '+goal+'</p>':'')
     +(flaw?'<p><b>Flaw:</b> '+flaw+'</p>':'')

@@ -23,6 +23,6 @@ function checkSentence(){
     if(new RegExp('\\b'+w+'\\b','i').test(text))issues.push('Weak word found: "'+w+'" — cut it or strengthen the verb.');
   });
   if(!issues.length)issues.push('No stiffness found — clear and direct.');
-  document.getElementById('out').innerHTML='<h3>'+issues.length+' note(s)</h3>'+issues.map(function(x){return '<p>• '+x+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+issues.length+' note(s)</h3>'+issues.map(function(x){return '<p>• '+x+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }

@@ -21,6 +21,6 @@ function checkPlagiarism(){
   if(dups)issues.push(dups+' repeated sentence(s) found — rewrite or quote them.');
   if(/according to|studies show|research says/i.test(text)&&!/\(\d{4}\)/.test(text))issues.push('You cite sources in words but add no year in brackets — add citations.');
   if(!issues.length)issues.push('No self-check issues found. Still cite every source you used.');
-  document.getElementById('out').innerHTML='<h3>'+issues.length+' self-check note(s)</h3>'+issues.map(function(x){return '<p>• '+x+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+issues.length+' self-check note(s)</h3>'+issues.map(function(x){return '<p>• '+x+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }

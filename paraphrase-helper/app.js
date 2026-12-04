@@ -16,7 +16,7 @@ function helpParaphrase(){
   if(!text){alert('Paste a sentence first.');return;}
   var words=text.toLowerCase().match(/[a-z]+/g)||[];
   var swaps=words.filter(function(w){return SYN[w];}).map(function(w){return '<p><b>'+w+'</b> → try: '+SYN[w]+'</p>';});
-  document.getElementById('out').innerHTML='<h3>HOW TO PARAPHRASE THIS</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HOW TO PARAPHRASE THIS</h3>'
     +'<p>1. Change the sentence structure — start with a different part.</p>'
     +'<p>2. Swap key words for synonyms.</p>'
     +'<p>3. Keep the meaning exactly the same, then cite the source.</p>'
