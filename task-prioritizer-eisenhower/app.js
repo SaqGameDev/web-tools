@@ -18,9 +18,9 @@ function addTask(){var t=document.getElementById('task').value.trim();
   document.getElementById('task').value=''; renderET();}
 function clearTasks(){if(confirm('Clear all tasks?')){localStorage.removeItem('wt_eisenhower'); renderET();}}
 function renderET(){var a=ET();
-  function box(u,i,label,advice){var items=a.filter(function(x){return x.u===u&&x.i===i;});
-    return '<h3>'+label+' ('+items.length+')</h3><p class="muted">'+advice+'</p>'+items.map(function(x){return '<p>• '+x.t+'</p>';}).join('');}
-  document.getElementById('out').innerHTML=box('1','1','DO FIRST — urgent and important','Do these today.')
+  function box(u,i,label,advice,hero){var items=a.filter(function(x){return x.u===u&&x.i===i;});
+    return '<h3'+(hero?' style="font-size:24px"':'')+'>'+label+' ('+items.length+')</h3><p class="muted">'+advice+'</p>'+items.map(function(x){return '<p>• '+x.t+'</p>';}).join('');}
+  document.getElementById('out').innerHTML=box('1','1','DO FIRST — urgent and important','Do these today.',1)
     +box('0','1','SCHEDULE — important, not urgent','Put these in the calendar.')
     +box('1','0','DELEGATE — urgent, not important','Hand these to someone else.')
     +box('0','0','DELETE — neither','Drop these.');

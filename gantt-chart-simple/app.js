@@ -26,6 +26,6 @@ function renderGT(){var a=GT();
     var w=Math.max(2,Math.round((new Date(x.e)-new Date(x.s))/86400000+1)/span*100);
     return '<p>'+x.n+' ('+x.s+' to '+x.e+')</p><div style="background:#eee;height:18px;border-radius:4px"><div style="margin-left:'+off.toFixed(1)+'%;width:'+w.toFixed(1)+'%;background:#2563eb;height:18px;border-radius:4px"></div></div>';
   }).join('');
-  document.getElementById('out').innerHTML='<h3>'+a.length+' task(s) — '+span+' day span</h3>'+rows;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+a.length+' task(s) — '+Math.round(span).toLocaleString('en-US')+' day span</h3>'+rows;
   document.getElementById('out').style.display='block';}
 renderGT();

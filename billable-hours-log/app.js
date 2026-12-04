@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(n){return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function BL(){try{return JSON.parse(localStorage.getItem('wt_billable')||'[]');}catch(e){return [];}}
 function addBillable(){var h=+document.getElementById('hours').value||0, r=+document.getElementById('rate').value||0;
   var c=document.getElementById('client').value.trim();
@@ -21,7 +22,7 @@ function clearBillable(){if(confirm('Clear the whole log?')){localStorage.remove
 function renderBL(){var b=BL();
   var total=b.reduce(function(s,x){return s+x.h*x.r;},0);
   var hours=b.reduce(function(s,x){return s+x.h;},0);
-  document.getElementById('out').innerHTML='<h3>'+b.length+' entr'+(b.length===1?'y':'ies')+' — '+hours+' hours — <b>$'+total.toLocaleString()+' billable</b></h3>'
-    +b.map(function(x){return '<p>'+x.d+' — '+x.c+' — '+x.h+'h × $'+x.r+' = $'+(x.h*x.r).toLocaleString()+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+b.length+' entr'+(b.length===1?'y':'ies')+' — '+m(hours)+' hours — <b>$'+m(total)+' billable</b></h3>'
+    +b.map(function(x){return '<p>'+x.d+' — '+x.c+' — '+x.h+'h × $'+m(x.r)+' = $'+m(x.h*x.r)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBL();

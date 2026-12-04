@@ -18,8 +18,8 @@ function addTodo(){var t=document.getElementById('task').value.trim();
 function clearTodos(){var a=TD().filter(function(x){return !x.done;}); localStorage.setItem('wt_todos', JSON.stringify(a)); renderTD();}
 function renderTD(){var a=TD();
   var done=a.filter(function(x){return x.done;}).length;
-  document.getElementById('out').innerHTML='<h3>'+done+' of '+a.length+' done</h3>'
-    +a.map(function(x,i){return '<p><label><input type="checkbox" class="tdc" data-i="'+i+'" style="width:auto" '+(x.done?'checked':'')+'> '+x.t+'</label></p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+done+' of '+a.length+' done</h3>'
+    +a.map(function(x,i){return '<p><label><input type="checkbox" class="tdc" data-i="'+i+'" style="width:auto" aria-label="To-do item: '+x.t+'" '+(x.done?'checked':'')+'> '+x.t+'</label></p>';}).join('');
   document.getElementById('out').style.display='block';
   document.querySelectorAll('.tdc').forEach(function(box){box.addEventListener('change',function(){var aa=TD(); aa[+box.getAttribute('data-i')].done=box.checked; localStorage.setItem('wt_todos', JSON.stringify(aa)); renderTD();});});
 }

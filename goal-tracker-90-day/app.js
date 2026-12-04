@@ -19,6 +19,6 @@ function planGoal(){
   var start=new Date(s), end=addDays(start,90);
   var rows='';
   for(var w=1;w<=12;w++){rows+='<p>Week '+w+' (by '+fmt(addDays(start,w*7))+'): checkpoint '+(w*8.33).toFixed(0)+'% done</p>';}
-  document.getElementById('out').innerHTML='<h3>'+goal+' — '+fmt(start)+' to '+fmt(end)+'</h3>'+rows;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+goal+' — '+fmt(start)+' to '+fmt(end)+'</h3>'+rows;
   document.getElementById('out').style.display='block';
 }

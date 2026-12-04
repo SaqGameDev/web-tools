@@ -17,7 +17,7 @@ function countDown(){
   var now=new Date(); var dl=new Date(d+'T23:59:59');
   var ms=dl-now, days=Math.floor(ms/86400000);
   var hours=Math.floor(ms%86400000/3600000);
-  document.getElementById('out').innerHTML='<h3>'+name+'</h3><p><b>'+days+' days, '+hours+' hours left</b></p>'
+  document.getElementById('out').innerHTML='<h3>'+name+'</h3><p style="font-size:24px"><b>'+days+' days, '+hours+' hours left</b></p>'
     +(days<0?'<p>The deadline has passed.</p>':days<=7?'<p>Final week — finish it now.</p>':'<p>'+Math.floor(days/7)+' week(s) to go.</p>');
   document.getElementById('out').style.display='block';
 }
