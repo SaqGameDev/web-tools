@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function makeOffer(){
   var employer=document.getElementById('employer').value.trim();
   var candidate=document.getElementById('candidate').value.trim();
@@ -17,7 +18,7 @@ function makeOffer(){
   var salary=document.getElementById('salary').value;
   var start=document.getElementById('start').value;
   if(!employer||!candidate||!role||!salary||!start){alert('Fill in employer, candidate, role, salary and start date.');return;}
-  document.getElementById('out').innerHTML='<h3>EMPLOYMENT OFFER LETTER (DRAFT)</h3><p><b>'+employer+'</b> offers <b>'+candidate+'</b> the role of '+role+' at a salary of '+salary+', starting '+start+'.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">EMPLOYMENT OFFER LETTER (DRAFT)</h3><p><b>'+employer+'</b> offers <b>'+candidate+'</b> the role of '+role+' at a salary of '+m(salary,0)+', starting '+start+'.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

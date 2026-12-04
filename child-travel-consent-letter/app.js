@@ -17,7 +17,7 @@ function makeConsent(){
   var destination=document.getElementById('destination').value.trim();
   var dates=document.getElementById('dates').value.trim();
   if(!parent||!child||!traveller||!destination||!dates){alert('Fill in all fields.');return;}
-  document.getElementById('out').innerHTML='<h3>CHILD TRAVEL CONSENT LETTER (DRAFT)</h3><p>I, <b>'+parent+'</b>, give consent for my child <b>'+child+'</b> to travel with <b>'+traveller+'</b> to '+destination+' on '+dates+'.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CHILD TRAVEL CONSENT LETTER (DRAFT)</h3><p>I, <b>'+parent+'</b>, give consent for my child <b>'+child+'</b> to travel with <b>'+traveller+'</b> to '+destination+' on '+dates+'.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

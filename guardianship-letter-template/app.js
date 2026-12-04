@@ -16,7 +16,7 @@ function makeGuardian(){
   var child=document.getElementById('child').value.trim();
   var dates=document.getElementById('dates').value.trim();
   if(!parent||!guardian||!child||!dates){alert('Fill in parent, guardian, child and dates.');return;}
-  document.getElementById('out').innerHTML='<h3>GUARDIANSHIP LETTER (DRAFT)</h3><p>I, <b>'+parent+'</b>, name <b>'+guardian+'</b> as temporary guardian for my child <b>'+child+'</b> for '+dates+'.</p><p>The guardian may make medical and school decisions in that time.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GUARDIANSHIP LETTER (DRAFT)</h3><p>I, <b>'+parent+'</b>, name <b>'+guardian+'</b> as temporary guardian for my child <b>'+child+'</b> for '+dates+'.</p><p>The guardian may make medical and school decisions in that time.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
