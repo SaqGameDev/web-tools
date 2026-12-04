@@ -21,6 +21,6 @@ function makeAliasUI(){
   var purpose=document.getElementById('purpose').value.trim();
   var alias=makeAlias(email, purpose);
   if(!alias){alert('Enter a valid email and a purpose.');return;}
-  document.getElementById('out').innerHTML='<h3>EMAIL ALIAS</h3><p>Use <b>'+alias+'</b> for '+purpose+'.</p><p>If that alias ever leaks, only that account is exposed.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">EMAIL ALIAS</h3><p>Use <b>'+alias+'</b> for '+purpose+'.</p><p>If that alias ever leaks, only that account is exposed.</p>';
   document.getElementById('out').style.display='block';
 }

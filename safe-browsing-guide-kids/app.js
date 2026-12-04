@@ -22,6 +22,6 @@ function kidRules(){
 }
 function showKidRules(){
   var rules=kidRules();
-  document.getElementById('out').innerHTML='<h3>SAFE BROWSING RULES FOR KIDS</h3><ol><li>'+rules.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SAFE BROWSING RULES FOR KIDS</h3><ol><li>'+rules.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

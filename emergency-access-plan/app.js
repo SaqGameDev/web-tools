@@ -18,6 +18,6 @@ function addContact(){
   if(!person||!role){alert('Fill in the person and their role.');return;}
   var list=loadContacts(); list.push({person:person, role:role});
   localStorage.setItem('wt_emergency', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>EMERGENCY ACCESS PLAN</h3><p>'+list.length+' trusted contact(s) listed.</p><p>Latest: '+person+' — '+role+'.</p>';
+  document.getElementById('out').innerHTML='<h3>EMERGENCY ACCESS PLAN</h3><p style="font-size:24px">'+list.length+' trusted contact(s) listed.</p><p>Latest: '+person+' — '+role+'.</p>';
   document.getElementById('out').style.display='block';
 }

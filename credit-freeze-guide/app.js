@@ -20,6 +20,6 @@ function freezeSteps(){
 }
 function showFreezeSteps(){
   var steps=freezeSteps();
-  document.getElementById('out').innerHTML='<h3>CREDIT FREEZE GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol><p>Freezing is free and does not hurt your credit score.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CREDIT FREEZE GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol><p>Freezing is free and does not hurt your credit score.</p>';
   document.getElementById('out').style.display='block';
 }

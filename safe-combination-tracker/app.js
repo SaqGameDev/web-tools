@@ -18,6 +18,6 @@ function addSafe(){
   if(!safe||!hint){alert('Fill in the safe name and where the combination is kept.');return;}
   var list=loadSafes(); list.push({safe:safe, hint:hint});
   localStorage.setItem('wt_safes', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>SAFE COMBINATIONS</h3><p>'+list.length+' safe(s) recorded.</p><p>Latest: '+safe+' — combination kept: '+hint+'.</p>';
+  document.getElementById('out').innerHTML='<h3>SAFE COMBINATIONS</h3><p style="font-size:24px">'+list.length+' safe(s) recorded.</p><p>Latest: '+safe+' — combination kept: '+hint+'.</p>';
   document.getElementById('out').style.display='block';
 }

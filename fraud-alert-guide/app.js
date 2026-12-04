@@ -21,6 +21,6 @@ function fraudSteps(){
 }
 function showFraudSteps(){
   var steps=fraudSteps();
-  document.getElementById('out').innerHTML='<h3>FRAUD ALERT GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FRAUD ALERT GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

@@ -22,6 +22,6 @@ function spamSteps(){
 }
 function showSpamSteps(){
   var steps=spamSteps();
-  document.getElementById('out').innerHTML='<h3>SPAM FILTER GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SPAM FILTER GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }
