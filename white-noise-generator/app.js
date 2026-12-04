@@ -23,7 +23,7 @@ function startWhiteNoise(){
   var gain=ctx.createGain(); gain.gain.value=(parseFloat(document.getElementById('vol').value)||40)/100*0.5;
   src.connect(gain); gain.connect(ctx.destination); src.start();
   WN.src=src; WN.ctx=ctx;
-  document.getElementById('out').innerHTML='<h3>WHITE NOISE</h3><p>Playing — a 2-second noise loop, repeated.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WHITE NOISE</h3><p>Playing — a 2-second noise loop, repeated.</p>';
   document.getElementById('out').style.display='block';
 }
 function stopNoise(){if(WN.src){try{WN.src.stop();}catch(e){} WN.src=null;}}

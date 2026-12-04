@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 var ALARMS={chime:{freq:880,type:'sine'}, birds:{freq:3200,type:'sine'}, piano:{freq:523,type:'triangle'}, rain:{freq:0,type:'noise'}};
 function alarmSound(name){return ALARMS[name];}
 function playAlarm(){
@@ -29,6 +30,6 @@ function playAlarm(){
     osc.connect(gain); gain.connect(ctx.destination);
     osc.start(); osc.stop(ctx.currentTime+1.5);
   }
-  document.getElementById('out').innerHTML='<h3>ALARM — '+name.toUpperCase()+'</h3><p>'+(s.freq?s.freq+' Hz, '+s.type+'.':'Soft filtered noise.')+' Preview played.</p>';
+  document.getElementById('out').innerHTML='<h3>ALARM — '+name.toUpperCase()+'</h3><p style="font-size:24px">'+(s.freq?m(s.freq,0)+' Hz, '+s.type+'.':'Soft filtered noise.')+' Preview played.</p>';
   document.getElementById('out').style.display='block';
 }

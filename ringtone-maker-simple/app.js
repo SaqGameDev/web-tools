@@ -36,7 +36,7 @@ function makeRingtone(){
     var samples=decoded.getChannelData(0).slice(s0, s1);
     var blob=new Blob([encodeWAV(samples, sr)], {type:'audio/wav'});
     var link=document.createElement('a'); link.download='ringtone.wav'; link.href=URL.createObjectURL(blob); link.click();
-    document.getElementById('out').innerHTML='<h3>RINGTONE READY</h3><p>'+secs+' seconds, saved as WAV.</p><p>Download started — set it as your ringtone from your phone settings.</p>';
+    document.getElementById('out').innerHTML='<h3>RINGTONE READY</h3><p style="font-size:24px">'+secs+' seconds, saved as WAV.</p><p>Download started — set it as your ringtone from your phone settings.</p>';
     document.getElementById('out').style.display='block';
   }).catch(function(){alert('Could not read that audio file. Try a WAV or MP3 file.');});
 }

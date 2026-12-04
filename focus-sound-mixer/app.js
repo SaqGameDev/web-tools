@@ -37,7 +37,7 @@ function startMix(){
     FM.srcs.push(src);
   });
   FM.ctx=ctx;
-  document.getElementById('out').innerHTML='<h3>FOCUS MIX</h3><p>Playing — total gain '+total+'.</p>';
+  document.getElementById('out').innerHTML='<h3>FOCUS MIX</h3><p style="font-size:24px">Playing — total gain '+total+'.</p>';
   document.getElementById('out').style.display='block';
 }
 function stopMix(){FM.srcs.forEach(function(s){try{s.stop();}catch(e){}}); FM.srcs=[];}

@@ -24,7 +24,7 @@ function startRain(){
   var gain=ctx.createGain(); gain.gain.value=(parseFloat(document.getElementById('vol').value)||50)/100*0.5;
   src.connect(filter); filter.connect(gain); gain.connect(ctx.destination); src.start();
   RN.src=src; RN.ctx=ctx;
-  document.getElementById('out').innerHTML='<h3>RAIN SOUND</h3><p>Playing — filtered noise at '+rainFilterFreq()+' Hz, steady rain.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">RAIN SOUND</h3><p>Playing — filtered noise at '+rainFilterFreq()+' Hz, steady rain.</p>';
   document.getElementById('out').style.display='block';
 }
 function stopRain(){if(RN.src){try{RN.src.stop();}catch(e){} RN.src=null;}}

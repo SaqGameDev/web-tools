@@ -20,7 +20,7 @@ function addRunItem(){var at=parseFloat(document.getElementById('at').value);
 function clearRunSheet(){if(confirm('Clear the whole run sheet?')){localStorage.removeItem('wt_runsheet'); renderRunSheet();}}
 function renderRunSheet(){var a=RS().sort(function(x,y){return x.at-y.at;});
   var title=document.getElementById('title').value.trim()||'Webinar';
-  document.getElementById('out').innerHTML='<h3>RUN SHEET — '+title+' ('+a.length+' item(s))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">RUN SHEET — '+title+' ('+a.length+' item(s))</h3>'
     +a.map(function(x){return '<p><b>'+x.at+' min:</b> '+x.activity+(x.owner?' — '+x.owner:'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

@@ -16,10 +16,10 @@ function renderChecks(){
   var done=JSON.parse(localStorage.getItem('wt_stream')||'[]');
   document.getElementById('checks').innerHTML=STREAM_CHECKS.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" data-i="'+i+'" '+(on?'checked':'')+' onchange="toggleCheck('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Stream check: '+c+'" data-i="'+i+'" '+(on?'checked':'')+' onchange="toggleCheck('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, STREAM_CHECKS.length);
-  document.getElementById('out').innerHTML='<h3>STREAM READINESS — '+pct+'%</h3><p>'+done.length+' of '+STREAM_CHECKS.length+' checks done.'+(pct===100?' You are ready to go live.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">STREAM READINESS — '+pct+'%</h3><p>'+done.length+' of '+STREAM_CHECKS.length+' checks done.'+(pct===100?' You are ready to go live.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleCheck(i){
