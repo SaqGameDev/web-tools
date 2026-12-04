@@ -15,7 +15,7 @@ function buildReport(){
   var problem=document.getElementById('problem').value.trim();
   var f1=document.getElementById('f1').value.trim(), f2=document.getElementById('f2').value.trim();
   var rec=document.getElementById('rec').value.trim();
-  document.getElementById('preview').innerHTML='<h3>REPORT OUTLINE — '+title+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">REPORT OUTLINE — '+title+'</h3>'
     +'<p><b>1. Introduction:</b> what this report covers.</p>'
     +(problem?'<p><b>2. The problem:</b> '+problem+'</p>':'')
     +'<p><b>3. Findings:</b></p>'

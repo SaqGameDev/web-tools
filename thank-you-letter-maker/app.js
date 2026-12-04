@@ -14,7 +14,7 @@ function buildThanks(){
   var to=document.getElementById('to').value.trim()||'Friend';
   var what=document.getElementById('what').value.trim()||'your kindness';
   var detail=document.getElementById('detail').value.trim();
-  document.getElementById('preview').innerHTML='<h3>THANK YOU</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">THANK YOU</h3>'
     +'<p>Dear '+to+',</p>'
     +'<p>Thank you so much for '+what+'. '+(detail?'I especially loved '+detail+'. ':'')+'It meant a lot to me.</p>'
     +'<p>With gratitude.</p>';

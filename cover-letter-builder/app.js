@@ -15,7 +15,7 @@ function buildCover(){
   var role=document.getElementById('role').value.trim()||'the role';
   var company=document.getElementById('company').value.trim()||'your company';
   var strength=document.getElementById('strength').value.trim()||'my experience';
-  document.getElementById('preview').innerHTML='<h3>COVER LETTER — '+role+' at '+company+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">COVER LETTER — '+role+' at '+company+'</h3>'
     +'<p>Dear Hiring Manager,</p>'
     +'<p>I am writing to apply for the '+role+' position at '+company+'. With '+strength+', I believe I can contribute from day one.</p>'
     +'<p>I would welcome the chance to discuss how I can help '+company+' succeed.</p>'

@@ -14,7 +14,7 @@ function buildOutline(){
   var topic=document.getElementById('topic').value.trim()||'Essay';
   var thesis=document.getElementById('thesis').value.trim();
   var points=[1,2,3].map(function(i){return document.getElementById('p'+i).value.trim();}).filter(function(x){return x;});
-  document.getElementById('preview').innerHTML='<h3>ESSAY OUTLINE — '+topic+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">ESSAY OUTLINE — '+topic+'</h3>'
     +'<p><b>Introduction:</b> introduce the topic.</p>'
     +(thesis?'<p><b>Thesis:</b> '+thesis+'</p>':'')
     +points.map(function(p,i){return '<p><b>Body '+(i+1)+':</b> '+p+'</p>';}).join('')

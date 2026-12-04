@@ -15,7 +15,7 @@ function buildReference(){
   var role=document.getElementById('role').value.trim()||'their role';
   var rel=document.getElementById('rel').value.trim()||'I have worked with them';
   var strength=document.getElementById('strength').value.trim()||'their work';
-  document.getElementById('preview').innerHTML='<h3>REFERENCE LETTER</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">REFERENCE LETTER</h3>'
     +'<p>To whom it may concern,</p>'
     +'<p>I am pleased to recommend '+name+' for any role they pursue. '+rel+', during which time they worked as '+role+'.</p>'
     +'<p>Their greatest strength is '+strength+'. I recommend them without hesitation.</p>';

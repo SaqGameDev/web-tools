@@ -13,7 +13,7 @@ window.WT = {
 function buildMinutes(){
   var title=document.getElementById('title').value.trim()||'Meeting';
   var date=document.getElementById('date').value||'';
-  document.getElementById('preview').innerHTML='<h3>MEETING MINUTES — '+title+' ('+date+')</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">MEETING MINUTES — '+title+' ('+date+')</h3>'
     +'<p><b>Attendees:</b> '+document.getElementById('attendees').value+'</p>'
     +'<p><b>Decisions:</b> '+document.getElementById('decisions').value+'</p>'
     +'<p><b>Actions:</b> '+document.getElementById('actions').value+'</p>';

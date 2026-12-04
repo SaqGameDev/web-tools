@@ -18,7 +18,7 @@ function addResearch(){var s=document.getElementById('source').value.trim(), n=d
   document.getElementById('note').value=''; renderRN();}
 function clearResearch(){if(confirm('Clear all notes?')){localStorage.removeItem('wt_research'); renderRN();}}
 function renderRN(){var a=RN();
-  document.getElementById('out').innerHTML='<h3>'+a.length+' research note(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+a.length+' research note(s)</h3>'
     +a.map(function(x){return '<p><b>'+x.s+'</b>'+(x.p?' (p.'+x.p+')':'')+' — '+x.n+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderRN();

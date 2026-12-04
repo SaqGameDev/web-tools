@@ -15,7 +15,7 @@ function buildResignation(){
   var role=document.getElementById('role').value.trim()||'my role';
   var manager=document.getElementById('manager').value.trim()||'Manager';
   var last=document.getElementById('last').value||'';
-  document.getElementById('preview').innerHTML='<h3>RESIGNATION LETTER</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">RESIGNATION LETTER</h3>'
     +'<p>Dear '+manager+',</p>'
     +'<p>Please accept this letter as formal notice of my resignation from my position as '+role+'.'+(last?' My last working day will be '+last+'.':'')+'</p>'
     +'<p>Thank you for the opportunity to work here. I am happy to help with the handover.</p>'

@@ -14,7 +14,7 @@ function buildApology(){
   var to=document.getElementById('to').value.trim()||'Friend';
   var what=document.getElementById('what').value.trim()||'what happened';
   var fix=document.getElementById('fix').value.trim();
-  document.getElementById('preview').innerHTML='<h3>APOLOGY</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">APOLOGY</h3>'
     +'<p>Dear '+to+',</p>'
     +'<p>I am sorry that '+what+'. It was my fault, and I understand why it hurt.</p>'
     +(fix?'<p>To make it right, '+fix+'.</p>':'')
