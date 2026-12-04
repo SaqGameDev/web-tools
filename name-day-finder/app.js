@@ -18,6 +18,6 @@ function nameDay(name){
 function showNameDay(){
   var name=document.getElementById('name').value.trim();
   if(!name){alert('Type a name.');return;}
-  document.getElementById('out').innerHTML='<h3>NAME DAY</h3><p><b>'+nameDay(name)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>NAME DAY</h3><p style="font-size:24px"><b>'+nameDay(name)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

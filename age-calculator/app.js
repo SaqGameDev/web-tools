@@ -30,6 +30,6 @@ function showAge(){
   var today=new Date();
   var todayStr=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
   var a=ageParts(birth, todayStr);
-  document.getElementById('out').innerHTML='<h3>YOUR AGE</h3><p><b>'+a.years+' years, '+a.months+' months, '+a.days+' days</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>YOUR AGE</h3><p style="font-size:24px"><b>'+a.years+' years, '+a.months+' months, '+a.days+' days</b>.</p>';
   document.getElementById('out').style.display='block';
 }

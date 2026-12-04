@@ -22,6 +22,6 @@ function showZodiac(){
   var month=parseInt(document.getElementById('month').value,10);
   var day=parseInt(document.getElementById('day').value,10);
   if(isNaN(month)||isNaN(day)||month<1||month>12||day<1||day>31){alert('Enter a valid month and day.');return;}
-  document.getElementById('out').innerHTML='<h3>YOUR ZODIAC SIGN</h3><p><b>'+zodiacSign(month, day)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>YOUR ZODIAC SIGN</h3><p style="font-size:24px"><b>'+zodiacSign(month, day)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

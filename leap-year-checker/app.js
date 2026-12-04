@@ -17,6 +17,6 @@ function showLeap(){
   var year=parseInt(document.getElementById('year').value,10);
   if(isNaN(year)){alert('Enter a year.');return;}
   var verdict=isLeapYear(year) ? 'Yes — '+year+' is a leap year with 366 days.' : 'No — '+year+' is not a leap year, it has 365 days.';
-  document.getElementById('out').innerHTML='<h3>LEAP YEAR CHECK</h3><p>'+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3>LEAP YEAR CHECK</h3><p style="font-size:24px">'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

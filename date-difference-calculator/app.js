@@ -19,6 +19,6 @@ function showDifference(){
   var from=document.getElementById('from').value;
   var to=document.getElementById('to').value;
   if(!from||!to){alert('Pick both dates.');return;}
-  document.getElementById('out').innerHTML='<h3>DATE DIFFERENCE</h3><p><b>'+daysBetween(from, to)+' day(s)</b> between '+from+' and '+to+'.</p>';
+  document.getElementById('out').innerHTML='<h3>DATE DIFFERENCE</h3><p style="font-size:24px"><b>'+daysBetween(from, to)+' day(s)</b> between '+from+' and '+to+'.</p>';
   document.getElementById('out').style.display='block';
 }

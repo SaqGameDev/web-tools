@@ -19,6 +19,6 @@ function showConverted(){
   var hour=parseInt(document.getElementById('hour').value,10);
   var offset=parseInt(document.getElementById('offset').value,10);
   if(isNaN(hour)||hour<0||hour>23){alert('Enter an hour from 0 to 23.');return;}
-  document.getElementById('out').innerHTML='<h3>TIME ZONE CONVERTER</h3><p>'+hour+':00 UTC is <b>'+convertHour(hour, offset)+':00</b> in the chosen zone.</p>';
+  document.getElementById('out').innerHTML='<h3>TIME ZONE CONVERTER</h3><p style="font-size:24px">'+hour+':00 UTC is <b>'+convertHour(hour, offset)+':00</b> in the chosen zone.</p>';
   document.getElementById('out').style.display='block';
 }
