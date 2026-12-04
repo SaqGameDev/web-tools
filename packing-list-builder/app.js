@@ -20,7 +20,7 @@ function addPackItem(){var item=document.getElementById('item').value.trim();
 function clearPackItems(){if(confirm('Clear the packing list?')){localStorage.removeItem('wt_pack'); renderPack();}}
 function renderPack(){var a=PL();
   var done=a.filter(function(i){return i.packed;}).length;
-  document.getElementById('out').innerHTML='<h3>PACKING LIST — '+a.length+' item(s), '+checkProgress(done, a.length)+'% packed</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">PACKING LIST — '+a.length+' item(s), '+checkProgress(done, a.length)+'% packed</h3>'
     +a.map(function(i){return '<p>['+i.cat+'] '+i.item+(i.packed?' — packed':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPack();

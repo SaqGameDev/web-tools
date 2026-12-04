@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function SH(){try{return JSON.parse(localStorage.getItem('wt_shared')||'[]');}catch(e){return [];}}
 function splitCost(amount, people){return Math.round(amount/people*100)/100;}
 function addShared(){var item=document.getElementById('item').value.trim();
@@ -22,7 +23,7 @@ function addShared(){var item=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; document.getElementById('amount').value=''; document.getElementById('payer').value=''; renderShared();}
 function clearShared(){if(confirm('Clear all shared costs?')){localStorage.removeItem('wt_shared'); renderShared();}}
 function renderShared(){var a=SH();
-  document.getElementById('out').innerHTML='<h3>SHARED COSTS — '+a.length+' entr(ies)</h3>'
-    +a.map(function(s){return '<p>'+s.item+' — '+s.amount+(s.payer?' (paid by '+s.payer+')':'')+', '+splitCost(s.amount, s.people)+' each across '+s.people+' people</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHARED COSTS — '+a.length+' entr(ies)</h3>'
+    +a.map(function(s){return '<p>'+s.item+' — '+m(s.amount,2)+(s.payer?' (paid by '+s.payer+')':'')+', '+m(splitCost(s.amount, s.people),2)+' each across '+s.people+' people</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderShared();

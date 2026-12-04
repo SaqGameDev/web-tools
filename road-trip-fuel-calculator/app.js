@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function fuelCost(distance, mpg, pricePerGallon){return Math.round(distance/mpg*pricePerGallon*100)/100;}
 function calcFuel(){
   var distance=parseFloat(document.getElementById('distance').value);
@@ -17,6 +18,6 @@ function calcFuel(){
   var price=parseFloat(document.getElementById('price').value);
   if(isNaN(distance)||isNaN(mpg)||mpg<=0||isNaN(price)){alert('Enter a distance, an mpg and a fuel price.');return;}
   var cost=fuelCost(distance, mpg, price);
-  document.getElementById('out').innerHTML='<h3>FUEL COST</h3><p>'+distance+' miles at '+mpg+' mpg uses '+(Math.round(distance/mpg*100)/100)+' gallons.</p><p>Fuel cost: <b>'+cost+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>FUEL COST</h3><p>'+m(distance,0)+' miles at '+mpg+' mpg uses '+m(Math.round(distance/mpg*100)/100,2)+' gallons.</p><p style="font-size:24px">Fuel cost: <b>'+m(cost,2)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

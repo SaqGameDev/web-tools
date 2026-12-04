@@ -19,7 +19,7 @@ function addItinerary(){var day=parseInt(document.getElementById('day').value,10
   document.getElementById('activity').value=''; renderItinerary();}
 function clearItinerary(){if(confirm('Clear the itinerary?')){localStorage.removeItem('wt_itinerary'); renderItinerary();}}
 function renderItinerary(){var a=TI().sort(function(x,y){return x.day-y.day;});
-  document.getElementById('out').innerHTML='<h3>TRIP ITINERARY — '+a.length+' activit(ies)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRIP ITINERARY — '+a.length+' activit(ies)</h3>'
     +a.map(function(i){return '<p><b>Day '+i.day+':</b> '+i.activity+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

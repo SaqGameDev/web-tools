@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function travelTotal(flights, stays, food, fun){return flights+stays+food+fun;}
 function calcTravelBudget(){
   var flights=parseFloat(document.getElementById('flights').value)||0;
@@ -17,6 +18,6 @@ function calcTravelBudget(){
   var food=parseFloat(document.getElementById('food').value)||0;
   var fun=parseFloat(document.getElementById('fun').value)||0;
   var total=travelTotal(flights, stays, food, fun);
-  document.getElementById('out').innerHTML='<h3>TRAVEL BUDGET</h3><p>Flights '+flights+' + stays '+stays+' + food '+food+' + fun '+fun+' = <b>'+total+'</b>.</p><p>With a 10% buffer: <b>'+Math.round(total*1.1*100)/100+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>TRAVEL BUDGET</h3><p>Flights '+m(flights,2)+' + stays '+m(stays,2)+' + food '+m(food,2)+' + fun '+m(fun,2)+' = <b>'+m(total,2)+'</b>.</p><p style="font-size:24px">With a 10% buffer: <b>'+m(Math.round(total*1.1*100)/100,2)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

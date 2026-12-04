@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function FP(){try{return JSON.parse(localStorage.getItem('wt_flights')||'[]');}catch(e){return [];}}
 function cheapestPrice(prices){if(!prices.length)return null; return prices.reduce(function(m,p){return p.price<m.price?p:m;});}
 function addFlightPrice(){var route=document.getElementById('route').value.trim();
@@ -23,7 +24,7 @@ function clearFlightPrices(){if(confirm('Clear the flight log?')){localStorage.r
 function renderFlights(){var a=FP();
   var cheap=cheapestPrice(a);
   document.getElementById('out').innerHTML='<h3>FLIGHT PRICES — '+a.length+' logged</h3>'
-    +(cheap?'<p>Cheapest so far: <b>'+cheap.price+'</b> on '+cheap.date+' ('+cheap.route+')</p>':'')
-    +a.map(function(f){return '<p>'+f.route+' — '+f.price+' on '+f.date+'</p>';}).join('');
+    +(cheap?'<p style="font-size:24px">Cheapest so far: <b>'+m(cheap.price,2)+'</b> on '+cheap.date+' ('+cheap.route+')</p>':'')
+    +a.map(function(f){return '<p>'+f.route+' — '+m(f.price,2)+' on '+f.date+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFlights();

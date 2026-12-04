@@ -20,7 +20,7 @@ function addBikeCheck(){var check=document.getElementById('check').value.trim();
   document.getElementById('check').value=''; renderBike();}
 function clearBikeChecks(){if(confirm('Clear the bike log?')){localStorage.removeItem('wt_bike'); renderBike();}}
 function renderBike(){var a=BK();
-  document.getElementById('out').innerHTML='<h3>BIKE MAINTENANCE — '+a.length+' check(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BIKE MAINTENANCE — '+a.length+' check(s)</h3>'
     +a.map(function(c){return '<p>'+c.check+' — '+c.date+', next check '+nextCheck(c.date, 30)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBike();

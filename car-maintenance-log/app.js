@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function CM(){try{return JSON.parse(localStorage.getItem('wt_car')||'[]');}catch(e){return [];}}
 function nextServiceMileage(mileage, interval){return mileage+interval;}
 function addCarService(){var service=document.getElementById('service').value.trim();
@@ -21,7 +22,7 @@ function addCarService(){var service=document.getElementById('service').value.tr
   document.getElementById('service').value=''; document.getElementById('mileage').value=''; renderCar();}
 function clearCarServices(){if(confirm('Clear the car log?')){localStorage.removeItem('wt_car'); renderCar();}}
 function renderCar(){var a=CM();
-  document.getElementById('out').innerHTML='<h3>CAR MAINTENANCE — '+a.length+' service(s)</h3>'
-    +a.map(function(s){return '<p>'+s.service+' — '+s.date+', '+s.mileage+' miles (next service by '+nextServiceMileage(s.mileage, 10000)+' miles)</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CAR MAINTENANCE — '+a.length+' service(s)</h3>'
+    +a.map(function(s){return '<p>'+s.service+' — '+s.date+', '+m(s.mileage,0)+' miles (next service by '+m(nextServiceMileage(s.mileage, 10000),0)+' miles)</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCar();

@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function RT(){try{return JSON.parse(localStorage.getItem('wt_roadtrip')||'[]');}catch(e){return [];}}
 function totalDistance(stops){return stops.reduce(function(n,s){return n+s.distance;},0);}
 function addStop(){var stop=document.getElementById('stop').value.trim();
@@ -20,8 +21,8 @@ function addStop(){var stop=document.getElementById('stop').value.trim();
   document.getElementById('stop').value=''; document.getElementById('distance').value=''; renderStops();}
 function clearStops(){if(confirm('Clear the trip?')){localStorage.removeItem('wt_roadtrip'); renderStops();}}
 function renderStops(){var a=RT();
-  document.getElementById('out').innerHTML='<h3>ROAD TRIP — '+a.length+' stop(s), '+totalDistance(a)+' miles total</h3>'
-    +a.map(function(s){return '<p>'+s.stop+' — '+s.distance+' miles</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ROAD TRIP — '+a.length+' stop(s), '+m(totalDistance(a),0)+' miles total</h3>'
+    +a.map(function(s){return '<p>'+s.stop+' — '+m(s.distance,0)+' miles</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}
 renderStops();
