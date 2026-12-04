@@ -21,6 +21,6 @@ function pickTeams(){
   var names=document.getElementById('names').value.split(',').map(function(s){return s.trim();}).filter(function(s){return s.length>0;});
   if(names.length<2){alert('Enter at least two players.');return;}
   var teams=splitTeams(names);
-  document.getElementById('out').innerHTML='<h3>TEAMS</h3><p>Team A: <b>'+teams.teamA.join(', ')+'</b></p><p>Team B: <b>'+teams.teamB.join(', ')+'</b></p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TEAMS</h3><p>Team A: <b>'+teams.teamA.join(', ')+'</b></p><p>Team B: <b>'+teams.teamB.join(', ')+'</b></p>';
   document.getElementById('out').style.display='block';
 }

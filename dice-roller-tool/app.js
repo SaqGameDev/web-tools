@@ -17,6 +17,6 @@ function rollDice(count){
 }
 function rollDiceUI(){
   var count=parseInt(document.getElementById('count').value,10);
-  document.getElementById('out').innerHTML='<h3>DICE ROLL</h3><p>You rolled <b>'+rollDice(count)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>DICE ROLL</h3><p style="font-size:24px">You rolled <b>'+rollDice(count)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

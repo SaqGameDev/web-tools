@@ -22,6 +22,6 @@ function showKidBirthday(){
   if(isNaN(month)||isNaN(day)||month<1||month>12||day<1||day>31){alert('Enter a valid month and day.');return;}
   var today=new Date();
   var todayStr=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
-  document.getElementById('out').innerHTML='<h3>BIRTHDAY COUNTDOWN</h3><p>Only <b>'+daysToNext(month, day, todayStr)+' day(s)</b> until your birthday!</p>';
+  document.getElementById('out').innerHTML='<h3>BIRTHDAY COUNTDOWN</h3><p style="font-size:24px">Only <b>'+daysToNext(month, day, todayStr)+' day(s)</b> until your birthday!</p>';
   document.getElementById('out').style.display='block';
 }

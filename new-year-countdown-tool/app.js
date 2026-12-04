@@ -20,6 +20,6 @@ function showNewYear(){
   var nextYear=today.getFullYear()+1;
   var target=nextYear+'-01-01';
   var todayStr=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
-  document.getElementById('out').innerHTML='<h3>NEW YEAR COUNTDOWN</h3><p><b>'+daysUntil(target, todayStr)+' day(s)</b> until '+nextYear+'.</p>';
+  document.getElementById('out').innerHTML='<h3>NEW YEAR COUNTDOWN</h3><p style="font-size:24px"><b>'+daysUntil(target, todayStr)+' day(s)</b> until '+nextYear+'.</p>';
   document.getElementById('out').style.display='block';
 }

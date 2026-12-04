@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function giftIdea(who, budget){
   var ideas={
    kid:['A puzzle set','A board game','A colouring kit','A toy car'],
@@ -18,12 +19,12 @@ function giftIdea(who, budget){
   };
   var list=ideas[who] || ideas['friend'];
   var pick=list[Math.floor(Math.random()*list.length)];
-  return pick+' (under '+budget+')';
+  return pick+' (under '+m(budget,0,0)+')';
 }
 function showGiftIdea(){
   var who=document.getElementById('who').value;
   var budget=parseFloat(document.getElementById('budget').value);
   if(isNaN(budget)){alert('Enter a budget.');return;}
-  document.getElementById('out').innerHTML='<h3>GIFT IDEA</h3><p>How about <b>'+giftIdea(who, budget)+'</b>?</p>';
+  document.getElementById('out').innerHTML='<h3>GIFT IDEA</h3><p style="font-size:24px">How about <b>'+giftIdea(who, budget)+'</b>?</p>';
   document.getElementById('out').style.display='block';
 }

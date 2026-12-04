@@ -28,6 +28,6 @@ function drawSanta(){
   if(names.length<2){alert('Enter at least two names.');return;}
   var pairs=secretSanta(names);
   var rows=pairs.map(function(p){return p.giver+' buys for '+p.receiver;});
-  document.getElementById('out').innerHTML='<h3>SECRET SANTA</h3><p>'+rows.join('<br>')+'</p>';
+  document.getElementById('out').innerHTML='<h3>SECRET SANTA</h3><p style="font-size:24px">'+rows.join('<br>')+'</p>';
   document.getElementById('out').style.display='block';
 }

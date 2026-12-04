@@ -22,6 +22,6 @@ function randomExcuse(){
   return excuses[Math.floor(Math.random()*excuses.length)];
 }
 function showExcuse(){
-  document.getElementById('out').innerHTML='<h3>FUN EXCUSE</h3><p>'+randomExcuse()+'</p>';
+  document.getElementById('out').innerHTML='<h3>FUN EXCUSE</h3><p style="font-size:24px">'+randomExcuse()+'</p>';
   document.getElementById('out').style.display='block';
 }

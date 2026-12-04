@@ -20,6 +20,6 @@ function showWedding(){
   if(!date){alert('Pick a wedding date.');return;}
   var today=new Date();
   var todayStr=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
-  document.getElementById('out').innerHTML='<h3>WEDDING COUNTDOWN</h3><p><b>'+daysUntil(date, todayStr)+' day(s)</b> until the wedding.</p>';
+  document.getElementById('out').innerHTML='<h3>WEDDING COUNTDOWN</h3><p style="font-size:24px"><b>'+daysUntil(date, todayStr)+' day(s)</b> until the wedding.</p>';
   document.getElementById('out').style.display='block';
 }

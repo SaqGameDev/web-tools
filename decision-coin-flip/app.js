@@ -16,6 +16,6 @@ function flipCoin(){
 function flipDecision(){
   var decision=document.getElementById('decision').value.trim();
   if(!decision){alert('Type the decision to make.');return;}
-  document.getElementById('out').innerHTML='<h3>DECISION FLIP</h3><p>'+decision+' — the coin says <b>'+flipCoin()+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>DECISION FLIP</h3><p style="font-size:24px">'+decision+' — the coin says <b>'+flipCoin()+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }
