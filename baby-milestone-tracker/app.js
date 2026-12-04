@@ -15,6 +15,6 @@ function showMilestones(){
   var boxes=document.querySelectorAll('.ms');
   var done=0; boxes.forEach(function(b){if(b.checked)done++;});
   var total=boxes.length;
-  document.getElementById('out').innerHTML='<h3>MILESTONES</h3><p>'+done+' of '+total+' reached — '+checkProgress(done, total)+'%.</p>';
+  document.getElementById('out').innerHTML='<h3>MILESTONES</h3><p style="font-size:26px">'+done+' of '+total+' reached — '+checkProgress(done, total)+'%.</p>';
   document.getElementById('out').style.display='block';
 }

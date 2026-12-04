@@ -14,6 +14,6 @@ var CAKE={'6 inch round':8, '8 inch round':12, '10 inch round':20, '9x13 inch tr
 function cakeServings(tin){return CAKE[tin];}
 function showCakeServings(){
   var tin=document.getElementById('tin').value;
-  document.getElementById('out').innerHTML='<h3>CAKE — '+tin+'</h3><p>About <b>'+cakeServings(tin)+' servings</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CAKE — '+tin+'</h3><p>About <b>'+cakeServings(tin)+' servings</b>.</p>';
   document.getElementById('out').style.display='block';
 }

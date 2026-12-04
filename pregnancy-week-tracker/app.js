@@ -18,6 +18,6 @@ function showPregnancy(){
   var left=weeksRemaining(today, due);
   var week=Math.max(1, 40-left);
   var size=week<12?'a poppy seed':week<20?'an avocado':week<28?'a cauliflower':week<36?'a watermelon':'a baby, nearly there';
-  document.getElementById('out').innerHTML='<h3>PREGNANCY — week '+week+' of 40</h3><p>About <b>'+left+' week(s)</b> to the due date ('+due+').</p><p>About the size of '+size+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PREGNANCY — week '+week+' of 40</h3><p>About <b>'+left+' week(s)</b> to the due date ('+due+').</p><p>About the size of '+size+'.</p>';
   document.getElementById('out').style.display='block';
 }

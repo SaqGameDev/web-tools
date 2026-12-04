@@ -14,6 +14,6 @@ var STORAGE={bread:'Room temperature in a bread box, about 3 days.', milk:'Fridg
 function storageFor(food){return STORAGE[food];}
 function showStorage(){
   var food=document.getElementById('food').value;
-  document.getElementById('out').innerHTML='<h3>STORAGE — '+food+'</h3><p>'+storageFor(food)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">STORAGE — '+food+'</h3><p>'+storageFor(food)+'</p>';
   document.getElementById('out').style.display='block';
 }

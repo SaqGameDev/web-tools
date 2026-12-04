@@ -16,6 +16,6 @@ function calcPizzaDough(){
   var perPizza=parseFloat(document.getElementById('perPizza').value);
   if(isNaN(pizzas)||isNaN(perPizza)){alert('Enter pizzas and dough per pizza.');return;}
   var d=pizzaDough(pizzas, perPizza);
-  document.getElementById('out').innerHTML='<h3>PIZZA DOUGH — '+pizzas+' pizza(s)</h3><p>Flour: <b>'+d.flour+' g</b>.</p><p>Water: <b>'+d.water+' g</b>.</p><p>Yeast: <b>'+d.yeast+' g</b>. Salt: about '+(Math.round(d.flour*0.02))+' g.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PIZZA DOUGH — '+pizzas+' pizza(s)</h3><p>Flour: <b>'+d.flour+' g</b>.</p><p>Water: <b>'+d.water+' g</b>.</p><p>Yeast: <b>'+d.yeast+' g</b>. Salt: about '+(Math.round(d.flour*0.02))+' g.</p>';
   document.getElementById('out').style.display='block';
 }

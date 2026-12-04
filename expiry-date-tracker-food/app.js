@@ -21,7 +21,7 @@ function addExpiry(){var food=document.getElementById('food').value.trim();
 function clearExpiry(){if(confirm('Clear the list?')){localStorage.removeItem('wt_expiryfood'); renderExpiry();}}
 function renderExpiry(){var a=EX().sort(function(x,y){return x.expiry<y.expiry?-1:1;});
   var today=new Date().toISOString().slice(0,10);
-  document.getElementById('out').innerHTML='<h3>EXPIRY DATES — '+a.length+' item(s), soonest first</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">EXPIRY DATES — '+a.length+' item(s), soonest first</h3>'
     +a.map(function(i){var left=daysBetween(today, i.expiry); return '<p>'+i.food+' — '+i.expiry+' ('+(left<0?'expired '+Math.abs(left)+' day(s) ago':left===0?'expires today':left+' day(s) left')+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderExpiry();

@@ -17,6 +17,6 @@ function clearDiapers(){if(confirm('Clear the log?')){localStorage.removeItem('w
 function renderDiapers(){var a=DL();
   var wet=a.filter(function(d){return d.type==='Wet'||d.type==='Both';}).length;
   var dirty=a.filter(function(d){return d.type==='Dirty'||d.type==='Both';}).length;
-  document.getElementById('out').innerHTML='<h3>DIAPER LOG — '+a.length+' change(s) today</h3><p>Wet: '+wet+'. Dirty: '+dirty+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DIAPER LOG — '+a.length+' change(s) today</h3><p>Wet: '+wet+'. Dirty: '+dirty+'.</p>';
   document.getElementById('out').style.display='block';}
 renderDiapers();

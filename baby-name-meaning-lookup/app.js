@@ -14,6 +14,6 @@ var MEANINGS={Aisha:'Alive, well, prosperous.', Ali:'High, noble, exalted.', Mar
 function nameMeaning(name){return MEANINGS[name];}
 function showMeaning(){
   var name=document.getElementById('name').value;
-  document.getElementById('out').innerHTML='<h3>NAME MEANING — '+name+'</h3><p>'+nameMeaning(name)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">NAME MEANING — '+name+'</h3><p>'+nameMeaning(name)+'</p>';
   document.getElementById('out').style.display='block';
 }
