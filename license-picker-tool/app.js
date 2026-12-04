@@ -17,6 +17,6 @@ function pickLicense(need){
 }
 function pickLicenseUI(){
   var need=document.getElementById('need').value;
-  document.getElementById('out').innerHTML='<h3>LICENCE</h3><p>'+pickLicense(need)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LICENCE</h3><p>'+pickLicense(need)+'</p>';
   document.getElementById('out').style.display='block';
 }

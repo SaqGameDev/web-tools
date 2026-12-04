@@ -31,6 +31,6 @@ function gitSearch(q){
 function filterGit(){
   var q=document.getElementById('q').value;
   var list=gitSearch(q);
-  document.getElementById('out').innerHTML='<h3>GIT COMMANDS</h3><ul>'+list.map(function(c){return '<li><b>'+c[0]+'</b> — '+c[1]+'</li>';}).join('')+'</ul>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GIT COMMANDS</h3><ul>'+list.map(function(c){return '<li><b>'+c[0]+'</b> — '+c[1]+'</li>';}).join('')+'</ul>';
 }
 filterGit();

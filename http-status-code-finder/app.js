@@ -15,6 +15,6 @@ function httpStatus(code){return HTTP_STATUS[code]||'Unknown status code — che
 function findStatus(){
   var code=parseInt(document.getElementById('code').value,10);
   if(isNaN(code)){alert('Fill in the status code.');return;}
-  document.getElementById('out').innerHTML='<h3>'+code+' — '+httpStatus(code)+'</h3>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+code+' — '+httpStatus(code)+'</h3>';
   document.getElementById('out').style.display='block';
 }

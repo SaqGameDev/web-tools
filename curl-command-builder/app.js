@@ -21,6 +21,6 @@ function buildCurlUI(){
   var url=document.getElementById('url').value.trim();
   var body=document.getElementById('body').value.trim();
   if(!url){alert('Fill in the URL.');return;}
-  document.getElementById('out').innerHTML='<h3>CURL COMMAND</h3><pre>'+buildCurl(method, url, body)+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CURL COMMAND</h3><pre>'+buildCurl(method, url, body)+'</pre>';
   document.getElementById('out').style.display='block';
 }

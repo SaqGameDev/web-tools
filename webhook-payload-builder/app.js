@@ -18,6 +18,6 @@ function buildWebhookUI(){
   var id=document.getElementById('id').value.trim();
   var email=document.getElementById('email').value.trim();
   if(!event||!id||!email){alert('Fill in event, record ID and email.');return;}
-  document.getElementById('out').innerHTML='<h3>WEBHOOK PAYLOAD</h3><pre>'+buildWebhookPayload(event, id, email)+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WEBHOOK PAYLOAD</h3><pre>'+buildWebhookPayload(event, id, email)+'</pre>';
   document.getElementById('out').style.display='block';
 }

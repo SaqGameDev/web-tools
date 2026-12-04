@@ -14,6 +14,6 @@ var GITIGNORE={Node:'node_modules/\ndist/\n.env\n*.log', Python:'__pycache__/\n*
 function gitignoreFor(stack){return GITIGNORE[stack]||GITIGNORE.Node;}
 function makeGitignore(){
   var stack=document.getElementById('stack').value;
-  document.getElementById('out').innerHTML='<h3>.GITIGNORE — '+stack+'</h3><pre>'+gitignoreFor(stack)+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">.GITIGNORE — '+stack+'</h3><pre>'+gitignoreFor(stack)+'</pre>';
   document.getElementById('out').style.display='block';
 }

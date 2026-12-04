@@ -25,6 +25,6 @@ function showDnsChecks(){
   var domain=document.getElementById('domain').value.trim();
   if(!domain){alert('Fill in the domain.');return;}
   var checks=dnsChecks(domain);
-  document.getElementById('out').innerHTML='<h3>DNS CHECKLIST — '+domain+'</h3><ol><li>'+checks.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DNS CHECKLIST — '+domain+'</h3><ol><li>'+checks.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

@@ -17,6 +17,6 @@ function buildReadmeUI(){
   var name=document.getElementById('name').value.trim();
   var desc=document.getElementById('desc').value.trim();
   if(!name||!desc){alert('Fill in project name and description.');return;}
-  document.getElementById('out').innerHTML='<h3>README</h3><pre>'+buildReadme(name, desc)+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">README</h3><pre>'+buildReadme(name, desc)+'</pre>';
   document.getElementById('out').style.display='block';
 }

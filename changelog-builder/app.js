@@ -18,6 +18,6 @@ function buildChangelogUI(){
   var date=document.getElementById('date').value;
   var changes=document.getElementById('changes').value.split('\n').map(function(c){return c.trim();}).filter(function(c){return c;});
   if(!version||!date||!changes.length){alert('Fill in version, date and at least one change.');return;}
-  document.getElementById('out').innerHTML='<h3>CHANGELOG</h3><pre>'+buildChangelog(version, date, changes)+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CHANGELOG</h3><pre>'+buildChangelog(version, date, changes)+'</pre>';
   document.getElementById('out').style.display='block';
 }
