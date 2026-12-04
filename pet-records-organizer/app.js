@@ -19,6 +19,6 @@ function addPetRecord(){
   if(!pet||!date||!notes){alert('Fill in pet, date and notes.');return;}
   var list=loadPets(); list.push({pet:pet, date:date, notes:notes});
   localStorage.setItem('wt_pets', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>PET RECORDS</h3><p>'+list.length+' record(s) on file.</p><p>Latest: '+pet+' on '+date+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PET RECORDS</h3><p>'+list.length+' record(s) on file.</p><p>Latest: '+pet+' on '+date+'.</p>';
   document.getElementById('out').style.display='block';
 }

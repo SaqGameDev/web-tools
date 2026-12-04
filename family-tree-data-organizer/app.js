@@ -19,6 +19,6 @@ function addFamilyMember(){
   if(!name||!relation||!birth){alert('Fill in name, relation and birth year.');return;}
   var list=loadFamily(); list.push({name:name, relation:relation, birth:birth});
   localStorage.setItem('wt_family', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>FAMILY TREE</h3><p>'+list.length+' person(s) recorded.</p><p>Latest: '+name+' ('+relation+', born '+birth+').</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAMILY TREE</h3><p>'+list.length+' person(s) recorded.</p><p>Latest: '+name+' ('+relation+', born '+birth+').</p>';
   document.getElementById('out').style.display='block';
 }

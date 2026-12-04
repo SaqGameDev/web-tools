@@ -21,6 +21,6 @@ function addTimelineEvent(){
   var list=loadTimeline(); list.push({year:year, event:event});
   localStorage.setItem('wt_timeline', JSON.stringify(list));
   var sorted=sortEvents(list);
-  document.getElementById('out').innerHTML='<h3>TIMELINE</h3><ol><li>'+sorted.map(function(e){return e.year+' — '+e.event;}).join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TIMELINE</h3><ol><li>'+sorted.map(function(e){return e.year+' — '+e.event;}).join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

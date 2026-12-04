@@ -18,6 +18,6 @@ function addVaccine(){
   if(!vaccine||!date){alert('Fill in vaccine and date.');return;}
   var list=loadVaccines(); list.push({vaccine:vaccine, date:date});
   localStorage.setItem('wt_vaccines', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>VACCINATIONS</h3><p>'+list.length+' vaccination(s) recorded.</p><p>Latest: '+vaccine+' on '+date+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VACCINATIONS</h3><p>'+list.length+' vaccination(s) recorded.</p><p>Latest: '+vaccine+' on '+date+'.</p>';
   document.getElementById('out').style.display='block';
 }

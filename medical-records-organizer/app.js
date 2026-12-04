@@ -19,6 +19,6 @@ function addMedicalRecord(){
   if(!date||!doctor||!notes){alert('Fill in date, doctor and notes.');return;}
   var list=loadMedical(); list.push({date:date, doctor:doctor, notes:notes});
   localStorage.setItem('wt_medical', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>MEDICAL RECORDS</h3><p>'+list.length+' record(s) on file.</p><p>Latest: '+date+' with '+doctor+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEDICAL RECORDS</h3><p>'+list.length+' record(s) on file.</p><p>Latest: '+date+' with '+doctor+'.</p>';
   document.getElementById('out').style.display='block';
 }

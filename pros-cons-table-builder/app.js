@@ -20,6 +20,6 @@ function makeProsCons(){
   if(!topic||!pros.length||!cons.length){alert('Fill in decision, pros and cons.');return;}
   var d=prosCons(topic, pros, cons);
   var verdict=d.pros.length>d.cons.length ? 'More pros than cons.' : (d.cons.length>d.pros.length ? 'More cons than pros.' : 'Evenly split.');
-  document.getElementById('out').innerHTML='<h3>PROS AND CONS — '+d.topic+'</h3><p>Pros ('+d.pros.length+'): '+d.pros.join(', ')+'</p><p>Cons ('+d.cons.length+'): '+d.cons.join(', ')+'</p><p>'+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PROS AND CONS — '+d.topic+'</h3><p>Pros ('+d.pros.length+'): '+d.pros.join(', ')+'</p><p>Cons ('+d.cons.length+'): '+d.cons.join(', ')+'</p><p>'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

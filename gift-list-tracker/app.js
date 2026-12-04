@@ -18,6 +18,6 @@ function addGift(){
   if(!person||!gift){alert('Fill in person and gift.');return;}
   var list=loadGifts(); list.push({person:person, gift:gift});
   localStorage.setItem('wt_gifts', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>GIFT LIST</h3><p>'+list.length+' gift(s) on the list.</p><p>Latest: '+gift+' for '+person+'.</p>';
+  document.getElementById('out').innerHTML='<h3>GIFT LIST</h3><p style="font-size:24px">'+list.length+' gift(s) on the list.</p><p>Latest: '+gift+' for '+person+'.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -21,6 +21,6 @@ function compareOptions(){
   var bName=document.getElementById('bName').value.trim();
   var bScore=parseFloat(document.getElementById('bScore').value);
   if(!aName||!bName||isNaN(aScore)||isNaN(bScore)){alert('Fill in both options and scores.');return;}
-  document.getElementById('out').innerHTML='<h3>COMPARISON</h3><table><tr><th>Option</th><th>Score</th></tr><tr><td>'+aName+'</td><td>'+aScore+'</td></tr><tr><td>'+bName+'</td><td>'+bScore+'</td></tr></table><p>'+compareScores(aName, aScore, bName, bScore)+'</p>';
+  document.getElementById('out').innerHTML='<h3>COMPARISON</h3><table><tr><th>Option</th><th>Score</th></tr><tr><td>'+aName+'</td><td>'+aScore+'</td></tr><tr><td>'+bName+'</td><td>'+bScore+'</td></tr></table><p style="font-size:24px">'+compareScores(aName, aScore, bName, bScore)+'</p>';
   document.getElementById('out').style.display='block';
 }
