@@ -19,7 +19,7 @@ function addPhase(){var mins=parseFloat(document.getElementById('mins').value);
   document.getElementById('mins').value=''; document.getElementById('music').value=''; renderWorkout();}
 function clearWorkout(){if(confirm('Clear the whole workout?')){localStorage.removeItem('wt_workout'); renderWorkout();}}
 function renderWorkout(){var a=WO();
-  document.getElementById('out').innerHTML='<h3>WORKOUT — '+workoutTotal(a)+' min total</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WORKOUT — '+workoutTotal(a)+' min total</h3>'
     +a.map(function(p,i){return '<p>'+(i+1)+'. '+p.phase+' — '+p.mins+' min'+(p.music?': '+p.music:'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderWorkout();

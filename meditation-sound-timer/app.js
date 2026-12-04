@@ -29,7 +29,7 @@ function startMeditation(){
     MD.src=src; MD.ctx=ctx;
   }
   MD.timer=setTimeout(function(){stopMeditation();}, medTimerMs(mins));
-  document.getElementById('out').innerHTML='<h3>MEDITATION</h3><p>'+sound+' for '+mins+' minutes — ends on its own.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEDITATION</h3><p>'+sound+' for '+mins+' minutes — ends on its own.</p>';
   document.getElementById('out').style.display='block';
 }
 function stopMeditation(){if(MD.timer){clearTimeout(MD.timer); MD.timer=null;} if(MD.src){try{MD.src.stop();}catch(e){} MD.src=null;}}

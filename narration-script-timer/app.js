@@ -17,6 +17,6 @@ function calcNarration(){
   var words=text.split(/\s+/).filter(Boolean).length;
   var wpm=parseInt(document.getElementById('wpm').value,10)||150;
   var mins=narrationMinutes(words, wpm);
-  document.getElementById('out').innerHTML='<h3>NARRATION TIME</h3><p>'+words+' words at '+wpm+' wpm = about <b>'+mins+' minutes</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">NARRATION TIME</h3><p>'+words+' words at '+wpm+' wpm = about <b>'+mins+' minutes</b>.</p>';
   document.getElementById('out').style.display='block';
 }

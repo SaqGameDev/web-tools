@@ -16,10 +16,10 @@ function renderCaptionChecks(){
   var done=JSON.parse(localStorage.getItem('wt_captions')||'[]');
   document.getElementById('checks').innerHTML=CAPTION_CHECKS.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleCaptionCheck('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Caption check: '+c+'" '+(on?'checked':'')+' onchange="toggleCaptionCheck('+i+')"> '+c+'</label>';
   }).join('');
   var pct=captionProgress(done.length, CAPTION_CHECKS.length);
-  document.getElementById('out').innerHTML='<h3>CAPTION READINESS — '+pct+'%</h3><p>'+done.length+' of '+CAPTION_CHECKS.length+' checks done.'+(pct===100?' Captions are ready to publish.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">CAPTION READINESS — '+pct+'%</h3><p>'+done.length+' of '+CAPTION_CHECKS.length+' checks done.'+(pct===100?' Captions are ready to publish.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleCaptionCheck(i){

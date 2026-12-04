@@ -18,7 +18,7 @@ function addWeddingSong(){var song=document.getElementById('song').value.trim();
   document.getElementById('song').value=''; renderWedding();}
 function clearWedding(){if(confirm('Clear the whole playlist?')){localStorage.removeItem('wt_weddinglist'); renderWedding();}}
 function renderWedding(){var a=WP();
-  document.getElementById('out').innerHTML='<h3>WEDDING PLAYLIST — '+a.length+' song(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WEDDING PLAYLIST — '+a.length+' song(s)</h3>'
     +a.map(function(s){return '<p><b>'+s.moment+':</b> '+s.song+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

@@ -16,6 +16,6 @@ function calcBreathing(){
   var inhale=parseFloat(document.getElementById('inhale').value);
   var exhale=parseFloat(document.getElementById('exhale').value);
   if(isNaN(inhale)||isNaN(exhale)||inhale<=0||exhale<=0){alert('Enter an inhale and exhale time.');return;}
-  document.getElementById('out').innerHTML='<h3>BREATHING PACE</h3><p>One breath takes '+breathCycle(inhale, exhale)+' seconds — about <b>'+breathsPerMinute(inhale, exhale)+' breaths per minute</b>.</p><p>Breathe in for '+inhale+'s, out for '+exhale+'s, and let the shoulders drop.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BREATHING PACE</h3><p>One breath takes '+breathCycle(inhale, exhale)+' seconds — about <b>'+breathsPerMinute(inhale, exhale)+' breaths per minute</b>.</p><p>Breathe in for '+inhale+'s, out for '+exhale+'s, and let the shoulders drop.</p>';
   document.getElementById('out').style.display='block';
 }

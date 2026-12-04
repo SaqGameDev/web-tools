@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function voiceoverTotal(rate, amount){return Math.round(rate*amount*100)/100;}
 function calcRate(){
   var rate=parseFloat(document.getElementById('rate').value);
@@ -17,6 +18,6 @@ function calcRate(){
   if(isNaN(rate)||isNaN(amount)){alert('Enter a rate and an amount.');return;}
   var mode=document.getElementById('mode').value;
   var total=voiceoverTotal(rate, amount);
-  document.getElementById('out').innerHTML='<h3>VOICEOVER RATE</h3><p>'+(mode==='word'?amount+' words at $'+rate+' per word':amount+' finished minutes at $'+rate+' per minute')+' = <b>$'+total+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VOICEOVER RATE</h3><p>'+(mode==='word'?amount+' words at $'+m(rate,2)+' per word':amount+' finished minutes at $'+m(rate,2)+' per minute')+' = <b>$'+m(total,2)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

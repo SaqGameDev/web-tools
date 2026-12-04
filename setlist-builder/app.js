@@ -21,7 +21,7 @@ function addSetSong(){var song=document.getElementById('song').value.trim();
 function clearSetlist(){if(confirm('Clear the whole setlist?')){localStorage.removeItem('wt_setlist'); renderSetlist();}}
 function renderSetlist(){var a=ST();
   var band=document.getElementById('band').value.trim()||'Band';
-  document.getElementById('out').innerHTML='<h3>SETLIST — '+band+' ('+setTotal(a)+' min total)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SETLIST — '+band+' ('+setTotal(a)+' min total)</h3>'
     +a.map(function(s,i){return '<p>'+(i+1)+'. '+s.song+' — '+s.mins+' min</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

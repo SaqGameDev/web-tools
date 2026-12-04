@@ -21,7 +21,7 @@ function addTrack(){var track=document.getElementById('track').value.trim();
 function sortSet(){var a=sortByBpm(DJ()); localStorage.setItem('wt_djset', JSON.stringify(a)); renderSet();}
 function clearSet(){if(confirm('Clear the whole set?')){localStorage.removeItem('wt_djset'); renderSet();}}
 function renderSet(){var a=DJ();
-  document.getElementById('out').innerHTML='<h3>DJ SET — '+a.length+' track(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DJ SET — '+a.length+' track(s)</h3>'
     +a.map(function(t,i){return '<p>'+(i+1)+'. '+t.track+' — '+t.bpm+' BPM'+(t.key?' ('+t.key+')':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

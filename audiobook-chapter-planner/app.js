@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function AB(){try{return JSON.parse(localStorage.getItem('wt_audiobook')||'[]');}catch(e){return [];}}
 function bookWords(chapters){return chapters.reduce(function(n,c){return n+c.words;},0);}
 function bookMinutes(words){return Math.round(words/150*10)/10;}
@@ -23,8 +24,8 @@ function clearBook(){if(confirm('Clear the whole book?')){localStorage.removeIte
 function renderBook(){var a=AB();
   var book=document.getElementById('book').value.trim()||'Book';
   var words=bookWords(a);
-  document.getElementById('out').innerHTML='<h3>AUDIOBOOK — '+book+' ('+words+' words, about '+bookMinutes(words)+' min)</h3>'
-    +a.map(function(c,i){return '<p>'+(i+1)+'. '+c.chapter+' — '+c.words+' words ('+bookMinutes(c.words)+' min)</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">AUDIOBOOK — '+book+' ('+m(words,0)+' words, about '+bookMinutes(words)+' min)</h3>'
+    +a.map(function(c,i){return '<p>'+(i+1)+'. '+c.chapter+' — '+m(c.words,0)+' words ('+bookMinutes(c.words)+' min)</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}
 renderBook();
