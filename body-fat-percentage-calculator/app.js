@@ -20,6 +20,6 @@ function calcBF(){
   if(g==='male'){bf=495/(1.0324-0.19077*log10(waist-neck)+0.15456*log10(cm))-450;}
   else {if(hips<=0){alert('Enter hip measurement for women.');return;}
     bf=495/(1.29579-0.35004*log10(waist+hips-neck)+0.22100*log10(cm))-450;}
-  document.getElementById('out').innerHTML='Estimated body fat: <b>'+bf.toFixed(1)+'%</b><br><span class="muted">Healthy ranges are roughly 10–20% for men and 18–28% for women. This is an estimate — a DEXA scan is the accurate measure.</span>';
+  document.getElementById('out').innerHTML='<p style="font-size:26px;font-weight:700;margin:12px 0 4px">Estimated body fat: '+bf.toFixed(1)+'%</p><span class="muted">Healthy ranges are roughly 10–20% for men and 18–28% for women. This is an estimate — a DEXA scan is the accurate measure.</span>';
   document.getElementById('out').style.display='block';
 }

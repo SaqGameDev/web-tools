@@ -20,7 +20,7 @@ function addVisitor(){var n=document.getElementById('name').value.trim(), c=docu
 function clearVisitors(){if(confirm('Clear the whole sign-in sheet?')){localStorage.removeItem('wt_visitors'); renderVS();}}
 function renderVS(){VIS=VS();
   var hot=VIS.filter(function(v){return v.i==='Very interested';}).length;
-  document.getElementById('out').innerHTML='<h3>'+VIS.length+' visitor(s) signed in — '+hot+' very interested</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+VIS.length+' visitor(s) signed in — '+hot+' very interested</h3>'
     +VIS.map(function(v){return '<p>'+v.n+' — '+v.c+' — '+v.i+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('csvBtn').style.display=VIS.length?'inline-block':'none';}

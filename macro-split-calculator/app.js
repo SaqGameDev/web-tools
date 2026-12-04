@@ -16,6 +16,7 @@ function calcMacro(){
   if(cal<=0){alert('Enter daily calories.');return;}
   if(p+c+f!==100){document.getElementById('out').innerHTML='<b>Percentages add to '+(p+c+f)+'%, not 100%.</b> Adjust them to total 100.';document.getElementById('out').style.display='block';return;}
   var pg=cal*p/100/4, cg=cal*c/100/4, fg=cal*f/100/9;
-  document.getElementById('out').innerHTML='At '+cal+' calories a day:<br>Protein: <b>'+Math.round(pg)+'g</b> ('+p+'%)<br>Carbs: <b>'+Math.round(cg)+'g</b> ('+c+'%)<br>Fat: <b>'+Math.round(fg)+'g</b> ('+f+'%)';
+  var m=function(v,a,b){return v.toLocaleString(undefined,{minimumFractionDigits:a,maximumFractionDigits:b});};
+  document.getElementById('out').innerHTML='At '+m(cal,0,0)+' calories a day:<br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">Protein: '+m(pg,0,0)+'g ('+p+'%) • Carbs: '+m(cg,0,0)+'g ('+c+'%) • Fat: '+m(fg,0,0)+'g ('+f+'%)</p>';
   document.getElementById('out').style.display='block';
 }

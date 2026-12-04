@@ -17,6 +17,7 @@ function calcCal(){
   if(age<=0||kg<=0||cm<=0){alert('Enter age, weight and height.');return;}
   var bmr=g==='male'?10*kg+6.25*cm-5*age+5:10*kg+6.25*cm-5*age-161;
   var tdee=bmr*act;
-  document.getElementById('out').innerHTML='BMR (at rest): <b>'+Math.round(bmr)+' calories/day</b><br>Daily needs (TDEE): <b>'+Math.round(tdee)+' calories/day</b><br>To lose weight: about <b>'+Math.round(tdee-500)+' cal/day</b><br>To gain weight: about <b>'+Math.round(tdee+500)+' cal/day</b>';
+  var m=function(v,a,b){return v.toLocaleString(undefined,{minimumFractionDigits:a,maximumFractionDigits:b});};
+  document.getElementById('out').innerHTML='BMR (at rest): <b>'+m(bmr,0,0)+' calories/day</b><br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">Daily needs (TDEE): '+m(tdee,0,0)+' calories/day</p>To lose weight: about <b>'+m(tdee-500,0,0)+' cal/day</b><br>To gain weight: about <b>'+m(tdee+500,0,0)+' cal/day</b>';
   document.getElementById('out').style.display='block';
 }
