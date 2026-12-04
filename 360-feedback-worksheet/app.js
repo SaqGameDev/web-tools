@@ -16,7 +16,7 @@ function makeFeedback(){
   var strengths=document.getElementById('strengths').value.trim();
   var improve=document.getElementById('improve').value.trim();
   if(!giver||!subject||!strengths||!improve){alert('Fill in giver, subject, strengths and improvements.');return;}
-  document.getElementById('out').innerHTML='<h3>360 FEEDBACK WORKSHEET</h3><p>From <b>'+giver+'</b> about <b>'+subject+'</b>.</p><p>Strengths: '+strengths+'.</p><p>To improve: '+improve+'.</p>';
+  document.getElementById('out').innerHTML='<h3>360 FEEDBACK WORKSHEET</h3><p style="font-size:24px">From <b>'+giver+'</b> about <b>'+subject+'</b>.</p><p>Strengths: '+strengths+'.</p><p>To improve: '+improve+'.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

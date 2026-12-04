@@ -19,6 +19,6 @@ function addProject(){
   if(!title||!link){alert('Fill in project title and link.');return;}
   var list=loadProjects(); list.push({title:title, link:link, description:description});
   localStorage.setItem('wt_portfolio', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>PORTFOLIO</h3><p>'+list.length+' project(s) in your portfolio.</p><p>Latest: '+title+' — '+description+'.</p>';
+  document.getElementById('out').innerHTML='<h3>PORTFOLIO</h3><p style="font-size:24px">'+list.length+' project(s) in your portfolio.</p><p>Latest: '+title+' — '+description+'.</p>';
   document.getElementById('out').style.display='block';
 }

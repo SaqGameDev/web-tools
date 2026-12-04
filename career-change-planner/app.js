@@ -15,6 +15,6 @@ function makeCareerPlan(){
   var target=document.getElementById('target').value.trim();
   var months=parseInt(document.getElementById('months').value,10);
   if(!current||!target||isNaN(months)){alert('Fill in current role, target role and months.');return;}
-  document.getElementById('out').innerHTML='<h3>CAREER CHANGE PLAN</h3><p>From '+current+' to '+target+' in '+months+' months.</p><p>Month 1: learn the core skill. Month '+Math.ceil(months/2)+': build a small project. Final month: apply for jobs.</p>';
+  document.getElementById('out').innerHTML='<h3>CAREER CHANGE PLAN</h3><p style="font-size:24px">From '+current+' to '+target+' in '+months+' months.</p><p>Month 1: learn the core skill. Month '+Math.ceil(months/2)+': build a small project. Final month: apply for jobs.</p>';
   document.getElementById('out').style.display='block';
 }

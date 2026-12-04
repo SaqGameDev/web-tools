@@ -15,7 +15,7 @@ function makeReviewPrep(){
   var period=document.getElementById('period').value.trim();
   var achievements=document.getElementById('achievements').value.trim();
   if(!name||!period||!achievements){alert('Fill in name, period and achievements.');return;}
-  document.getElementById('out').innerHTML='<h3>PERFORMANCE REVIEW PREP</h3><p><b>'+name+'</b> — '+period+'.</p><p>Achievements: '+achievements+'</p><p>Also prepare: one goal for next year and one thing you want to learn.</p>';
+  document.getElementById('out').innerHTML='<h3>PERFORMANCE REVIEW PREP</h3><p style="font-size:24px"><b>'+name+'</b> — '+period+'.</p><p>Achievements: '+achievements+'</p><p>Also prepare: one goal for next year and one thing you want to learn.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

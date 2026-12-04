@@ -15,7 +15,7 @@ function makePromotionCase(){
   var role=document.getElementById('role').value.trim();
   var achievements=document.getElementById('achievements').value.trim();
   if(!name||!role||!achievements){alert('Fill in name, role and achievements.');return;}
-  document.getElementById('out').innerHTML='<h3>PROMOTION CASE</h3><p>I, <b>'+name+'</b>, ask for promotion to '+role+'.</p><p>My achievements: '+achievements+'</p>';
+  document.getElementById('out').innerHTML='<h3>PROMOTION CASE</h3><p style="font-size:24px">I, <b>'+name+'</b>, ask for promotion to '+role+'.</p><p>My achievements: '+achievements+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

@@ -19,6 +19,6 @@ function addContact(){
   if(!name||!where){alert('Fill in name and where you met.');return;}
   var list=loadContacts(); list.push({name:name, where:where, note:note});
   localStorage.setItem('wt_contacts', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>CONTACTS</h3><p>'+list.length+' contact(s) tracked.</p><p>Latest: '+name+' — met at '+where+'.</p>';
+  document.getElementById('out').innerHTML='<h3>CONTACTS</h3><p style="font-size:24px">'+list.length+' contact(s) tracked.</p><p>Latest: '+name+' — met at '+where+'.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -20,6 +20,6 @@ function analyzeGap(){
   var need=document.getElementById('need').value.split(',').filter(function(s){return s.trim();});
   if(!role||!have.length||!need.length){alert('Fill in role, skills you have and skills the job needs.');return;}
   var missing=missingSkills(have, need);
-  document.getElementById('out').innerHTML='<h3>SKILLS GAP — '+role+'</h3><p>Missing: '+(missing.length?missing.join(', '):'none — you have them all')+'.</p>';
+  document.getElementById('out').innerHTML='<h3>SKILLS GAP — '+role+'</h3><p style="font-size:24px">Missing: '+(missing.length?missing.join(', '):'none — you have them all')+'.</p>';
   document.getElementById('out').style.display='block';
 }

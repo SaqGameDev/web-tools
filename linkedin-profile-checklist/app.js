@@ -15,6 +15,6 @@ function showLinkedIn(){
   var boxes=document.querySelectorAll('.li');
   var done=0; boxes.forEach(function(b){if(b.checked)done++;});
   var total=boxes.length;
-  document.getElementById('out').innerHTML='<h3>LINKEDIN PROFILE</h3><p>'+done+' of '+total+' sections done — '+checkProgress(done, total)+'%.</p>';
+  document.getElementById('out').innerHTML='<h3>LINKEDIN PROFILE</h3><p style="font-size:26px">'+done+' of '+total+' sections done — '+checkProgress(done, total)+'%.</p>';
   document.getElementById('out').style.display='block';
 }
