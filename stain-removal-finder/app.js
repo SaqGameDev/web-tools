@@ -14,6 +14,6 @@ var STAINS={coffee:'Blot, rinse with cold water, then dish soap and cold water.'
 function stainTreatment(stain){return STAINS[stain];}
 function findStain(){
   var stain=document.getElementById('stain').value;
-  document.getElementById('out').innerHTML='<h3>STAIN — '+stain+'</h3><p>'+stainTreatment(stain)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">STAIN — '+stain+'</h3><p>'+stainTreatment(stain)+'</p>';
   document.getElementById('out').style.display='block';
 }

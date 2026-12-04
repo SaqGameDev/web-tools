@@ -17,6 +17,6 @@ function checkShape(){
   var answer=parseInt(document.getElementById('answer').value,10);
   if(isNaN(answer)){alert('Enter how many sides.');return;}
   var sides=shapeSides(shape);
-  document.getElementById('out').innerHTML='<h3>SHAPES — '+shape+'</h3><p>A '+shape+' has <b>'+sides+'</b> side(s) — it looks like '+SHAPES[shape].looks+'.</p><p>'+(answer===sides?'Correct! Well done.':'Not yet — the answer is '+sides+'.')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHAPES — '+shape+'</h3><p>A '+shape+' has <b>'+sides+'</b> side(s) — it looks like '+SHAPES[shape].looks+'.</p><p>'+(answer===sides?'Correct! Well done.':'Not yet — the answer is '+sides+'.')+'</p>';
   document.getElementById('out').style.display='block';
 }

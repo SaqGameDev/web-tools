@@ -21,12 +21,12 @@ function addBox(){var box=document.getElementById('box').value.trim();
 function searchBoxes(){var q=document.getElementById('search').value.trim();
   if(!q){alert('Enter what to search for.');return;}
   var found=findBox(BX(), q);
-  document.getElementById('out').innerHTML='<h3>STORAGE SEARCH — "'+q+'"</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">STORAGE SEARCH — "'+q+'"</h3>'
     +(found.length?found.map(function(b){return '<p><b>'+b.box+':</b> '+b.items+'</p>';}).join(''):'<p>Not in any box you logged.</p>');
   document.getElementById('out').style.display='block';}
 function clearBoxes(){if(confirm('Clear all boxes?')){localStorage.removeItem('wt_boxes'); renderBoxes();}}
 function renderBoxes(){var a=BX();
-  document.getElementById('out').innerHTML='<h3>STORAGE INVENTORY — '+a.length+' box(es)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">STORAGE INVENTORY — '+a.length+' box(es)</h3>'
     +a.map(function(b){return '<p><b>'+b.box+':</b> '+b.items+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBoxes();

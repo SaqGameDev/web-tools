@@ -17,6 +17,6 @@ function checkCounting(){
   var answer=parseInt(document.getElementById('answer').value,10);
   if(isNaN(answer)){alert('Enter your answer.');return;}
   var ask=3;
-  document.getElementById('out').innerHTML='<h3>COUNTING</h3><p>Counting to '+to+': '+countTo(Math.min(to,10)).join(', ')+(to>10?'…':'')+'</p><p>After '+ask+' comes <b>'+nextNumber(ask)+'</b>.</p><p>'+(answer===nextNumber(ask)?'Correct! Well done.':'Not yet — the answer is '+nextNumber(ask)+'.')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COUNTING</h3><p>Counting to '+to+': '+countTo(Math.min(to,10)).join(', ')+(to>10?'…':'')+'</p><p>After '+ask+' comes <b>'+nextNumber(ask)+'</b>.</p><p>'+(answer===nextNumber(ask)?'Correct! Well done.':'Not yet — the answer is '+nextNumber(ask)+'.')+'</p>';
   document.getElementById('out').style.display='block';
 }

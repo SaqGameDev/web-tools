@@ -22,7 +22,7 @@ function declutterTask(day){
 function showDeclutter(){
   var day=parseInt(document.getElementById('day').value,10);
   if(isNaN(day)||day<1||day>30){alert('Enter a day from 1 to 30.');return;}
-  document.getElementById('out').innerHTML='<h3>DECLUTTER — DAY '+day+' OF 30</h3><p>'+declutterTask(day)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DECLUTTER — DAY '+day+' OF 30</h3><p>'+declutterTask(day)+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

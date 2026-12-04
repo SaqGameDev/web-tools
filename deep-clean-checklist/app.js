@@ -16,10 +16,10 @@ function renderDeepClean(){
   var done=JSON.parse(localStorage.getItem('wt_deepclean')||'[]');
   document.getElementById('checks').innerHTML=DEEP_CLEAN.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleDeepClean('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Deep clean task: '+c+'" '+(on?'checked':'')+' onchange="toggleDeepClean('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, DEEP_CLEAN.length);
-  document.getElementById('out').innerHTML='<h3>DEEP CLEAN — '+pct+'%</h3><p>'+done.length+' of '+DEEP_CLEAN.length+' tasks done.'+(pct===100?' Deep clean complete.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">DEEP CLEAN — '+pct+'%</h3><p>'+done.length+' of '+DEEP_CLEAN.length+' tasks done.'+(pct===100?' Deep clean complete.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleDeepClean(i){

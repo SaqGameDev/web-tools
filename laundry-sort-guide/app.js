@@ -15,6 +15,6 @@ function washSettings(fabric){return WASH[fabric];}
 function showWash(){
   var fabric=document.getElementById('fabric').value;
   var s=washSettings(fabric);
-  document.getElementById('out').innerHTML='<h3>LAUNDRY — '+fabric+'</h3><p>Wash at '+s.temp+', '+s.cycle+' cycle.</p><p>Sort by colour first — whites, colours, darks.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LAUNDRY — '+fabric+'</h3><p>Wash at '+s.temp+', '+s.cycle+' cycle.</p><p>Sort by colour first — whites, colours, darks.</p>';
   document.getElementById('out').style.display='block';
 }

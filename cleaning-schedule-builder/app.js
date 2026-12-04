@@ -18,7 +18,7 @@ function addJob(){var job=document.getElementById('job').value.trim();
   document.getElementById('job').value=''; renderCleaning();}
 function clearCleaning(){if(confirm('Clear the whole schedule?')){localStorage.removeItem('wt_cleaning'); renderCleaning();}}
 function renderCleaning(){var a=CL();
-  document.getElementById('out').innerHTML='<h3>CLEANING SCHEDULE — '+a.length+' job(s) per week</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CLEANING SCHEDULE — '+a.length+' job(s) per week</h3>'
     +a.map(function(j){return '<p>'+j.day+': '+j.job+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

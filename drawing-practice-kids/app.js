@@ -15,7 +15,7 @@ function drawSteps(animal){return DRAW_STEPS[animal];}
 function showDrawing(){
   var animal=document.getElementById('animal').value;
   var steps=drawSteps(animal);
-  document.getElementById('out').innerHTML='<h3>DRAW A '+animal.toUpperCase()+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DRAW A '+animal.toUpperCase()+'</h3>'
     +steps.map(function(s,i){return '<p>Step '+(i+1)+': '+s+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }
