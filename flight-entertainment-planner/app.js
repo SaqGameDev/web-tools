@@ -22,7 +22,7 @@ function clearEntertainment(){if(confirm('Clear the plan?')){localStorage.remove
 function renderEntertainment(){var a=FE();
   var flight=parseFloat(document.getElementById('flight').value)||0;
   var mins=totalMinutes(a);
-  document.getElementById('out').innerHTML='<h3>FLIGHT ENTERTAINMENT — '+a.length+' item(s), '+mins+' minutes planned for a '+flight+'-hour flight</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FLIGHT ENTERTAINMENT — '+a.length+' item(s), '+mins+' minutes planned for a '+flight+'-hour flight</h3>'
     +a.map(function(i){return '<p>['+i.type+'] '+i.title+' — '+i.minutes+' min</p>';}).join('')
     +'<p>'+(mins>=flight*60?'Enough to fill the flight.':'Add more — you have '+(Math.round(flight*60-mins))+' minutes unfilled.')+'</p>';
   document.getElementById('out').style.display='block';}

@@ -19,7 +19,7 @@ function addShot(){var place=document.getElementById('place').value.trim();
   document.getElementById('place').value=''; document.getElementById('shot').value=''; renderShots();}
 function clearShots(){if(confirm('Clear the shot list?')){localStorage.removeItem('wt_shots'); renderShots();}}
 function renderShots(){var a=PS();
-  document.getElementById('out').innerHTML='<h3>SHOT LIST — '+a.length+' shot(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHOT LIST — '+a.length+' shot(s)</h3>'
     +a.map(function(s){return '<p>'+s.place+' — '+s.shot+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderShots();

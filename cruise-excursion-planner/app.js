@@ -11,6 +11,7 @@ window.WT = {
 
 
 function CE(){try{return JSON.parse(localStorage.getItem('wt_excursions')||'[]');}catch(e){return [];}}
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function excursionTotal(excursions){return excursions.reduce(function(n,e){return n+e.cost;},0);}
 function addExcursion(){var port=document.getElementById('port').value.trim();
   var excursion=document.getElementById('excursion').value.trim();
@@ -21,7 +22,7 @@ function addExcursion(){var port=document.getElementById('port').value.trim();
   document.getElementById('port').value=''; document.getElementById('excursion').value=''; document.getElementById('cost').value=''; renderExcursions();}
 function clearExcursions(){if(confirm('Clear all excursions?')){localStorage.removeItem('wt_excursions'); renderExcursions();}}
 function renderExcursions(){var a=CE();
-  document.getElementById('out').innerHTML='<h3>CRUISE EXCURSIONS — '+a.length+' planned, total '+excursionTotal(a)+'</h3>'
-    +a.map(function(e){return '<p>'+e.port+' — '+e.excursion+' ('+e.cost+')</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CRUISE EXCURSIONS — '+a.length+' planned, total '+m(excursionTotal(a),2)+'</h3>'
+    +a.map(function(e){return '<p>'+e.port+' — '+e.excursion+' ('+m(e.cost,2)+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderExcursions();

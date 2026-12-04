@@ -20,7 +20,7 @@ function addMed(){var medicine=document.getElementById('medicine').value.trim();
   document.getElementById('medicine').value=''; document.getElementById('dose').value=''; renderMeds();}
 function clearMeds(){if(confirm('Clear the medication list?')){localStorage.removeItem('wt_travelmeds'); renderMeds();}}
 function renderMeds(){var a=MT();
-  document.getElementById('out').innerHTML='<h3>MEDICATION LIST — '+a.length+' medicine(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEDICATION LIST — '+a.length+' medicine(s)</h3>'
     +a.map(function(m){return '<p>'+m.medicine+(m.dose?' ('+m.dose+')':'')+' — x'+m.qty+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

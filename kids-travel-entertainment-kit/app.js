@@ -20,7 +20,7 @@ function addKitActivity(){var activity=document.getElementById('activity').value
   document.getElementById('activity').value=''; renderKit();}
 function clearKit(){if(confirm('Clear the kit?')){localStorage.removeItem('wt_kidskit'); renderKit();}}
 function renderKit(){var a=KK();
-  document.getElementById('out').innerHTML='<h3>ENTERTAINMENT KIT — '+a.length+' activit(ies), '+totalMinutes(a)+' minutes of fun</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ENTERTAINMENT KIT — '+a.length+' activit(ies), '+totalMinutes(a)+' minutes of fun</h3>'
     +a.map(function(k){return '<p>'+k.activity+' — '+k.minutes+' min'+(k.age?' (ages '+k.age+')':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderKit();

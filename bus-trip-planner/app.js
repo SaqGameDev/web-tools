@@ -19,7 +19,7 @@ function addBusStop(){var stop=document.getElementById('stop').value.trim();
   document.getElementById('stop').value=''; renderBus();}
 function clearBusStops(){if(confirm('Clear the trip?')){localStorage.removeItem('wt_bus'); renderBus();}}
 function renderBus(){var a=BT().sort(function(x,y){return x.time<y.time?-1:1;});
-  document.getElementById('out').innerHTML='<h3>BUS TRIP — '+a.length+' stop(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BUS TRIP — '+a.length+' stop(s)</h3>'
     +a.map(function(s){return '<p>'+s.time+' — '+s.stop+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

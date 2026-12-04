@@ -19,7 +19,7 @@ function addSailing(){var route=document.getElementById('route').value.trim();
   document.getElementById('route').value=''; renderFerry();}
 function clearSailings(){if(confirm('Clear the trip?')){localStorage.removeItem('wt_ferry'); renderFerry();}}
 function renderFerry(){var a=FT().sort(function(x,y){return x.departure<y.departure?-1:1;});
-  document.getElementById('out').innerHTML='<h3>FERRY TRIP — '+a.length+' sailing(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FERRY TRIP — '+a.length+' sailing(s)</h3>'
     +a.map(function(s){return '<p>'+s.departure+' — '+s.route+' (ticket booked: '+s.ticket+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFerry();

@@ -15,6 +15,6 @@ function planLayover(){
   var airport=document.getElementById('airport').value.trim()||'Airport';
   var hours=parseFloat(document.getElementById('hours').value);
   if(isNaN(hours)){alert('Enter the layover hours.');return;}
-  document.getElementById('out').innerHTML='<h3>LAYOVER — '+airport+', '+hours+' hour(s)</h3><p>'+layoverPlan(hours)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LAYOVER — '+airport+', '+hours+' hour(s)</h3><p>'+layoverPlan(hours)+'</p>';
   document.getElementById('out').style.display='block';
 }

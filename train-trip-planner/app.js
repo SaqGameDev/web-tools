@@ -20,7 +20,7 @@ function addLeg(){var from=document.getElementById('from').value.trim();
   document.getElementById('from').value=''; document.getElementById('to').value=''; renderLegs();}
 function clearLegs(){if(confirm('Clear the trip?')){localStorage.removeItem('wt_train'); renderLegs();}}
 function renderLegs(){var a=TT().sort(function(x,y){return x.departure<y.departure?-1:1;});
-  document.getElementById('out').innerHTML='<h3>TRAIN TRIP — '+a.length+' leg(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRAIN TRIP — '+a.length+' leg(s)</h3>'
     +a.map(function(l){return '<p>'+l.departure+' — '+l.from+' to '+l.to+(l.platform?' (platform '+l.platform+')':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}
