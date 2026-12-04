@@ -15,7 +15,7 @@ function showCard(){
   var phone=document.getElementById('phone').value.trim();
   if(!child||!phone){alert('Enter a child name and a parent phone.');return;}
   var medical=document.getElementById('medical').value.trim();
-  document.getElementById('out').innerHTML='<h3>EMERGENCY CONTACT CARD</h3><p>Child: <b>'+child+'</b>.</p><p>Parent phone: <b>'+phone+'</b>.</p><p>Medical notes: '+(medical||'none')+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">EMERGENCY CONTACT CARD</h3><p>Child: <b>'+child+'</b>.</p><p>Parent phone: <b>'+phone+'</b>.</p><p>Medical notes: '+(medical||'none')+'.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

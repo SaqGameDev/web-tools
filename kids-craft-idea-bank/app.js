@@ -14,6 +14,6 @@ var CRAFTS={paper:'Paper planes, then a flying contest.', cardboard:'A cardboard
 function craftFor(material){return CRAFTS[material];}
 function showCraft(){
   var material=document.getElementById('material').value;
-  document.getElementById('out').innerHTML='<h3>CRAFT IDEA — '+material+'</h3><p>'+craftFor(material)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CRAFT IDEA — '+material+'</h3><p>'+craftFor(material)+'</p>';
   document.getElementById('out').style.display='block';
 }

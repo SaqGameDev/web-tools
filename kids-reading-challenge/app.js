@@ -12,6 +12,7 @@ window.WT = {
 
 function BK(){try{return JSON.parse(localStorage.getItem('wt_reading')||'[]');}catch(e){return [];}}
 function totalPages(books){return books.reduce(function(n,b){return n+b.pages;},0);}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function addBook(){var book=document.getElementById('book').value.trim();
   var pages=parseInt(document.getElementById('pages').value,10);
   if(!book||isNaN(pages)){alert('Enter a book and pages.');return;}
@@ -20,7 +21,7 @@ function addBook(){var book=document.getElementById('book').value.trim();
   document.getElementById('book').value=''; document.getElementById('pages').value=''; renderBooks();}
 function clearBooks(){if(confirm('Clear the challenge?')){localStorage.removeItem('wt_reading'); renderBooks();}}
 function renderBooks(){var a=BK();
-  document.getElementById('out').innerHTML='<h3>READING CHALLENGE — '+a.length+' book(s), '+totalPages(a)+' pages</h3>'
-    +a.map(function(b){return '<p>'+b.book+' — '+b.pages+' pages</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">READING CHALLENGE — '+a.length+' book(s), '+m(totalPages(a),0)+' pages</h3>'
+    +a.map(function(b){return '<p>'+b.book+' — '+m(b.pages,0)+' pages</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBooks();

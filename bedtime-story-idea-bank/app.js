@@ -14,6 +14,6 @@ var STORIES={space:'A little astronaut finds a lost star and has to take it home
 function storyFor(theme){return STORIES[theme];}
 function showStory(){
   var theme=document.getElementById('theme').value;
-  document.getElementById('out').innerHTML='<h3>BEDTIME STORY — '+theme+'</h3><p>'+storyFor(theme)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BEDTIME STORY — '+theme+'</h3><p>'+storyFor(theme)+'</p>';
   document.getElementById('out').style.display='block';
 }

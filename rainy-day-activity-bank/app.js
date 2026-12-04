@@ -15,6 +15,6 @@ function activityFor(weather, age){return ACTIVITIES[weather+'|'+age];}
 function showActivity(){
   var age=document.getElementById('age').value;
   var weather=document.getElementById('weather').value;
-  document.getElementById('out').innerHTML='<h3>RAINY DAY ACTIVITY — age '+age+', '+weather+'</h3><p>'+activityFor(weather, age)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">RAINY DAY ACTIVITY — age '+age+', '+weather+'</h3><p>'+activityFor(weather, age)+'</p>';
   document.getElementById('out').style.display='block';
 }

@@ -19,7 +19,7 @@ function addMorning(){var step=document.getElementById('step').value.trim();
   document.getElementById('step').value=''; renderMorning();}
 function clearMorning(){if(confirm('Clear the routine?')){localStorage.removeItem('wt_morningroutine'); renderMorning();}}
 function renderMorning(){var a=MO().sort(function(x,y){return x.time<y.time?-1:1;});
-  document.getElementById('out').innerHTML='<h3>MORNING ROUTINE — '+a.length+' step(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MORNING ROUTINE — '+a.length+' step(s)</h3>'
     +a.map(function(s){return '<p><b>'+s.time+':</b> '+s.step+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderMorning();

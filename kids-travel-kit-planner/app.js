@@ -19,7 +19,7 @@ function addKitItem(){var item=document.getElementById('item').value.trim();
 function clearKit(){if(confirm('Clear the kit?')){localStorage.removeItem('wt_travelkit'); renderKit();}}
 function renderKit(){var a=TK();
   var hours=parseFloat(document.getElementById('hours').value)||0;
-  document.getElementById('out').innerHTML='<h3>TRAVEL KIT — '+hours+' hour journey, '+a.length+' item(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRAVEL KIT — '+hours+' hour journey, '+a.length+' item(s)</h3>'
     +a.map(function(i){return '<p>'+i+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderKit();
