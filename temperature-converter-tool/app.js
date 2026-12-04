@@ -14,6 +14,6 @@ function cToF(c){return Math.round((c*9/5+32)*10)/10;}
 function showTemp(){
   var c=parseFloat(document.getElementById('c').value);
   if(isNaN(c)){alert('Enter a temperature in Celsius.');return;}
-  document.getElementById('out').innerHTML='<h3>TEMPERATURE</h3><p>'+c+' C = <b>'+cToF(c)+' F</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>TEMPERATURE</h3><p style="font-size:24px">'+c+' C = <b>'+cToF(c)+' F</b>.</p>';
   document.getElementById('out').style.display='block';
 }

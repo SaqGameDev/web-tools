@@ -14,6 +14,6 @@ function milesToKm(miles){return Math.round(miles*1.60934*100)/100;}
 function showDistance(){
   var miles=parseFloat(document.getElementById('miles').value);
   if(isNaN(miles)){alert('Enter a distance in miles.');return;}
-  document.getElementById('out').innerHTML='<h3>DISTANCE</h3><p>'+miles+' miles = <b>'+milesToKm(miles)+' km</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>DISTANCE</h3><p style="font-size:24px">'+miles+' miles = <b>'+milesToKm(miles)+' km</b>.</p>';
   document.getElementById('out').style.display='block';
 }

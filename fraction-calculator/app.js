@@ -25,6 +25,6 @@ function showFraction(){
   var c=parseInt(document.getElementById('c').value,10);
   var d=parseInt(document.getElementById('d').value,10);
   if(isNaN(a)||isNaN(b)||isNaN(c)||isNaN(d)||b===0||d===0){alert('Enter two fractions with non-zero denominators.');return;}
-  document.getElementById('out').innerHTML='<h3>FRACTION SUM</h3><p>'+a+'/'+b+' + '+c+'/'+d+' = <b>'+addFractions(a, b, c, d)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>FRACTION SUM</h3><p style="font-size:24px">'+a+'/'+b+' + '+c+'/'+d+' = <b>'+addFractions(a, b, c, d)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

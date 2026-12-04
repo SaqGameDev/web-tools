@@ -14,6 +14,6 @@ function litresToGallons(l){return Math.round(l*0.264172*100)/100;}
 function showVolume(){
   var l=parseFloat(document.getElementById('litres').value);
   if(isNaN(l)){alert('Enter a volume in litres.');return;}
-  document.getElementById('out').innerHTML='<h3>VOLUME</h3><p>'+l+' litres = <b>'+litresToGallons(l)+' US gallons</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>VOLUME</h3><p style="font-size:24px">'+l+' litres = <b>'+litresToGallons(l)+' US gallons</b>.</p>';
   document.getElementById('out').style.display='block';
 }

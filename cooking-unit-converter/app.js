@@ -14,6 +14,6 @@ function cupsToMl(cups){return Math.round(cups*236.588);}
 function showCooking(){
   var cups=parseFloat(document.getElementById('cups').value);
   if(isNaN(cups)){alert('Enter an amount in cups.');return;}
-  document.getElementById('out').innerHTML='<h3>COOKING UNITS</h3><p>'+cups+' cups = <b>'+cupsToMl(cups)+' ml</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>COOKING UNITS</h3><p style="font-size:24px">'+cups+' cups = <b>'+cupsToMl(cups)+' ml</b>.</p>';
   document.getElementById('out').style.display='block';
 }

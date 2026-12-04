@@ -11,9 +11,10 @@ window.WT = {
 
 
 function sqftToSqm(sqft){return Math.round(sqft*0.092903*10)/10;}
+function m(v,min,max){return v.toLocaleString('en-US',{minimumFractionDigits:min,maximumFractionDigits:max});}
 function showArea(){
   var sqft=parseFloat(document.getElementById('sqft').value);
   if(isNaN(sqft)){alert('Enter an area in square feet.');return;}
-  document.getElementById('out').innerHTML='<h3>AREA</h3><p>'+sqft+' sq ft = <b>'+sqftToSqm(sqft)+' sq m</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>AREA</h3><p style="font-size:24px">'+m(sqft,0,0)+' sq ft = <b>'+m(sqftToSqm(sqft),1,1)+' sq m</b>.</p>';
   document.getElementById('out').style.display='block';
 }

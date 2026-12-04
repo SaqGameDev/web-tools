@@ -14,6 +14,6 @@ function mpgToL100(mpg){return Math.round(235.214/mpg*100)/100;}
 function showFuel(){
   var mpg=parseFloat(document.getElementById('mpg').value);
   if(isNaN(mpg)||mpg<=0){alert('Enter a positive mpg number.');return;}
-  document.getElementById('out').innerHTML='<h3>FUEL EFFICIENCY</h3><p>'+mpg+' mpg = <b>'+mpgToL100(mpg)+' L/100 km</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>FUEL EFFICIENCY</h3><p style="font-size:24px">'+mpg+' mpg = <b>'+mpgToL100(mpg)+' L/100 km</b>.</p>';
   document.getElementById('out').style.display='block';
 }

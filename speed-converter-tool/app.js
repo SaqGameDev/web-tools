@@ -14,6 +14,6 @@ function mphToKmh(mph){return Math.round(mph*1.60934*10)/10;}
 function showSpeed(){
   var mph=parseFloat(document.getElementById('mph').value);
   if(isNaN(mph)){alert('Enter a speed in mph.');return;}
-  document.getElementById('out').innerHTML='<h3>SPEED</h3><p>'+mph+' mph = <b>'+mphToKmh(mph)+' km/h</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>SPEED</h3><p style="font-size:24px">'+mph+' mph = <b>'+mphToKmh(mph)+' km/h</b>.</p>';
   document.getElementById('out').style.display='block';
 }
