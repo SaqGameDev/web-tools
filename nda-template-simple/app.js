@@ -15,7 +15,7 @@ function makeNda(){
   var party2=document.getElementById('party2').value.trim();
   var purpose=document.getElementById('purpose').value.trim();
   if(!party1||!party2||!purpose){alert('Fill in both parties and the purpose.');return;}
-  document.getElementById('out').innerHTML='<h3>NON-DISCLOSURE AGREEMENT (DRAFT)</h3><p>This agreement is between <b>'+party1+'</b> and <b>'+party2+'</b>.</p><p>Purpose: '+purpose+'. The receiving party will keep shared information confidential for 2 years and use it only for the stated purpose.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">NON-DISCLOSURE AGREEMENT (DRAFT)</h3><p>This agreement is between <b>'+party1+'</b> and <b>'+party2+'</b>.</p><p>Purpose: '+purpose+'. The receiving party will keep shared information confidential for 2 years and use it only for the stated purpose.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

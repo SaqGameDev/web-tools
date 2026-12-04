@@ -19,7 +19,7 @@ function addRecipe(){var recipe=document.getElementById('recipe').value.trim();
   document.getElementById('recipe').value=''; document.getElementById('author').value=''; renderRecipes();}
 function clearRecipes(){if(confirm('Clear the book?')){localStorage.removeItem('wt_recipebook'); renderRecipes();}}
 function renderRecipes(){var a=RB();
-  document.getElementById('out').innerHTML='<h3>FAMILY RECIPE BOOK — '+a.length+' recipe(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAMILY RECIPE BOOK — '+a.length+' recipe(s)</h3>'
     +a.map(function(r){return '<p>'+r.recipe+(r.author?' — from '+r.author:'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

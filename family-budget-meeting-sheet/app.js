@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function FE(){try{return JSON.parse(localStorage.getItem('wt_familyexpenses')||'[]');}catch(e){return [];}}
 function balance(income, expenses){return Math.round((income-expenses)*100)/100;}
 function addFamilyExpense(){var expense=document.getElementById('expense').value.trim();
@@ -22,7 +23,7 @@ function clearFamilyExpenses(){if(confirm('Clear the sheet?')){localStorage.remo
 function renderFamilyBudget(){var a=FE();
   var total=a.reduce(function(n,e){return n+e.amount;},0);
   var income=parseFloat(document.getElementById('income').value)||0;
-  document.getElementById('out').innerHTML='<h3>FAMILY BUDGET — income '+income+', expenses '+total+', balance '+balance(income, total)+'</h3>'
-    +a.map(function(e){return '<p>'+e.expense+' — '+e.amount+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAMILY BUDGET — income '+m(income,2)+', expenses '+m(total,2)+', balance '+m(balance(income, total),2)+'</h3>'
+    +a.map(function(e){return '<p>'+e.expense+' — '+m(e.amount,2)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFamilyBudget();

@@ -17,6 +17,6 @@ function showCountdown(){
   if(!birthday){alert('Enter a birthday date.');return;}
   var today=new Date().toISOString().slice(0,10);
   var left=daysBetween(today, birthday);
-  document.getElementById('out').innerHTML='<h3>BIRTHDAY COUNTDOWN'+(child?' — '+child:'')+'</h3><p>'+(left<0?'The birthday has passed.':left===0?'Happy birthday — it is today!':left+' day(s) until the birthday ('+birthday+').')+'</p>';
+  document.getElementById('out').innerHTML='<h3>BIRTHDAY COUNTDOWN'+(child?' — '+child:'')+'</h3><p style="font-size:24px">'+(left<0?'The birthday has passed.':left===0?'Happy birthday — it is today!':left+' day(s) until the birthday ('+birthday+').')+'</p>';
   document.getElementById('out').style.display='block';
 }
