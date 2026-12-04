@@ -14,6 +14,6 @@ var TIPS={USA:'15–20% in restaurants; $1–2 per bag for porters.', UK:'10–1
 function tipFor(country){return TIPS[country];}
 function showTip(){
   var country=document.getElementById('country').value;
-  document.getElementById('out').innerHTML='<h3>TIPPING — '+country+'</h3><p>'+tipFor(country)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TIPPING — '+country+'</h3><p>'+tipFor(country)+'</p>';
   document.getElementById('out').style.display='block';
 }

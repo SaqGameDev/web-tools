@@ -16,10 +16,10 @@ function renderSki(){
   var done=JSON.parse(localStorage.getItem('wt_ski')||'[]');
   document.getElementById('checks').innerHTML=SKI.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleSki('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Ski trip item: '+c+'" '+(on?'checked':'')+' onchange="toggleSki('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, SKI.length);
-  document.getElementById('out').innerHTML='<h3>SKI TRIP — '+pct+'%</h3><p>'+done.length+' of '+SKI.length+' items packed.'+(pct===100?' Ski ready.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">SKI TRIP — '+pct+'%</h3><p>'+done.length+' of '+SKI.length+' items packed.'+(pct===100?' Ski ready.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleSki(i){

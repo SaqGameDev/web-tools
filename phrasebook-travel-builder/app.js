@@ -19,7 +19,7 @@ function addPhrase(){var english=document.getElementById('english').value.trim()
   document.getElementById('english').value=''; document.getElementById('local').value=''; renderPhrases();}
 function clearPhrases(){if(confirm('Clear the phrasebook?')){localStorage.removeItem('wt_phrasebook'); renderPhrases();}}
 function renderPhrases(){var a=PB();
-  document.getElementById('out').innerHTML='<h3>PHRASEBOOK — '+a.length+' phrase(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PHRASEBOOK — '+a.length+' phrase(s)</h3>'
     +a.map(function(p){return '<p>'+p.english+' — <b>'+p.local+'</b></p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

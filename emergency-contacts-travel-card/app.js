@@ -19,7 +19,7 @@ function addContact(){var name=document.getElementById('name').value.trim();
   document.getElementById('name').value=''; document.getElementById('role').value=''; document.getElementById('phone').value=''; renderContacts();}
 function clearContacts(){if(confirm('Clear the card?')){localStorage.removeItem('wt_emergcontacts'); renderContacts();}}
 function renderContacts(){var a=EC();
-  document.getElementById('out').innerHTML='<h3>EMERGENCY CONTACTS — '+a.length+' on the card</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">EMERGENCY CONTACTS — '+a.length+' on the card</h3>'
     +a.map(function(c){return '<p><b>'+c.name+(c.role?' ('+c.role+')':'')+':</b> '+c.phone+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

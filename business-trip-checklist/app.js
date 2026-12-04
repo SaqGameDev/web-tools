@@ -16,10 +16,10 @@ function renderBusiness(){
   var done=JSON.parse(localStorage.getItem('wt_business')||'[]');
   document.getElementById('checks').innerHTML=BUSINESS.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleBusiness('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Business trip item: '+c+'" '+(on?'checked':'')+' onchange="toggleBusiness('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, BUSINESS.length);
-  document.getElementById('out').innerHTML='<h3>BUSINESS TRIP — '+pct+'%</h3><p>'+done.length+' of '+BUSINESS.length+' items ready.'+(pct===100?' Trip ready.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">BUSINESS TRIP — '+pct+'%</h3><p>'+done.length+' of '+BUSINESS.length+' items ready.'+(pct===100?' Trip ready.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleBusiness(i){

@@ -19,8 +19,9 @@ function addExpense(){var expense=document.getElementById('expense').value.trim(
   localStorage.setItem('wt_travelexp', JSON.stringify(a));
   document.getElementById('expense').value=''; document.getElementById('amount').value=''; renderExpenses();}
 function clearExpenses(){if(confirm('Clear all expenses?')){localStorage.removeItem('wt_travelexp'); renderExpenses();}}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function renderExpenses(){var a=TE();
-  document.getElementById('out').innerHTML='<h3>TRAVEL EXPENSES — '+a.length+' logged, total '+expenseTotal(a)+'</h3>'
-    +a.map(function(e){return '<p>['+e.cat+'] '+e.expense+' — '+e.amount+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRAVEL EXPENSES — '+a.length+' logged, total '+m(expenseTotal(a),2)+'</h3>'
+    +a.map(function(e){return '<p>['+e.cat+'] '+e.expense+' — '+m(e.amount,2)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderExpenses();

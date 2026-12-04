@@ -15,7 +15,7 @@ function allergyCard(allergy, lang){return ALLERGY[allergy][lang];}
 function showAllergyCard(){
   var allergy=document.getElementById('allergy').value;
   var lang=document.getElementById('lang').value;
-  document.getElementById('out').innerHTML='<h3>ALLERGY CARD — '+allergy+' in '+lang+'</h3><p>'+allergyCard(allergy, lang)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ALLERGY CARD — '+allergy+' in '+lang+'</h3><p>'+allergyCard(allergy, lang)+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

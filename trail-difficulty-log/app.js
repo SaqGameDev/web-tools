@@ -20,7 +20,7 @@ function addTrail(){var trail=document.getElementById('trail').value.trim();
   document.getElementById('trail').value=''; renderTrails();}
 function clearTrails(){if(confirm('Clear the trail log?')){localStorage.removeItem('wt_trails'); renderTrails();}}
 function renderTrails(){var a=TR().sort(function(x,y){return difficultyRank(x.difficulty)-difficultyRank(y.difficulty);});
-  document.getElementById('out').innerHTML='<h3>TRAILS — easiest first, '+a.length+' logged</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRAILS — easiest first, '+a.length+' logged</h3>'
     +a.map(function(t){return '<p>'+t.trail+' — '+t.difficulty+', '+t.distance+' miles</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderTrails();

@@ -16,10 +16,10 @@ function renderBeach(){
   var done=JSON.parse(localStorage.getItem('wt_beach')||'[]');
   document.getElementById('checks').innerHTML=BEACH.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleBeach('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Beach trip item: '+c+'" '+(on?'checked':'')+' onchange="toggleBeach('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, BEACH.length);
-  document.getElementById('out').innerHTML='<h3>BEACH TRIP — '+pct+'%</h3><p>'+done.length+' of '+BEACH.length+' items packed.'+(pct===100?' Beach ready.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">BEACH TRIP — '+pct+'%</h3><p>'+done.length+' of '+BEACH.length+' items packed.'+(pct===100?' Beach ready.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleBeach(i){
