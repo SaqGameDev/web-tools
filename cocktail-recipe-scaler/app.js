@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function CR(){try{return JSON.parse(localStorage.getItem('wt_cocktail')||'[]');}catch(e){return [];}}
 function scaleAmount(amount, factor){return Math.round(amount*factor*100)/100;}
 function addCocktail(){var ingredient=document.getElementById('ingredient').value.trim();
@@ -21,7 +22,7 @@ function addCocktail(){var ingredient=document.getElementById('ingredient').valu
 function clearCocktail(){if(confirm('Clear the recipe?')){localStorage.removeItem('wt_cocktail'); renderCocktail();}}
 function renderCocktail(){var a=CR();
   var drinks=parseFloat(document.getElementById('drinks').value)||1;
-  document.getElementById('out').innerHTML='<h3>COCKTAIL — '+drinks+' drink(s)</h3>'
-    +a.map(function(i){return '<p>'+i.ingredient+' — '+scaleAmount(i.amount, drinks)+' ml</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COCKTAIL — '+drinks+' drink(s)</h3>'
+    +a.map(function(i){return '<p>'+i.ingredient+' — '+m(scaleAmount(i.amount, drinks),0,2)+' ml</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCocktail();

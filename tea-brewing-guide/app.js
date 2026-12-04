@@ -15,6 +15,6 @@ function teaBrew(tea){return TEA[tea];}
 function showTea(){
   var tea=document.getElementById('tea').value;
   var b=teaBrew(tea);
-  document.getElementById('out').innerHTML='<h3>TEA — '+tea+'</h3><p>Water: <b>'+b.temp+'°C</b>.</p><p>Steep: <b>'+b.mins+' minute(s)</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>TEA — '+tea+'</h3><p style="font-size:24px">Water: <b>'+b.temp+'°C</b>.</p><p>Steep: <b>'+b.mins+' minute(s)</b>.</p>';
   document.getElementById('out').style.display='block';
 }

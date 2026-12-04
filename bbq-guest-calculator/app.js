@@ -10,11 +10,12 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function bbqFor(guests){return {burgers:guests, sausages:guests*2, buns:guests*2};}
 function calcBbq(){
   var guests=parseInt(document.getElementById('guests').value,10);
   if(isNaN(guests)||guests<=0){alert('Enter guests.');return;}
   var b=bbqFor(guests);
-  document.getElementById('out').innerHTML='<h3>BBQ — '+guests+' guest(s)</h3><p>Burgers: <b>'+b.burgers+'</b>.</p><p>Sausages: <b>'+b.sausages+'</b>.</p><p>Buns: <b>'+b.buns+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BBQ — '+m(guests,0,0)+' guest(s)</h3><p>Burgers: <b>'+m(b.burgers,0,0)+'</b>.</p><p>Sausages: <b>'+m(b.sausages,0,0)+'</b>.</p><p>Buns: <b>'+m(b.buns,0,0)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

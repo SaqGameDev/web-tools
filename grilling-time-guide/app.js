@@ -17,6 +17,6 @@ function showGrillTime(){
   var thickness=parseFloat(document.getElementById('thickness').value);
   if(isNaN(thickness)||thickness<=0){alert('Enter a thickness.');return;}
   var mins=grillTime(meat, thickness);
-  document.getElementById('out').innerHTML='<h3>GRILLING — '+meat+', '+thickness+' cm</h3><p>About <b>'+mins+' minutes per side</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>GRILLING — '+meat+', '+thickness+' cm</h3><p style="font-size:24px">About <b>'+mins+' minutes per side</b>.</p>';
   document.getElementById('out').style.display='block';
 }

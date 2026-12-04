@@ -14,7 +14,7 @@ function addMinutes(timeStr, mins){var parts=timeStr.split(':'); var d=new Date(
 function showBreadSchedule(){
   var start=document.getElementById('start').value;
   if(!start){alert('Enter a start time.');return;}
-  document.getElementById('out').innerHTML='<h3>BREAD SCHEDULE — start '+start+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BREAD SCHEDULE — start '+start+'</h3>'
     +'<p>Mix and knead: '+start+'</p>'
     +'<p>First rise: '+addMinutes(start, 60)+' (1 hour)</p>'
     +'<p>Shape: '+addMinutes(start, 90)+'</p>'

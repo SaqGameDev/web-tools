@@ -14,7 +14,7 @@ function addMinutes(timeStr, mins){var parts=timeStr.split(':'); var d=new Date(
 function showSourdough(){
   var start=document.getElementById('start').value;
   if(!start){alert('Enter a start time.');return;}
-  document.getElementById('out').innerHTML='<h3>SOURDOUGH SCHEDULE — feed at '+start+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SOURDOUGH SCHEDULE — feed at '+start+'</h3>'
     +'<p>Feed starter: '+start+'</p>'
     +'<p>Mix dough: '+addMinutes(start, 240)+' (4 hours later)</p>'
     +'<p>Fold: '+addMinutes(start, 270)+' and '+addMinutes(start, 330)+'</p>'

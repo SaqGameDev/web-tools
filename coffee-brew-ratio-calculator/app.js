@@ -10,12 +10,13 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function coffeeGrams(waterMl, ratio){return Math.round(waterMl/ratio*10)/10;}
 function calcCoffee(){
   var water=parseFloat(document.getElementById('water').value);
   var ratio=parseFloat(document.getElementById('ratio').value);
   if(isNaN(water)||isNaN(ratio)||ratio<=0){alert('Enter water and a ratio.');return;}
   var grams=coffeeGrams(water, ratio);
-  document.getElementById('out').innerHTML='<h3>COFFEE — 1:'+ratio+'</h3><p>'+water+' ml of water needs <b>'+grams+' g</b> of coffee.</p>';
+  document.getElementById('out').innerHTML='<h3>COFFEE — 1:'+ratio+'</h3><p style="font-size:24px">'+m(water,0,0)+' ml of water needs <b>'+m(grams,0,1)+' g</b> of coffee.</p>';
   document.getElementById('out').style.display='block';
 }

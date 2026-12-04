@@ -21,7 +21,7 @@ function clearPotluck(){if(confirm('Clear the sheet?')){localStorage.removeItem(
 function renderPotluck(){var a=PL();
   var mains=a.filter(function(d){return d.cat==='Main';}).length;
   var desserts=a.filter(function(d){return d.cat==='Dessert';}).length;
-  document.getElementById('out').innerHTML='<h3>POTLUCK — '+a.length+' dish(es): '+mains+' main(s), '+desserts+' dessert(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">POTLUCK — '+a.length+' dish(es): '+mains+' main(s), '+desserts+' dessert(s)</h3>'
     +a.map(function(d){return '<p>['+d.cat+'] '+d.dish+' — '+d.person+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPotluck();

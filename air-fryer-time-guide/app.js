@@ -16,6 +16,6 @@ function convertAirFryer(){
   var time=parseFloat(document.getElementById('time').value);
   var temp=parseFloat(document.getElementById('temp').value);
   if(isNaN(time)||isNaN(temp)){alert('Enter an oven time and temperature.');return;}
-  document.getElementById('out').innerHTML='<h3>AIR FRYER</h3><p>'+time+' minutes at '+temp+'°C in the oven = <b>'+airFryTime(time)+' minutes at '+airFryTemp(temp)+'°C</b> in the air fryer.</p>';
+  document.getElementById('out').innerHTML='<h3>AIR FRYER</h3><p style="font-size:24px">'+time+' minutes at '+temp+'°C in the oven = <b>'+airFryTime(time)+' minutes at '+airFryTemp(temp)+'°C</b> in the air fryer.</p>';
   document.getElementById('out').style.display='block';
 }
