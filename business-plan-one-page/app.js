@@ -17,7 +17,8 @@ function buildPlan(){
     +'<p><b>Problem:</b> '+document.getElementById('prob').value+'</p>'
     +'<p><b>Solution:</b> '+document.getElementById('sol').value+'</p>'
     +'<p><b>Customers:</b> '+document.getElementById('cust').value+'</p>'
-    +'<p><b>Money:</b> $'+rev.toLocaleString()+' revenue − $'+cost.toLocaleString()+' costs = <b>$'+profit.toLocaleString()+'/month profit</b></p>'
+    +'<p><b>Money:</b> $'+rev.toLocaleString(undefined,{maximumFractionDigits:2})+' revenue − $'+cost.toLocaleString(undefined,{maximumFractionDigits:2})+' costs</p>'
+    +'<p style="font-size:24px;margin:0 0 8px"><b>$'+profit.toLocaleString(undefined,{maximumFractionDigits:2})+'/month profit</b></p>'
     +'<p><b>This year:</b> '+document.getElementById('goal').value+'</p>'
     +'<p class="muted">Review this plan every month. If the numbers change, update the plan.</p>';
   document.getElementById('preview').style.display='block';

@@ -18,8 +18,8 @@ function addComp(){var c=document.getElementById('comp').value.trim(), p=documen
   document.getElementById('comp').value=''; document.getElementById('prod').value=''; document.getElementById('their').value=''; document.getElementById('yours').value=''; renderCT();}
 function clearComp(){if(confirm('Clear the whole tracker?')){localStorage.removeItem('wt_comp_prices'); renderCT();}}
 function renderCT(){var a=CT();
-  document.getElementById('out').innerHTML='<h3>'+a.length+' price(s) tracked</h3>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px"><b>'+a.length+' price(s) tracked</b></p>'
     +a.map(function(x){var gap=((x.y-x.t)/x.t*100).toFixed(1);
-      return '<p><b>'+x.c+'</b> — '+x.p+': theirs $'+x.t.toFixed(2)+' vs yours $'+x.y.toFixed(2)+' — '+(x.y>x.t?'you are '+gap+'% dearer':x.y<x.t?'you are '+Math.abs(gap)+'% cheaper':'same price')+'</p>';}).join('');
+      return '<p><b>'+x.c+'</b> — '+x.p+': theirs $'+x.t.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+' vs yours $'+x.y.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+' — '+(x.y>x.t?'you are '+gap+'% dearer':x.y<x.t?'you are '+Math.abs(gap)+'% cheaper':'same price')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCT();

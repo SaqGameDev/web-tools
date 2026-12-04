@@ -19,7 +19,7 @@ function makeQR(){
   var web=document.getElementById('web').value.trim();
   VCARD='BEGIN:VCARD\nVERSION:3.0\nFN:'+name+'\nTITLE:'+title+'\nTEL:'+phone+'\nEMAIL:'+email+'\nURL:'+web+'\nEND:VCARD';
   var url='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(VCARD);
-  document.getElementById('preview').innerHTML='<h3>'+name+'</h3><p>'+title+'<br>'+phone+'<br>'+email+'<br>'+web+'</p><img src="'+url+'" alt="QR code with contact details" width="220" height="220"><p class="muted">Scan with a phone camera to save the contact.</p>';
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px;margin:0 0 8px">'+name+'</h3><p>'+title+'<br>'+phone+'<br>'+email+'<br>'+web+'</p><img src="'+url+'" alt="QR code with contact details" width="220" height="220"><p class="muted">Scan with a phone camera to save the contact.</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('vcfBtn').style.display='inline-block';
 }

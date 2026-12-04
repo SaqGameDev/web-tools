@@ -12,12 +12,12 @@ window.WT = {
 
 var BRAND=['Main logo (PNG + SVG)','Logo in dark and light versions','Brand colours with hex codes','Brand fonts (headings + body)','Tone of voice guide','Social media profile pictures','Social media post templates','Business card design','Email signature','Photo style guide'];
 (function(){document.getElementById('items').innerHTML=BRAND.map(function(c){
-  return '<label><input type="checkbox" class="bk" style="width:auto"> '+c+'</label>';}).join('');})();
+  return '<label><input type="checkbox" class="bk" style="width:auto" aria-label="Brand kit item: '+c+'"> '+c+'</label>';}).join('');})();
 function checkBrand(){
   var boxes=document.querySelectorAll('.bk'), done=0;
   boxes.forEach(function(b){if(b.checked)done++;});
   var pct=Math.round(done/boxes.length*100);
   var msg=pct===100?'Complete brand kit — your brand will look the same everywhere.':pct>=70?'Nearly there — add the missing '+(boxes.length-done)+' item(s).':'Your brand kit is thin — start with the logo, colours and fonts.';
-  document.getElementById('out').innerHTML='<b>'+done+' of '+boxes.length+' items ('+pct+'%)</b><br>'+msg;
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px"><b>'+done+' of '+boxes.length+' items ('+pct+'%)</b></p>'+msg;
   document.getElementById('out').style.display='block';
 }

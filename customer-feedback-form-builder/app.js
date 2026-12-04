@@ -12,7 +12,7 @@ window.WT = {
 
 var QS=['How was your experience today?','Was our price fair?','Would you recommend us to a friend?','What should we do better?'];
 (function(){document.getElementById('qs').innerHTML=QS.map(function(q){
-  return '<label><input type="checkbox" class="fbq" style="width:auto" checked> '+q+'</label>';}).join('');})();
+  return '<label><input type="checkbox" class="fbq" style="width:auto" checked aria-label="Include question: '+q+'"> '+q+'</label>';}).join('');})();
 function FB(){try{return JSON.parse(localStorage.getItem('wt_feedback')||'[]');}catch(e){return [];}}
 function buildForm(){
   document.getElementById('formTitle').innerText='Feedback — '+(document.getElementById('biz').value||'your business');
@@ -23,5 +23,5 @@ function submitFB(){var r=+document.getElementById('rating').value||0;
   document.getElementById('comment').value=''; renderFB();}
 function renderFB(){var f=FB();
   var avg=f.length?(f.reduce(function(s,x){return s+x.r;},0)/f.length).toFixed(1):'—';
-  document.getElementById('summary').innerHTML='<b>'+f.length+' response(s) — average rating '+avg+'/5</b>'+f.map(function(x){return '<p>'+x.r+'/5 — '+x.c+'</p>';}).join('');
+  document.getElementById('summary').innerHTML='<p style="font-size:24px;margin:0 0 8px"><b>'+f.length+' response(s) — average rating '+avg+'/5</b></p>'+f.map(function(x){return '<p>'+x.r+'/5 — '+x.c+'</p>';}).join('');
   document.getElementById('summary').style.display='block';}

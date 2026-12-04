@@ -19,6 +19,6 @@ function estimateLogo(){
   var rev=+document.getElementById('rev').value||0;
   var r=LOGO[t][w];
   var low=r[0]+rev*20, high=r[1]+rev*50;
-  document.getElementById('out').innerHTML='A '+document.getElementById('type').selectedOptions[0].text.toLowerCase()+' from a '+document.getElementById('who').selectedOptions[0].text.toLowerCase()+' with '+rev+' revisions should cost about <b>$'+low.toLocaleString()+' – $'+high.toLocaleString()+'</b>.<br><span class="muted">Before you pay, check: do you get the source files, a version that works on dark and light backgrounds, and the right to use it commercially?</span>';
+  document.getElementById('out').innerHTML='<p style="margin:0 0 8px">A '+document.getElementById('type').selectedOptions[0].text.toLowerCase()+' from a '+document.getElementById('who').selectedOptions[0].text.toLowerCase()+' with '+rev+' revisions should cost about:</p><p style="font-size:24px;margin:0 0 8px"><b>$'+low.toLocaleString(undefined,{maximumFractionDigits:2})+' – $'+high.toLocaleString(undefined,{maximumFractionDigits:2})+'</b></p><span class="muted">Before you pay, check: do you get the source files, a version that works on dark and light backgrounds, and the right to use it commercially?</span>';
   document.getElementById('out').style.display='block';
 }
