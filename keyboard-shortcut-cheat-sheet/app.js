@@ -15,7 +15,7 @@ function shortcutsFor(app){return SHORTCUTS[app]||SHORTCUTS.Windows;}
 function showShortcuts(){
   var app=document.getElementById('app').value;
   var list=shortcutsFor(app);
-  document.getElementById('out').innerHTML='<h3>SHORTCUTS — '+app+'</h3><ul><li>'+list.join('</li><li>')+'</li></ul>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHORTCUTS — '+app+'</h3><ul><li>'+list.join('</li><li>')+'</li></ul>';
   document.getElementById('out').style.display='block';
 }
 showShortcuts();

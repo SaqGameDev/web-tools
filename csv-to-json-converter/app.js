@@ -23,7 +23,7 @@ function convertCsvJson(){
   var csv=document.getElementById('input').value;
   if(!csv.trim()){alert('Paste some CSV.');return;}
   try{
-    document.getElementById('out').innerHTML='<h3>JSON</h3><pre>'+csvToJson(csv)+'</pre>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">JSON</h3><pre>'+csvToJson(csv)+'</pre>';
   }catch(e){
     document.getElementById('out').innerHTML='<h3>ERROR</h3><p>'+e.message+'</p>';
   }

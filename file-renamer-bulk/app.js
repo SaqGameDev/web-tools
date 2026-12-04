@@ -21,6 +21,6 @@ function renameFilesUI(){
   var ext=document.getElementById('ext').value.trim()||'jpg';
   if(!base||isNaN(count)||count<1){alert('Fill in base name and count.');return;}
   var names=renameFiles(base, count, ext);
-  document.getElementById('out').innerHTML='<h3>NEW NAMES</h3><ol><li>'+names.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">NEW NAMES</h3><ol><li>'+names.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

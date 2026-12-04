@@ -22,7 +22,7 @@ function convertJsonCsv(){
   var json=document.getElementById('input').value.trim();
   if(!json){alert('Paste a JSON array.');return;}
   try{
-    document.getElementById('out').innerHTML='<h3>CSV</h3><pre>'+jsonToCsv(json)+'</pre>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">CSV</h3><pre>'+jsonToCsv(json)+'</pre>';
   }catch(e){
     document.getElementById('out').innerHTML='<h3>ERROR</h3><p>'+e.message+'</p>';
   }

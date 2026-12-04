@@ -19,6 +19,6 @@ function csvToTable(csv){
 function showCsvTable(){
   var csv=document.getElementById('input').value;
   if(!csv.trim()){alert('Paste some CSV.');return;}
-  document.getElementById('out').innerHTML='<h3>TABLE</h3>'+csvToTable(csv);
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TABLE</h3>'+csvToTable(csv);
   document.getElementById('out').style.display='block';
 }

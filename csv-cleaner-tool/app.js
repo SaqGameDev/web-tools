@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function cleanCsv(csv){
   var lines=csv.split('\n').map(function(l){return l.trim();}).filter(function(l){return l;});
   return lines.join('\n');
@@ -19,6 +20,6 @@ function cleanCsvUI(){
   if(!csv.trim()){alert('Paste some CSV.');return;}
   var cleaned=cleanCsv(csv);
   var before=csv.split('\n').length, after=cleaned.split('\n').length;
-  document.getElementById('out').innerHTML='<h3>CLEANED CSV</h3><p>'+before+' lines in, '+after+' lines out.</p><pre>'+cleaned+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CLEANED CSV</h3><p>'+m(before,0,0)+' lines in, '+m(after,0,0)+' lines out.</p><pre>'+cleaned+'</pre>';
   document.getElementById('out').style.display='block';
 }

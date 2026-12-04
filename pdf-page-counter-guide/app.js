@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function countPdfPages(text){
   var matches=text.match(/\/Type\s*\/Page[^s]/g);
   return matches?matches.length:0;
@@ -21,7 +22,7 @@ function countPdfUI(){
   var reader=new FileReader();
   reader.onload=function(){
     var count=countPdfPages(reader.result);
-    document.getElementById('out').innerHTML='<h3>PDF PAGES</h3><p><b>'+count+' page(s)</b> counted in '+file.name+'.</p>';
+    document.getElementById('out').innerHTML='<h3>PDF PAGES</h3><p style="font-size:24px"><b>'+m(count,0,0)+' page(s)</b> counted in '+file.name+'.</p>';
     document.getElementById('out').style.display='block';
   };
   reader.readAsText(file);
