@@ -21,6 +21,6 @@ function showSslChecklist(){
   if(!domain||!expiry){alert('Fill in domain and expiry date.');return;}
   var days=daysUntil(expiry);
   var verdict=days<0 ? 'EXPIRED — renew now.' : (days<30 ? 'Renew soon — under 30 days left.' : 'Fine for now — set a reminder 30 days before expiry.');
-  document.getElementById('out').innerHTML='<h3>SSL — '+domain+'</h3><p><b>'+days+' day(s)</b> until expiry ('+expiry+').</p><p>'+verdict+'</p><p>Checklist: renew before expiry, test after renewal, set a calendar reminder.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SSL — '+domain+'</h3><p><b>'+days+' day(s)</b> until expiry ('+expiry+').</p><p>'+verdict+'</p><p>Checklist: renew before expiry, test after renewal, set a calendar reminder.</p>';
   document.getElementById('out').style.display='block';
 }

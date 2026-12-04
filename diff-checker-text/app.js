@@ -22,6 +22,6 @@ function diffTextUI(){
   var b=document.getElementById('b').value;
   if(!a||!b){alert('Fill in both texts.');return;}
   var d=diffLines(a, b);
-  document.getElementById('out').innerHTML='<h3>DIFF</h3><p>Removed: '+(d.removed.join(', ')||'none')+'</p><p>Added: '+(d.added.join(', ')||'none')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DIFF</h3><p>Removed: '+(d.removed.join(', ')||'none')+'</p><p>Added: '+(d.added.join(', ')||'none')+'</p>';
   document.getElementById('out').style.display='block';
 }

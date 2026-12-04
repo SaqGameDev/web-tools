@@ -15,6 +15,6 @@ function toSentenceCase(s){return s.charAt(0).toUpperCase()+s.slice(1).toLowerCa
 function convertCaseUI(){
   var s=document.getElementById('text').value;
   if(!s){alert('Fill in the text.');return;}
-  document.getElementById('out').innerHTML='<h3>CASES</h3><p>UPPER: '+s.toUpperCase()+'</p><p>lower: '+s.toLowerCase()+'</p><p>Title: '+toTitleCase(s)+'</p><p>Sentence: '+toSentenceCase(s)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CASES</h3><p>UPPER: '+s.toUpperCase()+'</p><p>lower: '+s.toLowerCase()+'</p><p>Title: '+toTitleCase(s)+'</p><p>Sentence: '+toSentenceCase(s)+'</p>';
   document.getElementById('out').style.display='block';
 }

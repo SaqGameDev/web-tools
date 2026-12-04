@@ -23,6 +23,6 @@ function showSitemapChecks(){
   var site=document.getElementById('site').value.trim();
   if(!site){alert('Fill in the site URL.');return;}
   var checks=sitemapChecks(site);
-  document.getElementById('out').innerHTML='<h3>SITEMAP CHECKLIST — '+site+'</h3><ol><li>'+checks.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SITEMAP CHECKLIST — '+site+'</h3><ol><li>'+checks.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

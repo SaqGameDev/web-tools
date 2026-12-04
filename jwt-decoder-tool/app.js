@@ -26,7 +26,7 @@ function decodeJwtUI(){
   try{
     var header=JSON.parse(b64urlDecode(token.split('.')[0]));
     var payload=decodeJwtPayload(token);
-    document.getElementById('out').innerHTML='<h3>JWT DECODED</h3><p>Header: '+JSON.stringify(header)+'</p><pre>'+JSON.stringify(payload, null, 2)+'</pre>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">JWT DECODED</h3><p>Header: '+JSON.stringify(header)+'</p><pre>'+JSON.stringify(payload, null, 2)+'</pre>';
   }catch(e){
     document.getElementById('out').innerHTML='<h3>ERROR</h3><p>'+e.message+'</p>';
   }

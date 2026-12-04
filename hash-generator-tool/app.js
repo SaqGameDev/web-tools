@@ -20,7 +20,7 @@ async function hashTextUI(){
   if(!s){alert('Fill in the text.');return;}
   try{
     var hex=await sha256Hex(s);
-    document.getElementById('out').innerHTML='<h3>SHA-256</h3><p>'+hex+'</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHA-256</h3><p>'+hex+'</p>';
   }catch(e){
     document.getElementById('out').innerHTML='<h3>ERROR</h3><p>Hashing needs a secure page (https or localhost).</p>';
   }

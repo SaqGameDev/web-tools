@@ -16,6 +16,6 @@ function slugify(s){
 function makeSlug(){
   var s=document.getElementById('title').value.trim();
   if(!s){alert('Fill in the title.');return;}
-  document.getElementById('out').innerHTML='<h3>SLUG</h3><p>'+slugify(s)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SLUG</h3><p>'+slugify(s)+'</p>';
   document.getElementById('out').style.display='block';
 }

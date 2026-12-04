@@ -20,7 +20,7 @@ function buildRobotsUI(){
   var paths=document.getElementById('paths').value.split('\n').map(function(p){return p.trim();}).filter(function(p){return p;});
   var sitemap=document.getElementById('sitemap').value.trim();
   var txt=buildRobots(paths, sitemap);
-  document.getElementById('out').innerHTML='<h3>ROBOTS.TXT</h3><pre>'+txt+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ROBOTS.TXT</h3><pre>'+txt+'</pre>';
   document.getElementById('out').style.display='block';
   document.getElementById('copyBtn').style.display='inline-block';
 }

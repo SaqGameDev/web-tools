@@ -16,6 +16,6 @@ function makeRedirect(){
   var newPath=document.getElementById('new').value.trim();
   var type=document.getElementById('type').value;
   if(!oldPath||!newPath){alert('Fill in old and new paths.');return;}
-  document.getElementById('out').innerHTML='<h3>HTACCESS REDIRECT</h3><pre>'+redirectRule(oldPath, newPath, type)+'</pre>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HTACCESS REDIRECT</h3><pre>'+redirectRule(oldPath, newPath, type)+'</pre>';
   document.getElementById('out').style.display='block';
 }

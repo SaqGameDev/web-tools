@@ -25,7 +25,7 @@ async function checksumFileUI(){
     var expected=document.getElementById('expected').value.trim().toLowerCase();
     var verdict='';
     if(expected){verdict=expected===hex ? 'MATCH — the file is verified.' : 'NO MATCH — the file differs from the expected checksum.';}
-    document.getElementById('out').innerHTML='<h3>CHECKSUM (SHA-256)</h3><p>'+hex+'</p><p>'+verdict+'</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">CHECKSUM (SHA-256)</h3><p>'+hex+'</p><p>'+verdict+'</p>';
   }catch(e){
     document.getElementById('out').innerHTML='<h3>ERROR</h3><p>Checksum needs a secure page (https or localhost).</p>';
   }
