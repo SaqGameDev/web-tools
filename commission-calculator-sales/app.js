@@ -11,10 +11,11 @@ window.WT = {
 
 
 function commission(sales, rate){return Math.round(sales*rate/100*100)/100;}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function makeCommission(){
   var sales=parseFloat(document.getElementById('sales').value);
   var rate=parseFloat(document.getElementById('rate').value);
   if(isNaN(sales)||isNaN(rate)){alert('Fill in sales amount and rate.');return;}
-  document.getElementById('out').innerHTML='<h3>COMMISSION</h3><p>Sales: '+sales+' at '+rate+'% — commission <b>'+commission(sales, rate)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>COMMISSION</h3><p style="font-size:24px">Sales: '+m(sales,2)+' at '+rate+'% — commission <b>'+m(commission(sales, rate),2)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

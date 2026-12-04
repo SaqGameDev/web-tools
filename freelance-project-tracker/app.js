@@ -19,6 +19,6 @@ function addFreelanceProject(){
   if(!project||!client){alert('Fill in project and client.');return;}
   var list=loadProjects(); list.push({project:project, client:client, status:status});
   localStorage.setItem('wt_freelanceprojects', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>FREELANCE PROJECTS</h3><p>'+list.length+' project(s) tracked.</p><p>Latest: '+project+' for '+client+' ('+status+').</p>';
+  document.getElementById('out').innerHTML='<h3>FREELANCE PROJECTS</h3><p style="font-size:24px">'+list.length+' project(s) tracked.</p><p>Latest: '+project+' for '+client+' ('+status+').</p>';
   document.getElementById('out').style.display='block';
 }

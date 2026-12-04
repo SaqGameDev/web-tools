@@ -19,6 +19,6 @@ function addFreelanceClient(){
   if(!name||!followup){alert('Fill in client name and next follow-up date.');return;}
   var list=loadClients(); list.push({name:name, followup:followup, notes:notes});
   localStorage.setItem('wt_freelanceclients', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>FREELANCE CLIENTS</h3><p>'+list.length+' client(s) tracked.</p><p>Latest: '+name+' — follow up '+followup+'.</p>';
+  document.getElementById('out').innerHTML='<h3>FREELANCE CLIENTS</h3><p style="font-size:24px">'+list.length+' client(s) tracked.</p><p>Latest: '+name+' — follow up '+followup+'.</p>';
   document.getElementById('out').style.display='block';
 }

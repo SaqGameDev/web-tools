@@ -17,6 +17,6 @@ function makeReminder(){
   var due=document.getElementById('due').value;
   var days=parseInt(document.getElementById('days').value,10);
   if(!invoice||!client||!due||isNaN(days)){alert('Fill in invoice, client, due date and days.');return;}
-  document.getElementById('out').innerHTML='<h3>INVOICE REMINDER</h3><p>Invoice '+invoice+' for '+client+' is due '+due+'. Remind on <b>'+reminderDate(due, days)+'</b> ('+days+' days after).</p>';
+  document.getElementById('out').innerHTML='<h3>INVOICE REMINDER</h3><p style="font-size:24px">Invoice '+invoice+' for '+client+' is due '+due+'. Remind on <b>'+reminderDate(due, days)+'</b> ('+days+' days after).</p>';
   document.getElementById('out').style.display='block';
 }

@@ -11,6 +11,7 @@ window.WT = {
 
 
 function loadRates(){try{return JSON.parse(localStorage.getItem('wt_rates')||'[]');}catch(e){return [];}}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function countRates(){return loadRates().length;}
 function addRate(){
   var service=document.getElementById('service').value.trim();
@@ -18,6 +19,6 @@ function addRate(){
   if(!service||isNaN(rate)){alert('Fill in service and rate.');return;}
   var list=loadRates(); list.push({service:service, rate:rate});
   localStorage.setItem('wt_rates', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>RATE CARD</h3><p>'+list.length+' rate(s) on your card.</p><p>Latest: '+service+' — '+rate+'.</p>';
+  document.getElementById('out').innerHTML='<h3>RATE CARD</h3><p style="font-size:24px">'+list.length+' rate(s) on your card.</p><p>Latest: '+service+' — '+m(rate,2)+'.</p>';
   document.getElementById('out').style.display='block';
 }

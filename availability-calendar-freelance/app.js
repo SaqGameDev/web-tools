@@ -18,6 +18,6 @@ function addAvailability(){
   if(!date){alert('Fill in the date.');return;}
   var list=loadAvailability(); list.push({date:date, note:note});
   localStorage.setItem('wt_availability', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>AVAILABILITY</h3><p>'+list.length+' available date(s) listed.</p><p>Latest: '+date+' — '+note+'.</p>';
+  document.getElementById('out').innerHTML='<h3>AVAILABILITY</h3><p style="font-size:24px">'+list.length+' available date(s) listed.</p><p>Latest: '+date+' — '+note+'.</p>';
   document.getElementById('out').style.display='block';
 }
