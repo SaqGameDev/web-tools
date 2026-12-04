@@ -15,6 +15,6 @@ function gasMark(c){if(c<140)return '1/4'; if(c<150)return '1'; if(c<160)return 
 function convertOven(){
   var c=parseFloat(document.getElementById('celsius').value);
   if(isNaN(c)){alert('Enter a temperature in Celsius.');return;}
-  document.getElementById('out').innerHTML='<h3>OVEN — '+c+'°C</h3><p>'+cToF(c)+'°F.</p><p>Gas mark '+gasMark(c)+'.</p><p>Fan oven: about '+(c-20)+'°C.</p>';
+  document.getElementById('out').innerHTML='<h3>OVEN — '+c+'°C</h3><p style="font-size:24px">'+cToF(c)+'°F.</p><p>Gas mark '+gasMark(c)+'.</p><p>Fan oven: about '+(c-20)+'°C.</p>';
   document.getElementById('out').style.display='block';
 }

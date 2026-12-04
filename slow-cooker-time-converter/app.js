@@ -17,7 +17,7 @@ function convertSlowCooker(){
   var low=parseFloat(document.getElementById('low').value);
   if(isNaN(high)&&isNaN(low)){alert('Enter hours on high or low.');return;}
   var text='';
-  if(!isNaN(high))text+='<p>'+high+' hours on high = <b>'+highToLow(high)+' hours on low</b>.</p>';
+  if(!isNaN(high))text+='<p style="font-size:24px">'+high+' hours on high = <b>'+highToLow(high)+' hours on low</b>.</p>';
   if(!isNaN(low))text+='<p>'+low+' hours on low = <b>'+lowToHigh(low)+' hours on high</b>.</p>';
   document.getElementById('out').innerHTML='<h3>SLOW COOKER</h3>'+text;
   document.getElementById('out').style.display='block';

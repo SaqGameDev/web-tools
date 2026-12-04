@@ -16,6 +16,6 @@ function convertCookTime(){
   var ratio=parseFloat(document.getElementById('ratio').value);
   if(isNaN(time)||isNaN(ratio)||ratio<=0){alert('Enter a time and a size ratio.');return;}
   var adjusted=adjustTime(time, ratio);
-  document.getElementById('out').innerHTML='<h3>COOKING TIME</h3><p>'+time+' minutes at ×'+ratio+' size = <b>'+adjusted+' minutes</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>COOKING TIME</h3><p style="font-size:24px">'+time+' minutes at ×'+ratio+' size = <b>'+adjusted+' minutes</b>.</p>';
   document.getElementById('out').style.display='block';
 }

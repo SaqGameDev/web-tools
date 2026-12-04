@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function CC(){try{return JSON.parse(localStorage.getItem('wt_calories')||'[]');}catch(e){return [];}}
 function perServing(total, servings){return Math.round(total/servings);}
 function addCalorie(){var ingredient=document.getElementById('ingredient').value.trim();
@@ -22,7 +23,7 @@ function clearCalories(){if(confirm('Clear the recipe?')){localStorage.removeIte
 function renderCalories(){var a=CC();
   var total=a.reduce(function(n,i){return n+i.calories;},0);
   var servings=parseInt(document.getElementById('servings').value,10)||1;
-  document.getElementById('out').innerHTML='<h3>CALORIES — total '+total+', '+perServing(total, servings)+' per serving ('+servings+' servings)</h3>'
-    +a.map(function(i){return '<p>'+i.ingredient+' — '+i.calories+' kcal</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CALORIES — total '+m(total,0)+', '+m(perServing(total, servings),0)+' per serving ('+servings+' servings)</h3>'
+    +a.map(function(i){return '<p>'+i.ingredient+' — '+m(i.calories,0)+' kcal</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCalories();

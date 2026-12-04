@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 var CUP_GRAMS={flour:120, sugar:200, butter:227};
 function cupsToGrams(cups, ingredient){return Math.round(cups*CUP_GRAMS[ingredient]);}
 function convertBaking(){
@@ -17,6 +18,6 @@ function convertBaking(){
   var cups=parseFloat(document.getElementById('cups').value);
   if(isNaN(cups)){alert('Enter cups.');return;}
   var grams=cupsToGrams(cups, ingredient);
-  document.getElementById('out').innerHTML='<h3>BAKING — '+cups+' cup(s) of '+ingredient+'</h3><p>= <b>'+grams+' g</b>.</p><p>That is about '+Math.round(grams/28.35)+' oz.</p>';
+  document.getElementById('out').innerHTML='<h3>BAKING — '+cups+' cup(s) of '+ingredient+'</h3><p style="font-size:24px">= <b>'+m(grams,0)+' g</b>.</p><p>That is about '+m(Math.round(grams/28.35),0)+' oz.</p>';
   document.getElementById('out').style.display='block';
 }

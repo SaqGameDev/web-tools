@@ -15,6 +15,6 @@ function readLabel(){
   var sugar=parseFloat(document.getElementById('sugar').value)||0;
   var salt=parseFloat(document.getElementById('salt').value)||0;
   var fat=parseFloat(document.getElementById('fat').value)||0;
-  document.getElementById('out').innerHTML='<h3>NUTRITION — per 100 g</h3><p>Sugar '+sugar+' g, salt '+salt+' g, fat '+fat+' g.</p><p>Verdict: <b>'+verdict(sugar, salt, fat)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>NUTRITION — per 100 g</h3><p>Sugar '+sugar+' g, salt '+salt+' g, fat '+fat+' g.</p><p style="font-size:24px">Verdict: <b>'+verdict(sugar, salt, fat)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

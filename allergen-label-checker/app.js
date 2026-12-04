@@ -16,6 +16,6 @@ function checkAllergens(){
   var text=document.getElementById('ingredients').value;
   if(!text.trim()){alert('Paste an ingredient list.');return;}
   var found=findAllergens(text);
-  document.getElementById('out').innerHTML='<h3>ALLERGEN CHECK</h3><p>'+(found.length?'<b>Found:</b> '+found.join(', ')+'.':'No common allergens found in the list.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>ALLERGEN CHECK</h3><p style="font-size:24px">'+(found.length?'<b>Found:</b> '+found.join(', ')+'.':'No common allergens found in the list.')+'</p>';
   document.getElementById('out').style.display='block';
 }

@@ -21,7 +21,7 @@ function addFreezerMeal(){var meal=document.getElementById('meal').value.trim();
   document.getElementById('meal').value=''; renderFreezerMeals();}
 function clearFreezerMeals(){if(confirm('Clear all meals?')){localStorage.removeItem('wt_freezermeals'); renderFreezerMeals();}}
 function renderFreezerMeals(){var a=FM().sort(function(x,y){return useBy(x.frozen,x.days)<useBy(y.frozen,y.days)?-1:1;});
-  document.getElementById('out').innerHTML='<h3>FREEZER MEALS — '+a.length+' meal(s), eat soonest first</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FREEZER MEALS — '+a.length+' meal(s), eat soonest first</h3>'
     +a.map(function(m){return '<p>'+m.meal+' — frozen '+m.frozen+', use by '+useBy(m.frozen, m.days)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFreezerMeals();
