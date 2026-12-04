@@ -14,7 +14,8 @@ function calcRentInc(){
   var rent=+document.getElementById('rent').value||0, pct=(+document.getElementById('pct').value||0)/100;
   var market=+document.getElementById('market').value||0;
   if(rent<=0){alert('Enter the current rent.');return;}
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
   var newRent=rent*(1+pct), gain=(newRent-rent)*12;
-  document.getElementById('out').innerHTML='New rent: <b>$'+newRent.toFixed(2)+'/month</b><br>Extra income: <b>$'+gain.toFixed(2)+'/year</b><br>'+(market>0?(newRent>market?'<b>Above market rent ($'+market.toFixed(2)+') — a good tenant may leave. Consider a smaller increase.</b>':'Below market rent ($'+market.toFixed(2)+') — room to grow.'):'' );
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">New rent: $'+m(newRent)+'/month</p><p>Extra income: <b>$'+m(gain)+'/year</b></p>'+(market>0?(newRent>market?'<p><b>Above market rent ($'+m(market)+') — a good tenant may leave. Consider a smaller increase.</b></p>':'<p>Below market rent ($'+m(market)+') — room to grow.</p>'):'' );
   document.getElementById('out').style.display='block';
 }

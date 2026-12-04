@@ -18,9 +18,10 @@ function addLExp(){var p=document.getElementById('prop').value.trim(), a=+docume
   document.getElementById('amt').value=''; renderLE();}
 function clearLExp(){if(confirm('Clear all landlord expenses?')){localStorage.removeItem('wt_landlord_exp'); renderLE();}}
 function renderLE(){var e=LE(), byCat={}, total=0;
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
   e.forEach(function(x){byCat[x.c]=(byCat[x.c]||0)+x.a; total+=x.a;});
-  document.getElementById('out').innerHTML='<h3>Total expenses: <b>$'+total.toFixed(2)+'</b></h3>'
-    +Object.keys(byCat).map(function(c){return '<p>'+c+': $'+byCat[c].toFixed(2)+'</p>';}).join('')
-    +e.map(function(x){return '<p>'+x.d+' — '+x.p+' — '+x.c+' — $'+x.a.toFixed(2)+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Total expenses: $'+m(total)+'</p>'
+    +Object.keys(byCat).map(function(c){return '<p>'+c+': $'+m(byCat[c])+'</p>';}).join('')
+    +e.map(function(x){return '<p>'+x.d+' — '+x.p+' — '+x.c+' — $'+m(x.a)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderLE();

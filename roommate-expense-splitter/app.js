@@ -16,11 +16,12 @@ function splitRoom(){
     var p=l.split('|').map(function(x){return x.trim();});
     return {w:p[0]||'Expense', who:p[1]||'', a:+p[2]||0};});
   if(people.length<2){alert('Enter at least two roommates.');return;}
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
   var total=exp.reduce(function(s,x){return s+x.a;},0), share=total/people.length;
   var paid={}; people.forEach(function(p){paid[p]=0;});
   exp.forEach(function(x){if(paid[x.who]!==undefined)paid[x.who]+=x.a;});
-  document.getElementById('out').innerHTML='<h3>Total: $'+total.toFixed(2)+' — fair share each: $'+share.toFixed(2)+'</h3>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Fair share each: $'+m(share)+'</p><p>Total: $'+m(total)+'</p>'
     +people.map(function(p){var bal=paid[p]-share;
-      return '<p>'+p+' paid $'+paid[p].toFixed(2)+' — '+(bal>=0?'is owed $'+bal.toFixed(2):'owes $'+Math.abs(bal).toFixed(2))+'</p>';}).join('');
+      return '<p>'+p+' paid $'+m(paid[p])+' — '+(bal>=0?'is owed $'+m(bal):'owes $'+m(Math.abs(bal)))+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }

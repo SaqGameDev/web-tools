@@ -14,8 +14,9 @@ function calcHomeOffice(){
   var home=+document.getElementById('home').value||0, office=+document.getElementById('office').value||0;
   var costs=+document.getElementById('costs').value||0;
   if(home<=0||office<=0){alert('Enter home and office sizes.');return;}
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
   var pct=office/home*100;
   var simplified=Math.min(office,300)*5, actual=costs*(office/home);
-  document.getElementById('out').innerHTML='Office is <b>'+pct.toFixed(1)+'%</b> of your home.<br>Simplified method: <b>$'+simplified.toFixed(2)+'</b> ('+Math.min(office,300)+' sq ft × $5)<br>Actual method: <b>$'+actual.toFixed(2)+'</b> ('+pct.toFixed(1)+'% of $'+costs.toLocaleString()+')<br><b>Best for you: '+(simplified>actual?'simplified ($'+simplified.toFixed(2)+')':'actual ($'+actual.toFixed(2)+')')+'</b>';
+  document.getElementById('out').innerHTML='Office is <b>'+pct.toFixed(1)+'%</b> of your home.<br>Simplified method: <b>$'+m(simplified)+'</b> ('+Math.min(office,300)+' sq ft × $5)<br>Actual method: <b>$'+m(actual)+'</b> ('+pct.toFixed(1)+'% of $'+m(costs)+')<br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">Best for you: '+(simplified>actual?'simplified ($'+m(simplified)+')':'actual ($'+m(actual)+')')+'</p>';
   document.getElementById('out').style.display='block';
 }

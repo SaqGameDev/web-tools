@@ -14,8 +14,9 @@ function analyzeDeal(){
   var arv=+document.getElementById('arv').value||0, rehab=+document.getElementById('rehab').value||0;
   var fee=+document.getElementById('fee').value||0, ask=+document.getElementById('ask').value||0;
   if(arv<=0){alert('Enter the ARV.');return;}
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
   var mao=arv*0.7-rehab-fee;
   var spread=mao-ask;
-  document.getElementById('out').innerHTML='Maximum allowable offer: <b>$'+mao.toLocaleString()+'</b> (70% of $'+arv.toLocaleString()+' = $'+(arv*0.7).toLocaleString()+' − rehab $'+rehab.toLocaleString()+' − fee $'+fee.toLocaleString()+')<br>Asking price: $'+ask.toLocaleString()+'<br>'+(spread>=0?'<b>The deal works — $'+spread.toLocaleString()+' of room below your max offer.</b>':'<b>The deal does not work — the ask is $'+Math.abs(spread).toLocaleString()+' above your max offer. Offer $'+mao.toLocaleString()+' or walk away.</b>');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Maximum allowable offer: $'+m(mao)+'</p><p>(70% of $'+m(arv)+' = $'+m(arv*0.7)+' − rehab $'+m(rehab)+' − fee $'+m(fee)+')</p><p>Asking price: $'+m(ask)+'</p>'+(spread>=0?'<p><b>The deal works — $'+m(spread)+' of room below your max offer.</b></p>':'<p><b>The deal does not work — the ask is $'+m(Math.abs(spread))+' above your max offer. Offer $'+m(mao)+' or walk away.</b></p>');
   document.getElementById('out').style.display='block';
 }

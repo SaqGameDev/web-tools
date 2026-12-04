@@ -15,10 +15,11 @@ function calcDep(){
   var ded=document.getElementById('ded').value.split('\n').filter(function(l){return l.trim();}).map(function(l){
     var p=l.split('|').map(function(x){return x.trim();});
     return {n:p[0]||'Deduction', a:+p[1]||0};});
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
   var total=ded.reduce(function(s,x){return s+x.a;},0), refund=dep-total;
   document.getElementById('out').innerHTML='<p><b>Tenant:</b> '+(document.getElementById('tenant').value||'—')+'</p>'
-    +'<p>Deposit held: $'+dep.toFixed(2)+'</p>'
-    +ded.map(function(x){return '<p>− '+x.n+': $'+x.a.toFixed(2)+'</p>';}).join('')
-    +'<p><b>Refund due: $'+refund.toFixed(2)+'</b></p>'+(refund<0?'<b>Deductions exceed the deposit by $'+Math.abs(refund).toFixed(2)+'.</b>':'');
+    +'<p>Deposit held: $'+m(dep)+'</p>'
+    +ded.map(function(x){return '<p>− '+x.n+': $'+m(x.a)+'</p>';}).join('')
+    +'<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Refund due: $'+m(refund)+'</p>'+(refund<0?'<p><b>Deductions exceed the deposit by $'+m(Math.abs(refund))+'.</b></p>':'');
   document.getElementById('out').style.display='block';
 }

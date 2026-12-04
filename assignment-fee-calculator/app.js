@@ -13,7 +13,8 @@ window.WT = {
 function calcFee(){
   var c=+document.getElementById('contract').value||0, b=+document.getElementById('buyer').value||0;
   if(c<=0||b<=0){alert('Enter both prices.');return;}
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
   var fee=b-c, pct=c>0?fee/c*100:0;
-  document.getElementById('out').innerHTML='Assignment fee: <b>$'+fee.toLocaleString()+'</b> ('+pct.toFixed(1)+'% of your contract price)<br>'+(fee>0?'The end buyer pays $'+b.toLocaleString()+' and you keep $'+fee.toLocaleString()+'.':'<b>No fee — the end buyer price is at or below your contract price. Renegotiate.</b>');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Assignment fee: $'+m(fee)+'</p><p>('+pct.toFixed(1)+'% of your contract price)</p>'+(fee>0?'<p>The end buyer pays $'+m(b)+' and you keep $'+m(fee)+'.</p>':'<p><b>No fee — the end buyer price is at or below your contract price. Renegotiate.</b></p>');
   document.getElementById('out').style.display='block';
 }
