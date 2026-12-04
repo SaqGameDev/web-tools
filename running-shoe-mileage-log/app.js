@@ -19,7 +19,7 @@ function addRun(){var km=+document.getElementById('km').value||0, shoe=document.
 function clearRuns(){if(confirm('Clear the whole run log?')){localStorage.removeItem('wt_runs'); renderRN();}}
 function renderRN(){var r=RN();
   var byShoe={}; r.forEach(function(x){byShoe[x.shoe]=(byShoe[x.shoe]||0)+x.km;});
-  var totals=Object.keys(byShoe).map(function(s){var warn=byShoe[s]>=500?' — RETIRE SOON (500km+)':byShoe[s]>=400?' — getting close to retirement':''; return '<p><b>'+s+': '+byShoe[s].toFixed(1)+' km</b>'+warn+'</p>';}).join('');
+  var totals=Object.keys(byShoe).map(function(s){var warn=byShoe[s]>=500?' — RETIRE SOON (500km+)':byShoe[s]>=400?' — getting close to retirement':''; return '<p style="font-size:24px"><b>'+s+': '+byShoe[s].toFixed(1)+' km</b>'+warn+'</p>';}).join('');
   document.getElementById('out').innerHTML='<h3>'+r.length+' run(s) logged</h3>'+totals
     +r.slice(-5).reverse().map(function(x){return '<p>'+x.d+' — '+x.shoe+' — '+x.km+' km</p>';}).join('');
   document.getElementById('out').style.display='block';}

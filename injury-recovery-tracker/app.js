@@ -18,7 +18,7 @@ function renderIH(){var h=IH();
   var avg=h.length?h.reduce(function(s,x){return s+x.p;},0)/h.length:0;
   var done=h.filter(function(x){return x.done.indexOf('Yes')===0;}).length;
   var trend=h.length>1?(h[h.length-1].p-h[0].p):0;
-  document.getElementById('out').innerHTML='<h3>'+h.length+' day(s) logged — average pain <b>'+avg.toFixed(1)+'/10</b> — '+done+' full rehab day(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">'+h.length+' day(s) logged — average pain <b>'+avg.toFixed(1)+'/10</b> — '+done+' full rehab day(s)</h3>'
     +(h.length>1?'<p>Pain change since day one: '+(trend>0?'+'+trend:trend)+' points.</p>':'')
     +h.map(function(x){return '<p>'+x.d+' — pain '+x.p+'/10 — '+x.done+'</p>';}).join('');
   document.getElementById('out').style.display='block';}

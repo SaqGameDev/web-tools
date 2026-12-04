@@ -20,7 +20,7 @@ function clearWeek(){if(confirm('Clear the whole week?')){localStorage.removeIte
 function renderWK(){var w=WK();
   var days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
   var total=days.reduce(function(s,d){return s+(w[d]?w[d].length:0);},0);
-  document.getElementById('preview').innerHTML='<h3>THIS WEEK — '+total+' plan(s)</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">THIS WEEK — '+total+' plan(s)</h3>'
     +days.map(function(d){return '<p><b>'+d+':</b> '+(w[d]?w[d].join(' • '):'—')+'</p>';}).join('');
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display=total?'inline-block':'none';}

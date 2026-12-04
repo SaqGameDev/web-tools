@@ -18,7 +18,7 @@ function addItem(){var it=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; renderDS();}
 function clearSchedule(){if(confirm('Clear the whole schedule?')){localStorage.removeItem('wt_schedule'); renderDS();}}
 function renderDS(){var d=DS().sort(function(a,b){return a.t<b.t?-1:1;});
-  document.getElementById('preview').innerHTML='<h3>TOMORROW — '+d.length+' item(s)</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">TOMORROW — '+d.length+' item(s)</h3>'
     +d.map(function(x){return '<p><b>'+x.t+'</b> — '+x.it+'</p>';}).join('');
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display=d.length?'inline-block':'none';}

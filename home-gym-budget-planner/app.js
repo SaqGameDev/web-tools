@@ -19,14 +19,15 @@ var GEAR=[
  {n:'Kettlebell 16kg', p:60, e:false},
  {n:'Squat rack', p:300, e:false},
  {n:'Barbell + plates', p:350, e:false}];
+function m(n){return n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function planGym(){
   var budget=+document.getElementById('budget').value||0;
   if(budget<=0){alert('Enter a budget.');return;}
   var rows='', total=0, remaining=budget;
   GEAR.forEach(function(g){
-    if(g.p<=remaining){rows+='<p>BUY: '+g.n+' — $'+g.p+'</p>'; total+=g.p; remaining-=g.p;}
-    else {rows+='<p class="muted">Later: '+g.n+' — $'+g.p+'</p>';}
+    if(g.p<=remaining){rows+='<p>BUY: '+g.n+' — $'+m(g.p)+'</p>'; total+=g.p; remaining-=g.p;}
+    else {rows+='<p class="muted">Later: '+g.n+' — $'+m(g.p)+'</p>';}
   });
-  document.getElementById('out').innerHTML='<h3>Budget $'+budget+' — spend $'+total+', keep $'+remaining+' in pocket</h3>'+rows+'<p class="muted">Essentials first: dumbbells, bands, mat and pull-up bar cover most workouts.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Budget $'+m(budget)+' — spend $'+m(total)+', keep $'+m(remaining)+' in pocket</h3>'+rows+'<p class="muted">Essentials first: dumbbells, bands, mat and pull-up bar cover most workouts.</p>';
   document.getElementById('out').style.display='block';
 }

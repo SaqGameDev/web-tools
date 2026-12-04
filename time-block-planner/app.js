@@ -22,7 +22,7 @@ function renderTB(){var b=TB().sort(function(x,y){return toMin(x.s)-toMin(y.s);}
   var total=b.reduce(function(s,x){return s+(toMin(x.e)-toMin(x.s));},0);
   var overlap='';
   for(var i=1;i<b.length;i++){if(toMin(b[i].s)<toMin(b[i-1].e)){overlap='<p><b>Overlap:</b> '+b[i].t+' starts before '+b[i-1].t+' ends.</p>'; break;}}
-  document.getElementById('out').innerHTML='<h3>'+b.length+' block(s) — '+Math.floor(total/60)+'h '+total%60+'m planned</h3>'+overlap
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+b.length+' block(s) — '+Math.floor(total/60)+'h '+total%60+'m planned</h3>'+overlap
     +b.map(function(x){return '<p>'+x.s+'–'+x.e+' — '+x.t+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderTB();

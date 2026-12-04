@@ -23,6 +23,6 @@ function buildWarmup(){
   var mins=+document.getElementById('mins').value||5;
   var count=mins===5?4:8;
   var rows=WARM.slice(0,count).map(function(s,i){return '<p>'+(i+1)+'. '+s+'</p>';}).join('');
-  document.getElementById('out').innerHTML='<h3>YOUR '+mins+'-MINUTE PRE-RUN WARM-UP</h3>'+rows+'<p class="muted">Then start the run slowly for the first kilometre.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">YOUR '+mins+'-MINUTE PRE-RUN WARM-UP</h3>'+rows+'<p class="muted">Then start the run slowly for the first kilometre.</p>';
   document.getElementById('out').style.display='block';
 }
