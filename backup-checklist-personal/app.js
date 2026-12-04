@@ -15,6 +15,6 @@ function showBackup(){
   var boxes=document.querySelectorAll('.bc');
   var done=0; boxes.forEach(function(b){if(b.checked)done++;});
   var total=boxes.length;
-  document.getElementById('out').innerHTML='<h3>BACKUP</h3><p>'+done+' of '+total+' checks done — '+checkProgress(done, total)+'%.</p>';
+  document.getElementById('out').innerHTML='<h3>BACKUP</h3><p style="font-size:26px">'+done+' of '+total+' checks done — '+checkProgress(done, total)+'%.</p>';
   document.getElementById('out').style.display='block';
 }

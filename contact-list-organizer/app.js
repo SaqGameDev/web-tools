@@ -19,6 +19,6 @@ function addContact(){
   if(!name||!phone||!email){alert('Fill in name, phone and email.');return;}
   var list=loadContacts(); list.push({name:name, phone:phone, email:email});
   localStorage.setItem('wt_contacts', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>CONTACTS</h3><p>'+list.length+' contact(s) in your list.</p><p>Latest: '+name+' — '+phone+'.</p>';
+  document.getElementById('out').innerHTML='<h3>CONTACTS</h3><p style="font-size:24px">'+list.length+' contact(s) in your list.</p><p>Latest: '+name+' — '+phone+'.</p>';
   document.getElementById('out').style.display='block';
 }

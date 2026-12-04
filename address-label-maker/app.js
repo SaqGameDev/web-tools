@@ -18,7 +18,7 @@ function makeAddressLabel(){
   var street=document.getElementById('street').value.trim();
   var city=document.getElementById('city').value.trim();
   if(!name||!street||!city){alert('Fill in name, street and city.');return;}
-  document.getElementById('out').innerHTML='<h3>ADDRESS LABEL</h3><p>'+addressLabel(name, street, city).replace(/\n/g,'<br>')+'</p>';
+  document.getElementById('out').innerHTML='<h3>ADDRESS LABEL</h3><p style="font-size:24px">'+addressLabel(name, street, city).replace(/\n/g,'<br>')+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

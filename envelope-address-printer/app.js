@@ -17,7 +17,7 @@ function makeEnvelope(){
   var from=document.getElementById('from').value.trim();
   var to=document.getElementById('to').value.trim();
   if(!from||!to){alert('Fill in sender and recipient.');return;}
-  document.getElementById('out').innerHTML='<h3>ENVELOPE</h3><p>'+envelopeText(from, to).replace(/\n/g,'<br>')+'</p>';
+  document.getElementById('out').innerHTML='<h3>ENVELOPE</h3><p style="font-size:24px">'+envelopeText(from, to).replace(/\n/g,'<br>')+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

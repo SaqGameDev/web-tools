@@ -11,6 +11,7 @@ window.WT = {
 
 
 function loadInventory(){try{return JSON.parse(localStorage.getItem('wt_inventory')||'[]');}catch(e){return [];}}
+function m(v,d){return Number(v).toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});}
 function inventoryValue(items){
   var total=0;
   items.forEach(function(i){total+=i.qty*i.price;});
@@ -23,6 +24,6 @@ function addInventoryItem(){
   if(!name||isNaN(qty)||isNaN(price)){alert('Fill in item, quantity and price.');return;}
   var list=loadInventory(); list.push({name:name, qty:qty, price:price});
   localStorage.setItem('wt_inventory', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>INVENTORY</h3><p>'+list.length+' item(s) — total value <b>'+inventoryValue(list)+'</b>.</p><p>Latest: '+name+' x'+qty+' at '+price+' each.</p>';
+  document.getElementById('out').innerHTML='<h3>INVENTORY</h3><p style="font-size:24px">'+list.length+' item(s) — total value <b>'+m(inventoryValue(list),2)+'</b>.</p><p>Latest: '+name+' x'+qty+' at '+m(price,2)+' each.</p>';
   document.getElementById('out').style.display='block';
 }

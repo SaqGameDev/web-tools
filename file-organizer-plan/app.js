@@ -21,6 +21,6 @@ function makeFolderPlan(){
   var kinds=document.getElementById('kinds').value.split(',').map(function(k){return k.trim();}).filter(function(k){return k;});
   if(!kinds.length){alert('List what you store.');return;}
   var folders=folderPlan(kinds);
-  document.getElementById('out').innerHTML='<h3>FOLDER PLAN</h3><ol><li>'+folders.join('</li><li>')+'</li></ol><p>Sort every file into its folder, then delete the duplicates.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FOLDER PLAN</h3><ol><li>'+folders.join('</li><li>')+'</li></ol><p>Sort every file into its folder, then delete the duplicates.</p>';
   document.getElementById('out').style.display='block';
 }

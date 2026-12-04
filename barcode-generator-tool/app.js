@@ -14,6 +14,6 @@ function makeBarcode(){
   var code=document.getElementById('code').value.trim();
   if(!code){alert('Fill in the product code.');return;}
   var img='https://barcode.tec-it.com/barcode.ashx?data='+encodeURIComponent(code)+'&code=Code128';
-  document.getElementById('out').innerHTML='<h3>BARCODE — '+code+'</h3><p><img src="'+img+'" alt="Barcode for '+code+'"></p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BARCODE — '+code+'</h3><p><img src="'+img+'" alt="Barcode for '+code+'"></p>';
   document.getElementById('out').style.display='block';
 }
