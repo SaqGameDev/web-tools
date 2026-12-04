@@ -11,6 +11,7 @@ window.WT = {
 
 
 function averageSalary(list){return Math.round(list.reduce(function(a,b){return a+b;},0)/list.length*100)/100;}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function loadSalaries(){try{return JSON.parse(localStorage.getItem('wt_salaries')||'[]');}catch(e){return [];}}
 function addSalaryHistory(){
   var job=document.getElementById('job').value.trim();
@@ -18,6 +19,6 @@ function addSalaryHistory(){
   if(!job||isNaN(salary)){alert('Fill in job and salary.');return;}
   var list=loadSalaries(); list.push(salary);
   localStorage.setItem('wt_salaries', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>SALARY HISTORY</h3><p>'+list.length+' job(s) — average salary '+averageSalary(list)+'.</p><p>Latest: '+job+' ('+salary+').</p>';
+  document.getElementById('out').innerHTML='<h3>SALARY HISTORY</h3><p style="font-size:24px">'+list.length+' job(s) — average salary '+m(averageSalary(list),2)+'.</p><p>Latest: '+job+' ('+m(salary,2)+').</p>';
   document.getElementById('out').style.display='block';
 }

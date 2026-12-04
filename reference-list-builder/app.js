@@ -19,6 +19,6 @@ function addReference(){
   if(!name||!relationship||!contact){alert('Fill in name, relationship and contact.');return;}
   var list=loadReferences(); list.push({name:name, relationship:relationship, contact:contact});
   localStorage.setItem('wt_references', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>REFERENCE LIST</h3><p>'+list.length+' reference(s) on your list.</p><p>Latest: '+name+' ('+relationship+').</p>';
+  document.getElementById('out').innerHTML='<h3>REFERENCE LIST</h3><p style="font-size:24px">'+list.length+' reference(s) on your list.</p><p>Latest: '+name+' ('+relationship+').</p>';
   document.getElementById('out').style.display='block';
 }

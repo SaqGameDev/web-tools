@@ -16,7 +16,7 @@ function makeThankYou(){
   var company=document.getElementById('company').value.trim();
   var role=document.getElementById('role').value.trim();
   if(!name||!interviewer||!company||!role){alert('Fill in name, interviewer, company and role.');return;}
-  document.getElementById('out').innerHTML='<h3>THANK YOU NOTE (DRAFT)</h3><p>Dear '+interviewer+',</p><p>Thank you for interviewing me for the '+role+' role at '+company+'. I enjoyed our talk and I am keen to join your team.</p><p>Best wishes, '+name+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">THANK YOU NOTE (DRAFT)</h3><p>Dear '+interviewer+',</p><p>Thank you for interviewing me for the '+role+' role at '+company+'. I enjoyed our talk and I am keen to join your team.</p><p>Best wishes, '+name+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

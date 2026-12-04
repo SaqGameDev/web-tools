@@ -19,6 +19,6 @@ function addRecruiter(){
   if(!recruiter||!company){alert('Fill in recruiter and company.');return;}
   var list=loadRecruiters(); list.push({recruiter:recruiter, company:company, note:note});
   localStorage.setItem('wt_recruiters', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>RECRUITER LOG</h3><p>'+list.length+' contact(s) logged.</p><p>Latest: '+recruiter+' at '+company+'.</p>';
+  document.getElementById('out').innerHTML='<h3>RECRUITER LOG</h3><p style="font-size:24px">'+list.length+' contact(s) logged.</p><p>Latest: '+recruiter+' at '+company+'.</p>';
   document.getElementById('out').style.display='block';
 }

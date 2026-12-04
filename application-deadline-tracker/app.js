@@ -21,6 +21,6 @@ function addDeadline(){
   var list=loadDeadlines(); list.push({company:company, role:role, deadline:deadline});
   localStorage.setItem('wt_deadlines', JSON.stringify(list));
   var today=new Date().toISOString().slice(0,10);
-  document.getElementById('out').innerHTML='<h3>APPLICATION DEADLINES</h3><p>'+list.length+' deadline(s) tracked.</p><p>Latest: '+company+' — '+role+', due '+deadline+' ('+daysUntil(today, deadline)+' days left).</p>';
+  document.getElementById('out').innerHTML='<h3>APPLICATION DEADLINES</h3><p style="font-size:24px">'+list.length+' deadline(s) tracked.</p><p>Latest: '+company+' — '+role+', due '+deadline+' ('+daysUntil(today, deadline)+' days left).</p>';
   document.getElementById('out').style.display='block';
 }

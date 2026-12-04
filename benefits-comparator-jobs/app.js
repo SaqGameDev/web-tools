@@ -11,10 +11,11 @@ window.WT = {
 
 
 function totalValue(salary, benefits){return Math.round((salary+benefits)*100)/100;}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function compareBenefits(){
   var a=totalValue(parseFloat(document.getElementById('salaryA').value)||0, parseFloat(document.getElementById('benefitsA').value)||0);
   var b=totalValue(parseFloat(document.getElementById('salaryB').value)||0, parseFloat(document.getElementById('benefitsB').value)||0);
   var winner=a>b?'Offer A':(b>a?'Offer B':'Both equal');
-  document.getElementById('out').innerHTML='<h3>BENEFITS COMPARISON</h3><p>Offer A total: '+a+'. Offer B total: '+b+'. Best: <b>'+winner+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>BENEFITS COMPARISON</h3><p style="font-size:24px">Offer A total: '+m(a,2)+'. Offer B total: '+m(b,2)+'. Best: <b>'+winner+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }
