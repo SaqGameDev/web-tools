@@ -19,7 +19,7 @@ function addSlot(){var day=document.getElementById('day').value;
 function clearSchedule(){if(confirm('Clear the whole schedule?')){localStorage.removeItem('wt_uploads'); renderSchedule();}}
 function renderSchedule(){var a=US();
   var channel=document.getElementById('channel').value.trim()||'Channel';
-  document.getElementById('out').innerHTML='<h3>UPLOAD SCHEDULE — '+channel+' ('+a.length+' upload(s) per week)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">UPLOAD SCHEDULE — '+channel+' ('+a.length+' upload(s) per week)</h3>'
     +a.map(function(s){return '<p>'+s.day+' at '+s.time+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

@@ -21,7 +21,7 @@ function addQuizQ(){var q=document.getElementById('q').value.trim();
 function clearQuiz(){if(confirm('Clear the whole quiz?')){localStorage.removeItem('wt_quiz'); renderQuiz();}}
 function renderQuiz(){var a=QZ();
   var title=document.getElementById('title').value.trim()||'Quiz';
-  document.getElementById('out').innerHTML='<h3>QUIZ — '+title+' ('+a.length+' question(s))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">QUIZ — '+title+' ('+a.length+' question(s))</h3>'
     +a.map(function(q,i){return '<p>'+(i+1)+'. '+q.q+'<br>A) '+q.opts.A+' B) '+q.opts.B+' C) '+q.opts.C+' D) '+q.opts.D+' <b>[Answer: '+q.correct+']</b></p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

@@ -20,7 +20,7 @@ function addCard(){var front=document.getElementById('front').value.trim();
 function clearDeck(){if(confirm('Clear the whole deck?')){localStorage.removeItem('wt_flashcards'); renderDeck();}}
 function renderDeck(){var a=FD();
   var deck=document.getElementById('deck').value.trim()||'Deck';
-  document.getElementById('out').innerHTML='<h3>FLASHCARD DECK — '+deck+' ('+a.length+' card(s))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FLASHCARD DECK — '+deck+' ('+a.length+' card(s))</h3>'
     +a.map(function(c,i){return '<p>'+(i+1)+'. <b>Q:</b> '+c.front+' — <b>A:</b> '+c.back+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderDeck();

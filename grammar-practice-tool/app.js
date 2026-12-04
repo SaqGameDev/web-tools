@@ -11,6 +11,7 @@ window.WT = {
 
 
 function GR(){try{return JSON.parse(localStorage.getItem('wt_grammar')||'[]');}catch(e){return [];}}
+function heroH(t){return '<h3 style="font-size:24px">'+t+'</h3>';}
 function grammarScore(attempt, correct){return attempt.trim().toLowerCase()===correct.trim().toLowerCase();}
 function addGrammar(){var s=document.getElementById('sentence').value.trim();
   var c=document.getElementById('correct').value.trim();
@@ -22,11 +23,11 @@ function checkGrammarUI(){var attempt=document.getElementById('attempt').value.t
   var a=GR();
   if(!attempt||!a.length){alert('Add a practice item and type your correction first.');return;}
   var correct=a[a.length-1].c;
-  document.getElementById('out').innerHTML='<h3>GRAMMAR</h3><p>You wrote: '+attempt+'</p><p>'+(grammarScore(attempt, correct)?'Correct!':'Not yet — the correction is <b>'+correct+'</b>.')+'</p>';
+  document.getElementById('out').innerHTML=heroH('GRAMMAR')+'<p>You wrote: '+attempt+'</p><p>'+(grammarScore(attempt, correct)?'Correct!':'Not yet — the correction is <b>'+correct+'</b>.')+'</p>';
   document.getElementById('out').style.display='block';}
 function clearGrammar(){if(confirm('Clear all items?')){localStorage.removeItem('wt_grammar'); renderGrammar();}}
 function renderGrammar(){var a=GR();
-  document.getElementById('out').innerHTML='<h3>GRAMMAR PRACTICE — '+a.length+' item(s)</h3>'
+  document.getElementById('out').innerHTML=heroH('GRAMMAR PRACTICE — '+a.length+' item(s)')
     +a.map(function(g){return '<p>'+g.s+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderGrammar();

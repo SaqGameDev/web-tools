@@ -19,7 +19,7 @@ function addVocab(){var word=document.getElementById('word').value.trim();
   document.getElementById('word').value=''; document.getElementById('meaning').value=''; document.getElementById('example').value=''; renderVocab();}
 function clearVocab(){if(confirm('Clear the whole deck?')){localStorage.removeItem('wt_vocab'); renderVocab();}}
 function renderVocab(){var a=VB();
-  document.getElementById('out').innerHTML='<h3>VOCABULARY — '+a.length+' word(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VOCABULARY — '+a.length+' word(s)</h3>'
     +a.map(function(w){return '<p><b>'+w.word+':</b> '+w.meaning+(w.example?' — "'+w.example+'"':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderVocab();

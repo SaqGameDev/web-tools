@@ -20,7 +20,7 @@ function addVideo(){var video=document.getElementById('video').value.trim();
 function clearCalendar(){if(confirm('Clear the whole calendar?')){localStorage.removeItem('wt_calendar'); renderCalendar();}}
 function renderCalendar(){var a=CC().sort(function(x,y){return x.date<y.date?-1:1;});
   var month=document.getElementById('month').value||'';
-  document.getElementById('out').innerHTML='<h3>CONTENT CALENDAR — '+month+' ('+a.length+' video(s))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CONTENT CALENDAR — '+month+' ('+a.length+' video(s))</h3>'
     +a.map(function(v){return '<p>'+v.date+': '+v.video+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

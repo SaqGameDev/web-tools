@@ -17,6 +17,6 @@ function checkTimes(){
   var answer=parseInt(document.getElementById('answer').value,10);
   if(isNaN(by)||isNaN(answer)){alert('Enter a number to multiply by and your answer.');return;}
   var correct=multiply(table, by);
-  document.getElementById('out').innerHTML='<h3>TIMES TABLES</h3><p>'+table+' x '+by+' = '+correct+'.</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'. Try again.')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TIMES TABLES</h3><p>'+table+' x '+by+' = '+correct+'.</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'. Try again.')+'</p>';
   document.getElementById('out').style.display='block';
 }

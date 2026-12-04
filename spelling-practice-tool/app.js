@@ -11,6 +11,7 @@ window.WT = {
 
 
 function SP(){try{return JSON.parse(localStorage.getItem('wt_spelling')||'[]');}catch(e){return [];}}
+function heroH(t){return '<h3 style="font-size:24px">'+t+'</h3>';}
 function checkSpelling(attempt, correct){return attempt.trim().toLowerCase()===correct.trim().toLowerCase();}
 function addSpellingWord(){var w=document.getElementById('word').value.trim();
   if(!w){alert('Enter a word.');return;}
@@ -21,10 +22,10 @@ function checkSpellingUI(){var attempt=document.getElementById('attempt').value.
   var a=SP();
   if(!attempt||!a.length){alert('Add a word and type your spelling first.');return;}
   var correct=a[a.length-1];
-  document.getElementById('out').innerHTML='<h3>SPELLING</h3><p>You wrote: '+attempt+'</p><p>'+(checkSpelling(attempt, correct)?'Correct!':'Not yet — the word is <b>'+correct+'</b>.')+'</p>';
+  document.getElementById('out').innerHTML=heroH('SPELLING')+'<p>You wrote: '+attempt+'</p><p>'+(checkSpelling(attempt, correct)?'Correct!':'Not yet — the word is <b>'+correct+'</b>.')+'</p>';
   document.getElementById('out').style.display='block';}
 function clearSpelling(){if(confirm('Clear the word list?')){localStorage.removeItem('wt_spelling'); renderSpelling();}}
 function renderSpelling(){var a=SP();
-  document.getElementById('out').innerHTML='<h3>SPELLING LIST — '+a.length+' word(s)</h3><p>'+a.join(', ')+'</p>';
+  document.getElementById('out').innerHTML=heroH('SPELLING LIST — '+a.length+' word(s)')+'<p>'+a.join(', ')+'</p>';
   document.getElementById('out').style.display='block';}
 renderSpelling();

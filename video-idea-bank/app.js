@@ -11,6 +11,7 @@ window.WT = {
 
 
 function IB(){try{return JSON.parse(localStorage.getItem('wt_ideabank')||'[]');}catch(e){return [];}}
+function heroH(t){return '<h3 style="font-size:24px">'+t+'</h3>';}
 function pickIdea(bank, cat){var list=bank.filter(function(i){return i.cat===cat;}); return list.length?list[0].idea:null;}
 function addIdea(){var idea=document.getElementById('idea').value.trim();
   if(!idea){alert('Enter an idea.');return;}
@@ -20,11 +21,11 @@ function addIdea(){var idea=document.getElementById('idea').value.trim();
 function pickIdeaUI(){var a=IB();
   var cat=document.getElementById('pickCat').value;
   var idea=pickIdea(a, cat);
-  document.getElementById('out').innerHTML='<h3>IDEA — '+cat+'</h3><p>'+(idea||'No ideas in this category yet — add one above.')+'</p>';
+  document.getElementById('out').innerHTML=heroH('IDEA — '+cat)+'<p>'+(idea||'No ideas in this category yet — add one above.')+'</p>';
   document.getElementById('out').style.display='block';}
 function clearIdeas(){if(confirm('Clear the whole bank?')){localStorage.removeItem('wt_ideabank'); renderBank();}}
 function renderBank(){var a=IB();
-  document.getElementById('out').innerHTML='<h3>VIDEO IDEA BANK — '+a.length+' idea(s)</h3>'
+  document.getElementById('out').innerHTML=heroH('VIDEO IDEA BANK — '+a.length+' idea(s)')
     +a.map(function(i){return '<p>['+i.cat+'] '+i.idea+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBank();
