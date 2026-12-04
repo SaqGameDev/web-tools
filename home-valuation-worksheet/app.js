@@ -18,8 +18,9 @@ function valueHome(){
   if(comps.length===0||sqft<=0){alert('Enter comps and your home size.');return;}
   var avg=comps.reduce(function(s,c){return s+(c.sqft>0?c.price/c.sqft:0);},0)/comps.length;
   var est=avg*sqft;
-  document.getElementById('out').innerHTML='<h3>Average sold price: $'+avg.toFixed(2)+' per sq ft</h3>'
-    +comps.map(function(c){return '<p>'+c.n+': $'+c.price.toLocaleString()+' / '+c.sqft+' sq ft = $'+(c.sqft>0?(c.price/c.sqft).toFixed(2):'—')+'/sq ft</p>';}).join('')
-    +'<p><b>Your home estimate: $'+Math.round(est).toLocaleString()+'</b> ('+sqft+' sq ft × $'+avg.toFixed(2)+')</p>';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Average sold price: $'+avg.toFixed(2)+' per sq ft</h3>'
+    +comps.map(function(c){return '<p>'+c.n+': $'+m(c.price)+' / '+c.sqft+' sq ft = $'+(c.sqft>0?(c.price/c.sqft).toFixed(2):'—')+'/sq ft</p>';}).join('')
+    +'<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Your home estimate: $'+Math.round(est).toLocaleString()+'</p><p>('+sqft+' sq ft × $'+avg.toFixed(2)+')</p>';
   document.getElementById('out').style.display='block';
 }
