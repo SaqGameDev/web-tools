@@ -24,7 +24,7 @@ function pickQuestionUI(){var a=QB();
   document.getElementById('out').style.display='block';}
 function clearQuestions(){if(confirm('Clear the whole bank?')){localStorage.removeItem('wt_qbank'); renderBank();}}
 function renderBank(){var a=QB();
-  document.getElementById('out').innerHTML='<h3>QUESTION BANK — '+a.length+' question(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">QUESTION BANK — '+a.length+' question(s)</h3>'
     +a.map(function(q){return '<p>['+q.topic+'] '+q.q+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBank();

@@ -25,7 +25,7 @@ function buildChart(){
   var steps=parseInt(document.getElementById('transpose').value,10)||0;
   if(!chords.length){alert('Enter at least one chord.');return;}
   var shown=chords.map(function(c){return transposeChord(c, steps);});
-  document.getElementById('out').innerHTML='<h3>CHORD CHART — '+title+(steps?' (transposed '+steps+')':'')+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CHORD CHART — '+title+(steps?' (transposed '+steps+')':'')+'</h3>'
     +'<p style="font-size:22px">'+shown.join('  ')+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';

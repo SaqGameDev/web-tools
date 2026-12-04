@@ -11,6 +11,7 @@ window.WT = {
 
 
 function LO(){try{return JSON.parse(localStorage.getItem('wt_lyrics')||'[]');}catch(e){return [];}}
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function wordCount(text){return text.trim().split(/\s+/).filter(Boolean).length;}
 function saveLyrics(){var title=document.getElementById('title').value.trim();
   var lyrics=document.getElementById('lyrics').value.trim();
@@ -20,7 +21,7 @@ function saveLyrics(){var title=document.getElementById('title').value.trim();
   document.getElementById('title').value=''; document.getElementById('lyrics').value=''; renderLyrics();}
 function clearLyrics(){if(confirm('Clear all songs?')){localStorage.removeItem('wt_lyrics'); renderLyrics();}}
 function renderLyrics(){var a=LO();
-  document.getElementById('out').innerHTML='<h3>LYRICS — '+a.length+' song(s)</h3>'
-    +a.map(function(s){return '<p><b>'+s.title+'</b> — '+wordCount(s.lyrics)+' words</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LYRICS — '+a.length+' song(s)</h3>'
+    +a.map(function(s){return '<p><b>'+s.title+'</b> — '+m(wordCount(s.lyrics),0,0)+' words</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderLyrics();

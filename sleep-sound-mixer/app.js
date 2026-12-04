@@ -33,7 +33,7 @@ function startSleepMix(){
     SM.srcs.push(src);
   });
   SM.ctx=ctx;
-  document.getElementById('out').innerHTML='<h3>SLEEP MIX</h3><p>Playing — total gain '+total+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SLEEP MIX</h3><p>Playing — total gain '+total+'.</p>';
   document.getElementById('out').style.display='block';
 }
 function stopSleepMix(){SM.srcs.forEach(function(s){try{s.stop();}catch(e){}}); SM.srcs=[];}

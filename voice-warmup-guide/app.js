@@ -16,9 +16,9 @@ function renderWarmup(){
   var done=JSON.parse(localStorage.getItem('wt_warmup')||'[]');
   document.getElementById('steps').innerHTML=WARMUP.map(function(s,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleWarmup('+i+')"> '+s.name+' — '+s.mins+' min</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Warmup step: '+s.name+'" '+(on?'checked':'')+' onchange="toggleWarmup('+i+')"> '+s.name+' — '+s.mins+' min</label>';
   }).join('');
-  document.getElementById('out').innerHTML='<h3>VOICE WARMUP — '+warmupTotal(WARMUP)+' min total</h3><p>'+done.length+' of '+WARMUP.length+' steps done.'+(done.length===WARMUP.length?' Your voice is ready.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VOICE WARMUP — '+warmupTotal(WARMUP)+' min total</h3><p>'+done.length+' of '+WARMUP.length+' steps done.'+(done.length===WARMUP.length?' Your voice is ready.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleWarmup(i){

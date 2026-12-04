@@ -22,7 +22,7 @@ function clearNotes(){if(confirm('Clear all notes?')){localStorage.removeItem('w
 function renderNotes(){var a=AN();
   var cat=document.getElementById('filter').value;
   var shown=filterNotes(a, cat);
-  document.getElementById('out').innerHTML='<h3>AUDIO NOTES — '+shown.length+' of '+a.length+' shown</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">AUDIO NOTES — '+shown.length+' of '+a.length+' shown</h3>'
     +shown.map(function(n){return '<p>'+n.title+' — '+n.cat+', '+n.secs+'s</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderNotes();

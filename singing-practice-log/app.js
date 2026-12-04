@@ -11,6 +11,7 @@ window.WT = {
 
 
 function SL(){try{return JSON.parse(localStorage.getItem('wt_singing')||'[]');}catch(e){return [];}}
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function logTotal(sessions){return sessions.reduce(function(n,s){return n+s.mins;},0);}
 function addSinging(){var mins=parseFloat(document.getElementById('mins').value);
   var what=document.getElementById('what').value.trim();
@@ -20,7 +21,7 @@ function addSinging(){var mins=parseFloat(document.getElementById('mins').value)
   document.getElementById('what').value=''; renderSinging();}
 function clearSinging(){if(confirm('Clear the whole log?')){localStorage.removeItem('wt_singing'); renderSinging();}}
 function renderSinging(){var a=SL();
-  document.getElementById('out').innerHTML='<h3>SINGING PRACTICE — '+a.length+' session(s), '+logTotal(a)+' min total</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SINGING PRACTICE — '+a.length+' session(s), '+m(logTotal(a),0,1)+' min total</h3>'
     +a.map(function(s){return '<p>'+(s.date||'')+' — '+s.mins+' min: '+s.what+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderSinging();

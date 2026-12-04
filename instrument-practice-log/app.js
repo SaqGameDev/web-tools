@@ -11,6 +11,7 @@ window.WT = {
 
 
 function IL(){try{return JSON.parse(localStorage.getItem('wt_instrument')||'[]');}catch(e){return [];}}
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function logTotal(sessions){return sessions.reduce(function(n,s){return n+s.mins;},0);}
 function addInstrument(){var mins=parseFloat(document.getElementById('mins').value);
   var inst=document.getElementById('inst').value.trim();
@@ -20,7 +21,7 @@ function addInstrument(){var mins=parseFloat(document.getElementById('mins').val
   document.getElementById('piece').value=''; renderInstrument();}
 function clearInstrument(){if(confirm('Clear the whole log?')){localStorage.removeItem('wt_instrument'); renderInstrument();}}
 function renderInstrument(){var a=IL();
-  document.getElementById('out').innerHTML='<h3>INSTRUMENT PRACTICE — '+a.length+' session(s), '+logTotal(a)+' min total</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">INSTRUMENT PRACTICE — '+a.length+' session(s), '+m(logTotal(a),0,1)+' min total</h3>'
     +a.map(function(s){return '<p>'+s.inst+' — '+s.mins+' min: '+(s.piece||'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderInstrument();

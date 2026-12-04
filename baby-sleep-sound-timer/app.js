@@ -36,7 +36,7 @@ function startBabyTimer(){
   }
   BT.ctx=ctx;
   BT.timer=setTimeout(function(){stopBabyTimer();}, timerMs(mins));
-  document.getElementById('out').innerHTML='<h3>BABY SOUNDS</h3><p>Playing '+sound+' — stops after '+mins+' minutes.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BABY SOUNDS</h3><p>Playing '+sound+' — stops after '+mins+' minutes.</p>';
   document.getElementById('out').style.display='block';
 }
 function stopBabyTimer(){if(BT.timer){clearTimeout(BT.timer); BT.timer=null;} if(BT.src){try{BT.src.stop();}catch(e){} BT.src=null;}}

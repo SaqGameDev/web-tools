@@ -11,6 +11,7 @@ window.WT = {
 
 
 function SS(){try{return JSON.parse(localStorage.getItem('wt_song')||'[]');}catch(e){return [];}}
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function songTotalBars(sections){return sections.reduce(function(n,s){return n+s.bars;},0);}
 function addSection(){var bars=parseFloat(document.getElementById('bars').value);
   if(!bars){alert('Enter the number of bars.');return;}
@@ -19,7 +20,7 @@ function addSection(){var bars=parseFloat(document.getElementById('bars').value)
   renderSong();}
 function clearSong(){if(confirm('Clear the whole song?')){localStorage.removeItem('wt_song'); renderSong();}}
 function renderSong(){var a=SS();
-  document.getElementById('out').innerHTML='<h3>SONG STRUCTURE — '+songTotalBars(a)+' bars total</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SONG STRUCTURE — '+m(songTotalBars(a),0,1)+' bars total</h3>'
     +a.map(function(s,i){return '<p>'+(i+1)+'. '+s.name+' — '+s.bars+' bars</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}
