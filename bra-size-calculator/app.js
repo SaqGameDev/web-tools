@@ -20,6 +20,6 @@ function showBraSize(){
   var band=parseFloat(document.getElementById('band').value);
   var bust=parseFloat(document.getElementById('bust').value);
   if(isNaN(band)||isNaN(bust)||bust<=band){alert('Enter band and bust — bust must be bigger than band.');return;}
-  document.getElementById('out').innerHTML='<h3>BRA SIZE</h3><p>Your size is <b>'+braSize(band, bust)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BRA SIZE</h3><p>Your size is <b>'+braSize(band, bust)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

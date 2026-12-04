@@ -17,6 +17,6 @@ function showShoeSize(){
   var us=parseFloat(document.getElementById('size').value);
   if(isNaN(us)){alert('Enter a US size.');return;}
   var c=shoeConvert(us);
-  document.getElementById('out').innerHTML='<h3>SHOE SIZE</h3><p>US <b>'+c.us+'</b> = UK <b>'+c.uk+'</b> = EU <b>'+c.eu+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHOE SIZE</h3><p>US <b>'+c.us+'</b> = UK <b>'+c.uk+'</b> = EU <b>'+c.eu+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

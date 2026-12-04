@@ -22,6 +22,6 @@ function sunTimes(month){
 function showSunTimes(){
   var month=parseInt(document.getElementById('month').value,10);
   var t=sunTimes(month);
-  document.getElementById('out').innerHTML='<h3>SUNRISE AND SUNSET — ISLAMABAD</h3><p>Sunrise <b>'+t.sunrise+'</b>, sunset <b>'+t.sunset+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SUNRISE AND SUNSET — ISLAMABAD</h3><p>Sunrise <b>'+t.sunrise+'</b>, sunset <b>'+t.sunset+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

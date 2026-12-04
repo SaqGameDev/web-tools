@@ -28,6 +28,6 @@ function moonPhase(dateStr){
 function showMoon(){
   var date=document.getElementById('date').value;
   if(!date){alert('Pick a date.');return;}
-  document.getElementById('out').innerHTML='<h3>MOON PHASE</h3><p>On '+date+' the moon is <b>'+moonPhase(date)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MOON PHASE</h3><p>On '+date+' the moon is <b>'+moonPhase(date)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

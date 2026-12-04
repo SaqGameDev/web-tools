@@ -18,6 +18,6 @@ function showRingSize(){
   var us=parseFloat(document.getElementById('size').value);
   if(isNaN(us)){alert('Enter a US size.');return;}
   var c=ringConvert(us);
-  document.getElementById('out').innerHTML='<h3>RING SIZE</h3><p>US <b>'+c.us+'</b> = EU <b>'+c.eu+'</b> = <b>'+c.mm+' mm</b> around.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">RING SIZE</h3><p>US <b>'+c.us+'</b> = EU <b>'+c.eu+'</b> = <b>'+c.mm+' mm</b> around.</p>';
   document.getElementById('out').style.display='block';
 }

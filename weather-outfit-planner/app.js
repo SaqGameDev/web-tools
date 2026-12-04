@@ -20,6 +20,6 @@ function outfitFor(temp){
 function showOutfit(){
   var temp=parseFloat(document.getElementById('temp').value);
   if(isNaN(temp)){alert('Enter a temperature.');return;}
-  document.getElementById('out').innerHTML='<h3>OUTFIT FOR '+temp+'C</h3><p>'+outfitFor(temp)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">OUTFIT FOR '+temp+'C</h3><p>'+outfitFor(temp)+'</p>';
   document.getElementById('out').style.display='block';
 }

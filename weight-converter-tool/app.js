@@ -16,6 +16,6 @@ function weightConvert(kg){
 function showWeight(){
   var kg=parseFloat(document.getElementById('kg').value);
   if(isNaN(kg)){alert('Enter a weight in kg.');return;}
-  document.getElementById('out').innerHTML='<h3>WEIGHT</h3><p>'+kg+' kg = <b>'+weightConvert(kg)+' lb</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WEIGHT</h3><p>'+kg+' kg = <b>'+weightConvert(kg)+' lb</b>.</p>';
   document.getElementById('out').style.display='block';
 }

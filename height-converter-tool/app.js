@@ -18,6 +18,6 @@ function showHeight(){
   var cm=parseFloat(document.getElementById('cm').value);
   if(isNaN(cm)){alert('Enter a height in cm.');return;}
   var h=heightConvert(cm);
-  document.getElementById('out').innerHTML='<h3>HEIGHT</h3><p>'+cm+' cm = <b>'+h.ft+' ft '+h.inch+' in</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HEIGHT</h3><p>'+cm+' cm = <b>'+h.ft+' ft '+h.inch+' in</b>.</p>';
   document.getElementById('out').style.display='block';
 }
