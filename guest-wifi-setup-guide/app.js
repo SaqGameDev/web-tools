@@ -21,6 +21,6 @@ function guestSteps(){
 }
 function showGuestSteps(){
   var steps=guestSteps();
-  document.getElementById('out').innerHTML='<h3>GUEST WIFI SETUP GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GUEST WIFI SETUP GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

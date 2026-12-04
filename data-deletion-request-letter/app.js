@@ -18,6 +18,6 @@ function buildDeletionLetter(){
   var name=document.getElementById('name').value.trim();
   if(!company||!name){alert('Fill in the company and your name.');return;}
   var letter=deletionLetter(company, name);
-  document.getElementById('out').innerHTML='<h3>DATA DELETION REQUEST</h3><p>'+letter.replace(/\n/g, '<br>')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DATA DELETION REQUEST</h3><p>'+letter.replace(/\n/g, '<br>')+'</p>';
   document.getElementById('out').style.display='block';
 }

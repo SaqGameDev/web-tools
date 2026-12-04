@@ -21,6 +21,6 @@ function migrationSteps(){
 }
 function showMigrationSteps(){
   var steps=migrationSteps();
-  document.getElementById('out').innerHTML='<h3>PASSWORD MANAGER MIGRATION PLAN</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PASSWORD MANAGER MIGRATION PLAN</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

@@ -21,6 +21,6 @@ function routerSteps(){
 }
 function showRouterSteps(){
   var steps=routerSteps();
-  document.getElementById('out').innerHTML='<h3>ROUTER PASSWORD GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ROUTER PASSWORD GUIDE</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

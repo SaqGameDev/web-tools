@@ -17,6 +17,6 @@ function addOldAccount(){
   if(!account){alert('Type the old account to close.');return;}
   var list=loadOldAccounts(); list.push(account);
   localStorage.setItem('wt_oldaccounts', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>OLD ACCOUNT CLEANUP</h3><p>'+list.length+' account(s) to close.</p><p>Latest: '+account+'.</p>';
+  document.getElementById('out').innerHTML='<h3>OLD ACCOUNT CLEANUP</h3><p style="font-size:24px">'+list.length+' account(s) to close.</p><p>Latest: '+account+'.</p>';
   document.getElementById('out').style.display='block';
 }
