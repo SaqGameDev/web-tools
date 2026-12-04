@@ -19,7 +19,7 @@ function makeBirthday(){
    'Funny':['Happy birthday, '+name+'! You are not old, you are a classic.','Happy birthday! Cake calories do not count today, '+name+'.','Another year older, '+name+' — and still not acting your age.'],
    'Short and sweet':['Happy birthday, '+name+'!','Have a wonderful birthday, '+name+'!','Happy birthday, '+name+' — enjoy your day!']};
   var list=msgs[tone];
-  document.getElementById('out').innerHTML='<h3>3 BIRTHDAY MESSAGES for '+name+(age?' ('+age+')':'')+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">3 BIRTHDAY MESSAGES for '+name+(age?' ('+age+')':'')+'</h3>'
     +list.map(function(m,i){return '<p>'+(i+1)+'. '+m+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }

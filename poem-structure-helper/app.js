@@ -18,7 +18,7 @@ function checkPoem(){
   var line=document.getElementById('line').value.trim();
   var n=line.split(/\s+/).filter(Boolean).reduce(function(a,w){return a+syllables(w);},0);
   document.getElementById('out').innerHTML='<h3>'+FORMS[form]+'</h3>'
-    +'<p>Your line has about <b>'+n+' syllable(s)</b>.</p>'
+    +'<p style="font-size:24px">Your line has about <b>'+n+' syllable(s)</b>.</p>'
     +(form==='haiku'?'<p>Haiku lines need 5, then 7, then 5 syllables.</p>':'');
   document.getElementById('out').style.display='block';
 }

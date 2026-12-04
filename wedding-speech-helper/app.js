@@ -15,7 +15,7 @@ function buildWeddingSpeech(){
   var couple=document.getElementById('couple').value.trim()||'the couple';
   var memory=document.getElementById('memory').value.trim();
   var quality=document.getElementById('quality').value.trim();
-  document.getElementById('preview').innerHTML='<h3>WEDDING SPEECH — '+role+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">WEDDING SPEECH — '+role+'</h3>'
     +'<p>Good evening, everyone. As the '+role.toLowerCase()+', I am honoured to speak about '+couple+'.</p>'
     +(memory?'<p>I will never forget '+memory+'.</p>':'')
     +(quality?'<p>What I admire most about them is '+quality+'.</p>':'')

@@ -17,7 +17,7 @@ function buildPress(){
   var news=document.getElementById('news').value.trim()||'';
   var quote=document.getElementById('quote').value.trim()||'';
   var contact=document.getElementById('contact').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>FOR IMMEDIATE RELEASE</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">FOR IMMEDIATE RELEASE</h3>'
     +'<h3>'+headline+'</h3>'
     +'<p>'+city+' — '+company+'</p>'
     +(news?'<p>'+news+'</p>':'')

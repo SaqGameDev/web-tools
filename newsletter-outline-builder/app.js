@@ -15,7 +15,7 @@ function buildNewsletter(){
   var news=document.getElementById('news').value.trim();
   var tip=document.getElementById('tip').value.trim();
   var event=document.getElementById('event').value.trim();
-  document.getElementById('preview').innerHTML='<h3>NEWSLETTER OUTLINE — '+title+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">NEWSLETTER OUTLINE — '+title+'</h3>'
     +'<p><b>Opening:</b> greet readers and say what is inside.</p>'
     +(news?'<p><b>News:</b> '+news+'</p>':'')
     +(tip?'<p><b>Tip:</b> '+tip+'</p>':'')

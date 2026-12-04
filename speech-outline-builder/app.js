@@ -15,7 +15,7 @@ function buildSpeech(){
   var hook=document.getElementById('hook').value.trim();
   var points=[1,2,3].map(function(i){return document.getElementById('p'+i).value.trim();}).filter(function(x){return x;});
   var close=document.getElementById('close').value.trim();
-  document.getElementById('preview').innerHTML='<h3>SPEECH OUTLINE — '+topic+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">SPEECH OUTLINE — '+topic+'</h3>'
     +'<p><b>Opening:</b> '+(hook||'greet the audience and state the topic.')+'</p>'
     +points.map(function(p,i){return '<p><b>Point '+(i+1)+':</b> '+p+'</p>';}).join('')
     +'<p><b>Close:</b> '+(close||'end with a clear call to action.')+'</p>';

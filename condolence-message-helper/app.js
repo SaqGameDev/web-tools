@@ -17,7 +17,7 @@ function makeCondolence(){
    'I am so sorry for your loss. '+name+' will be deeply missed, and I am thinking of you.',
    'Please accept my heartfelt condolences. I am here for you, today and in the weeks ahead.',
    'I was so sorry to hear about '+name+'.'+(memory?' I will always remember '+memory+'.':'')+' You are in my thoughts.'];
-  document.getElementById('out').innerHTML='<h3>3 CONDOLENCE MESSAGES</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">3 CONDOLENCE MESSAGES</h3>'
     +msgs.map(function(m,i){return '<p>'+(i+1)+'. '+m+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }

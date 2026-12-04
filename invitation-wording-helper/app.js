@@ -15,7 +15,7 @@ function buildInvite(){
   var host=document.getElementById('host').value.trim()||'us';
   var date=document.getElementById('date').value||'';
   var venue=document.getElementById('venue').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>INVITATION — '+event+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">INVITATION — '+event+'</h3>'
     +'<p>You are warmly invited to '+event+'.</p>'
     +'<p>Hosted by '+host+(date?', on '+date:'')+(venue?', at '+venue:'')+'.</p>'
     +'<p>We would love to see you there. Please let us know if you can come.</p>';

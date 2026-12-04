@@ -15,7 +15,7 @@ function buildEulogy(){
   var rel=document.getElementById('rel').value.trim();
   var quality=document.getElementById('quality').value.trim();
   var memory=document.getElementById('memory').value.trim();
-  document.getElementById('preview').innerHTML='<h3>EULOGY OUTLINE — '+name+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">EULOGY OUTLINE — '+name+'</h3>'
     +'<p><b>Opening:</b> introduce yourself'+(rel?' — '+rel:'')+' and thank everyone for coming.</p>'
     +(quality?'<p><b>Who they were:</b> '+name+' will be remembered for '+quality+'.</p>':'')
     +(memory?'<p><b>A memory:</b> '+memory+'.</p>':'')

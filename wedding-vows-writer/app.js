@@ -14,7 +14,7 @@ function buildVows(){
   var partner=document.getElementById('partner').value.trim()||'my love';
   var years=document.getElementById('years').value.trim();
   var vows=[1,2,3].map(function(i){return document.getElementById('v'+i).value.trim();}).filter(function(x){return x;});
-  document.getElementById('preview').innerHTML='<h3>WEDDING VOWS — for '+partner+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">WEDDING VOWS — for '+partner+'</h3>'
     +'<p>'+partner+', '+(years?'after '+years+' together, ':'')+'today I promise you:</p>'
     +vows.map(function(v){return '<p>• '+v+'.</p>';}).join('')
     +'<p>Today, tomorrow, and always.</p>';
