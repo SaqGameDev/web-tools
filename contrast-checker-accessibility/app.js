@@ -19,7 +19,7 @@ function checkContrast(){
   var fg=document.getElementById('fg').value, bg=document.getElementById('bg').value;
   var r=contrastRatio(fg, bg);
   var verdict=r>=7?'AAA — excellent':r>=4.5?'AA — passes for normal text':r>=3?'AA large text only — fails normal text':'Fails — too low to read';
-  document.getElementById('out').innerHTML='<h3>CONTRAST '+r.toFixed(2)+':1</h3><p>'+verdict+'</p>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CONTRAST '+r.toFixed(2)+':1</h3><p>'+verdict+'</p>'
     +'<p style="background:'+bg+';color:'+fg+';padding:12px;border-radius:8px">Sample text in your colours</p>';
   document.getElementById('out').style.display='block';
 }

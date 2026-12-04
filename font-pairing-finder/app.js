@@ -18,7 +18,7 @@ var PAIRINGS={
 function findPairing(){
   var style=document.getElementById('style').value;
   var p=PAIRINGS[style];
-  document.getElementById('out').innerHTML='<h3>FONT PAIR — '+style+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FONT PAIR — '+style+'</h3>'
     +'<p style="font-family:'+p.heading+',serif;font-size:22px">'+p.heading+' — headings</p>'
     +'<p style="font-family:'+p.body+',sans-serif">'+p.body+' — body text. The quick brown fox jumps over the lazy dog.</p>';
   document.getElementById('out').style.display='block';

@@ -15,7 +15,7 @@ function buildPoster(){
   var date=document.getElementById('date').value||'';
   var subtitle=document.getElementById('subtitle').value.trim()||'';
   var color=document.getElementById('color').value;
-  document.getElementById('out').innerHTML='<h3>POSTER</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">POSTER</h3>'
     +'<div style="background:'+color+';color:#fff;border-radius:10px;padding:32px;max-width:360px;text-align:center">'
     +'<p style="font-size:28px;font-weight:bold;margin:0">'+title+'</p>'
     +(subtitle?'<p>'+subtitle+'</p>':'')

@@ -24,7 +24,7 @@ function simulate(){
   var hex=document.getElementById('color').value.toUpperCase();
   var type=document.getElementById('type').value;
   var sim=simulateColor(hex, type);
-  document.getElementById('out').innerHTML='<h3>'+type.toUpperCase()+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+type.toUpperCase()+'</h3>'
     +'<p><span style="display:inline-block;width:24px;height:24px;background:'+hex+';border-radius:4px"></span> Original '+hex+'</p>'
     +'<p><span style="display:inline-block;width:24px;height:24px;background:'+sim+';border-radius:4px"></span> Seen as '+sim+'</p>';
   document.getElementById('out').style.display='block';

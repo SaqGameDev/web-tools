@@ -16,7 +16,7 @@ function buildFlyer(){
   var venue=document.getElementById('venue').value.trim()||'';
   var contact=document.getElementById('contact').value.trim()||'';
   var color=document.getElementById('color').value;
-  document.getElementById('out').innerHTML='<h3>FLYER</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FLYER</h3>'
     +'<div style="background:'+color+';color:#fff;border-radius:10px;padding:24px;max-width:360px;text-align:center">'
     +'<p style="font-size:24px;font-weight:bold;margin:0">'+headline+'</p>'
     +(date?'<p>'+date+'</p>':'')

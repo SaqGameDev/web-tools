@@ -20,7 +20,7 @@ function buildLogoGrid(){
     var centre=(r===mid&&c===mid);
     cells+='<div style="border:1px solid #ccc;aspect-ratio:1;display:flex;align-items:center;justify-content:center;'+(centre?'background:'+color+';color:#fff;font-weight:bold':'')+'">'+(centre?brand:'')+'</div>';
   }}
-  document.getElementById('out').innerHTML='<h3>LOGO GRID — '+brand+' ('+n+' x '+n+')</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LOGO GRID — '+brand+' ('+n+' x '+n+')</h3>'
     +'<div style="display:grid;grid-template-columns:repeat('+n+',1fr);gap:4px;max-width:320px">'+cells+'</div>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';

@@ -16,7 +16,7 @@ function buildCard(){
   var phone=document.getElementById('phone').value.trim()||'';
   var email=document.getElementById('email').value.trim()||'';
   var color=document.getElementById('color').value;
-  document.getElementById('out').innerHTML='<h3>BUSINESS CARD</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BUSINESS CARD</h3>'
     +'<div style="background:'+color+';color:#fff;border-radius:10px;padding:20px;max-width:340px">'
     +'<p style="font-size:20px;font-weight:bold;margin:0">'+name+'</p>'
     +(role?'<p style="margin:4px 0">'+role+'</p>':'')

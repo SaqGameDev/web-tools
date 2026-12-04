@@ -16,7 +16,7 @@ function genGradient(){
   var c2=document.getElementById('c2').value.toUpperCase();
   var angle=parseInt(document.getElementById('angle').value,10)||135;
   var css=gradientCSS(c1, c2, angle);
-  document.getElementById('out').innerHTML='<h3>GRADIENT</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GRADIENT</h3>'
     +'<p style="height:80px;border-radius:8px;background:'+css+'"></p>'
     +'<p><code>'+css+'</code></p>';
   document.getElementById('out').style.display='block';

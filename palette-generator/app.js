@@ -26,7 +26,7 @@ function genPalette(){
   var hsl=hexToHsl(base);
   var hues=harmony==='complementary'?[0,180]:harmony==='analogous'?[0,30,-30]:[0,120,240];
   var cols=hues.map(function(d){return hslToHex((hsl.h+d+360)%360, hsl.s, hsl.l);});
-  document.getElementById('out').innerHTML='<h3>PALETTE — '+harmony+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PALETTE — '+harmony+'</h3>'
     +cols.map(function(c){return '<p><span style="display:inline-block;width:24px;height:24px;background:'+c+';border-radius:4px;vertical-align:middle"></span> '+c+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }
