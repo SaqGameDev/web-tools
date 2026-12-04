@@ -19,7 +19,7 @@ function calcDue(){
   var due=addDays(lmp,280);
   var t2=addDays(lmp,91), t3=addDays(lmp,182);
   var now=new Date(); var weeks=Math.floor((now-lmp)/(1000*60*60*24*7));
-  document.getElementById('out').innerHTML='<h3>Due date: <b>'+fmt(due)+'</b></h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Due date: <b>'+fmt(due)+'</b></h3>'
     +'<p>Second trimester starts around '+fmt(t2)+'</p>'
     +'<p>Third trimester starts around '+fmt(t3)+'</p>'
     +'<p>Today you are about '+Math.max(0,weeks)+' weeks pregnant.</p>';

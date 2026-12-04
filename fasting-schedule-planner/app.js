@@ -20,6 +20,6 @@ function planWeek(){
     if(plan==='alt'){what=(days.indexOf(d)%2===0)?'Fast day':'Eat normally';}
     return '<p><b>'+d+':</b> '+what+(isBusy&&plan!=='16:8'?' — busy day, keep it simple':'')+'</p>';
   }).join('');
-  document.getElementById('out').innerHTML='<h3>Your '+plan+' week</h3>'+rows+'<p class="muted">Start with 2 fast days a week and build up — do not jump to daily fasting.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Your '+plan+' week</h3>'+rows+'<p class="muted">Start with 2 fast days a week and build up — do not jump to daily fasting.</p>';
   document.getElementById('out').style.display='block';
 }

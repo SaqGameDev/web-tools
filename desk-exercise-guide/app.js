@@ -23,6 +23,6 @@ function buildDesk(){
   var mins=+document.getElementById('mins').value||5;
   var count=mins===2?2:mins===5?4:6;
   var rows=DESK.slice(0,count).map(function(e,i){return '<p>'+(i+1)+'. '+e+'</p>';}).join('');
-  document.getElementById('out').innerHTML='<h3>YOUR '+mins+'-MINUTE DESK BREAK</h3>'+rows+'<p class="muted">Do one break every hour you sit.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">YOUR '+mins+'-MINUTE DESK BREAK</h3>'+rows+'<p class="muted">Do one break every hour you sit.</p>';
   document.getElementById('out').style.display='block';
 }

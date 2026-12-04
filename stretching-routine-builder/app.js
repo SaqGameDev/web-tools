@@ -19,6 +19,6 @@ function buildStretch(){
   var area=document.getElementById('area').value, mins=+document.getElementById('mins').value||10;
   var list=STRETCH[area];
   var rows=list.map(function(s,i){return '<p>'+(i+1)+'. '+s+'</p>';}).join('');
-  document.getElementById('out').innerHTML='<h3>YOUR STRETCH ROUTINE — about '+mins+' minutes</h3>'+rows+'<p class="muted">Do it once a day, ideally after sitting for a long stretch.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">YOUR STRETCH ROUTINE — about '+mins+' minutes</h3>'+rows+'<p class="muted">Do it once a day, ideally after sitting for a long stretch.</p>';
   document.getElementById('out').style.display='block';
 }

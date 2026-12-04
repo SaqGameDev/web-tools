@@ -20,7 +20,7 @@ function buildYoga(){
   var poses=YOGA[focus];
   var count=level==='beginner'?4:level==='intermediate'?5:6;
   var rows=poses.slice(0,count).map(function(p,i){return '<p>'+(i+1)+'. '+p+'</p>';}).join('');
-  document.getElementById('preview').innerHTML='<h3>YOUR ROUTINE — '+focus.toUpperCase()+' ('+level+', about '+mins+' min)</h3>'+rows+'<p class="muted">Finish with 2 minutes of slow breathing.</p>';
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">YOUR ROUTINE — '+focus.toUpperCase()+' ('+level+', about '+mins+' min)</h3>'+rows+'<p class="muted">Finish with 2 minutes of slow breathing.</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

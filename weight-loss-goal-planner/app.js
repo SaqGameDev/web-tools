@@ -10,11 +10,12 @@ window.WT = {
 };
 
 
+function m(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function planLoss(){
   var now=+document.getElementById('now').value||0, goal=+document.getElementById('goal').value||0;
   var rate=+document.getElementById('rate').value||0;
   if(now<=goal||rate<=0||rate>1){alert('Enter a goal below your current weight and a rate of 1 kg a week or less.');return;}
   var loss=now-goal, weeks=Math.ceil(loss/rate), deficit=Math.round(rate*7700/7);
-  document.getElementById('out').innerHTML='You need to lose <b>'+loss.toFixed(1)+' kg</b> — at '+rate+' kg a week that is <b>'+weeks+' weeks</b>.<br>Daily calorie deficit needed: <b>'+deficit.toLocaleString()+' calories</b> (about half from food, half from movement).';
+  document.getElementById('out').innerHTML='You need to lose <b>'+loss.toFixed(1)+' kg</b> — at '+rate+' kg a week that is <b>'+weeks+' weeks</b>.<br><p style="font-size:24px">Daily calorie deficit needed: <b>'+m(deficit,0)+' calories</b></p>(about half from food, half from movement).';
   document.getElementById('out').style.display='block';
 }

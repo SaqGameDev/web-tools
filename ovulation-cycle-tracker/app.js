@@ -17,7 +17,7 @@ function calcCycle(){
   function fmt(d){return d.toISOString().slice(0,10);}
   var lmp=new Date(v);
   var ov=addDays(lmp,cycle-14), fertStart=addDays(ov,-5), fertEnd=addDays(ov,1), next=addDays(lmp,cycle);
-  document.getElementById('out').innerHTML='<h3>Ovulation day: <b>'+fmt(ov)+'</b></h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Ovulation day: <b>'+fmt(ov)+'</b></h3>'
     +'<p>Fertile window: <b>'+fmt(fertStart)+' to '+fmt(fertEnd)+'</b></p>'
     +'<p>Next period expected: <b>'+fmt(next)+'</b></p>';
   document.getElementById('out').style.display='block';

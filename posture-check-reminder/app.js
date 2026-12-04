@@ -14,7 +14,7 @@ var PT={t:null};
 function startPosture(){
   var mins=+document.getElementById('mins').value||30;
   if(mins<=0){alert('Enter minutes between reminders.');return;}
-  document.getElementById('out').innerHTML='Reminders on — every <b>'+mins+' minutes</b>: sit tall, shoulders down, jaw unclenched.';
+  document.getElementById('out').innerHTML='<p style="font-size:24px">Reminders on — every <b>'+mins+' minutes</b>: sit tall, shoulders down, jaw unclenched.</p>';
   document.getElementById('out').style.display='block';
   clearInterval(PT.t); PT.t=setInterval(function(){document.getElementById('out').innerHTML='<b>Posture check!</b> Feet flat, back against the chair, shoulders down, screen at eye level.';}, mins*60000);
 }
