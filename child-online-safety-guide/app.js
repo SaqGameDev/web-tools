@@ -22,6 +22,6 @@ function childRules(age){
 function showChildRules(){
   var age=document.getElementById('age').value;
   var rules=childRules(age);
-  document.getElementById('out').innerHTML='<h3>ONLINE SAFETY — '+age+'</h3><ol><li>'+rules.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ONLINE SAFETY — '+age+'</h3><ol><li>'+rules.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

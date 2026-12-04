@@ -17,6 +17,6 @@ function showSocialAudit(){
   var total=boxes.length;
   var pct=checkProgress(done, total);
   var verdict=pct>=75 ? 'Well protected.' : (pct>=50 ? 'Partly exposed — fix the gaps.' : 'Exposed — strangers can see too much.');
-  document.getElementById('out').innerHTML='<h3>SOCIAL MEDIA PRIVACY AUDIT</h3><p>'+done+' of '+total+' checks done — '+pct+'%.</p><p>'+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3>SOCIAL MEDIA PRIVACY AUDIT</h3><p style="font-size:26px">'+done+' of '+total+' checks done — '+pct+'%.</p><p>'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

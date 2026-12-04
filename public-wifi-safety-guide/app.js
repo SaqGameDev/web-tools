@@ -22,6 +22,6 @@ function wifiSteps(){
 }
 function showPublicWifi(){
   var steps=wifiSteps();
-  document.getElementById('out').innerHTML='<h3>PUBLIC WIFI SAFETY</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PUBLIC WIFI SAFETY</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

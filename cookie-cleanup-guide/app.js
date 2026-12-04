@@ -22,6 +22,6 @@ function cookieSteps(browser){
 function showCookieSteps(){
   var browser=document.getElementById('browser').value;
   var steps=cookieSteps(browser);
-  document.getElementById('out').innerHTML='<h3>COOKIE CLEANUP — '+browser+'</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COOKIE CLEANUP — '+browser+'</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

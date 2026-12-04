@@ -18,6 +18,6 @@ function vpnNeed(count){
 function showVpnNeed(){
   var boxes=document.querySelectorAll('.vn');
   var count=0; boxes.forEach(function(b){if(b.checked)count++;});
-  document.getElementById('out').innerHTML='<h3>VPN NEED</h3><p>'+count+' of 5 apply — '+vpnNeed(count)+'</p>';
+  document.getElementById('out').innerHTML='<h3>VPN NEED</h3><p style="font-size:24px">'+count+' of 5 apply — '+vpnNeed(count)+'</p>';
   document.getElementById('out').style.display='block';
 }
