@@ -10,13 +10,14 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function makeNote(){
   var borrower=document.getElementById('borrower').value.trim();
   var lender=document.getElementById('lender').value.trim();
   var amount=document.getElementById('amount').value;
   var due=document.getElementById('due').value;
   if(!borrower||!lender||!amount||!due){alert('Fill in borrower, lender, amount and due date.');return;}
-  document.getElementById('out').innerHTML='<h3>PROMISSORY NOTE (DRAFT)</h3><p>I, <b>'+borrower+'</b>, promise to pay <b>'+lender+'</b> the sum of '+amount+' by '+due+'.</p><p>Signed by the borrower and the lender.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PROMISSORY NOTE (DRAFT)</h3><p>I, <b>'+borrower+'</b>, promise to pay <b>'+lender+'</b> the sum of '+m(amount,2)+' by '+due+'.</p><p>Signed by the borrower and the lender.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

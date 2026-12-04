@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function depositAmount(fee){return Math.round(fee*0.5*100)/100;}
 function makeWedding(){
   var vendor=document.getElementById('vendor').value.trim();
@@ -17,7 +18,7 @@ function makeWedding(){
   var service=document.getElementById('service').value.trim();
   var fee=parseFloat(document.getElementById('fee').value);
   if(!vendor||!couple||!service||isNaN(fee)){alert('Fill in vendor, couple, service and fee.');return;}
-  document.getElementById('out').innerHTML='<h3>WEDDING VENDOR CONTRACT (DRAFT)</h3><p>This contract is between <b>'+vendor+'</b> (vendor) and <b>'+couple+'</b>.</p><p>Service: '+service+'. Fee: '+fee+', deposit '+depositAmount(fee)+' (50%), balance due 7 days before the wedding. If the vendor cancels, the deposit is returned in full.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WEDDING VENDOR CONTRACT (DRAFT)</h3><p>This contract is between <b>'+vendor+'</b> (vendor) and <b>'+couple+'</b>.</p><p>Service: '+service+'. Fee: '+m(fee,2)+', deposit '+m(depositAmount(fee),2)+' (50%), balance due 7 days before the wedding. If the vendor cancels, the deposit is returned in full.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

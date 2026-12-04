@@ -16,7 +16,7 @@ function makePermission(){
   var activity=document.getElementById('activity').value.trim();
   var date=document.getElementById('date').value;
   if(!parent||!child||!activity||!date){alert('Fill in parent, child, activity and date.');return;}
-  document.getElementById('out').innerHTML='<h3>PERMISSION LETTER (DRAFT)</h3><p>I, <b>'+parent+'</b>, give permission for my child <b>'+child+'</b> to take part in '+activity+' on '+date+'.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PERMISSION LETTER (DRAFT)</h3><p>I, <b>'+parent+'</b>, give permission for my child <b>'+child+'</b> to take part in '+activity+' on '+date+'.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
