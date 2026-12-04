@@ -19,6 +19,6 @@ function planReviews(){
   var base=new Date(d);
   var gaps=[1,3,7,14,30];
   var rows=gaps.map(function(g,i){return '<p>Review '+(i+1)+': <b>'+fmt(addDays(base,g))+'</b> ('+g+' day(s) after learning)</p>';}).join('');
-  document.getElementById('out').innerHTML='<h3>'+topic+' — learned '+fmt(base)+'</h3>'+rows;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+topic+' — learned '+fmt(base)+'</h3>'+rows;
   document.getElementById('out').style.display='block';
 }

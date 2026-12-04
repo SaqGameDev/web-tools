@@ -21,6 +21,6 @@ function flipCard(){FC.showQ=!FC.showQ; renderCard();}
 function nextCard(){var c=CD(); if(!c.length)return; FC.i=(FC.i+1)%c.length; FC.showQ=true; renderCard();}
 function renderCard(){var c=CD();
   if(!c.length){document.getElementById('out').innerHTML='<h3>No cards yet — add one above.</h3>';}
-  else {var card=c[FC.i]; document.getElementById('out').innerHTML='<h3>Card '+(FC.i+1)+' of '+c.length+'</h3><p><b>'+(FC.showQ?'Question':'Answer')+':</b> '+(FC.showQ?card.q:card.a)+'</p>';}
+  else {var card=c[FC.i]; document.getElementById('out').innerHTML='<h3 style="font-size:24px">Card '+(FC.i+1)+' of '+c.length+'</h3><p><b>'+(FC.showQ?'Question':'Answer')+':</b> '+(FC.showQ?card.q:card.a)+'</p>';}
   document.getElementById('out').style.display='block';}
 renderCard();

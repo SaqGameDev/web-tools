@@ -15,7 +15,7 @@ function buildNotes(){
   var topic=document.getElementById('topic').value.trim()||'';
   var points=document.getElementById('points').value.split('\n').filter(function(x){return x.trim();});
   var summary=document.getElementById('summary').value.trim();
-  document.getElementById('preview').innerHTML='<h3>'+course+(topic?' — '+topic:'')+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">'+course+(topic?' — '+topic:'')+'</h3>'
     +'<p><b>Key points:</b></p>'+points.map(function(x){return '<p>• '+x.trim()+'</p>';}).join('')
     +(summary?'<p><b>Summary:</b> '+summary+'</p>':'');
   document.getElementById('preview').style.display='block';

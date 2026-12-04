@@ -19,7 +19,7 @@ function addAppt(){var n=document.getElementById('name').value.trim(), d=documen
 function clearAppts(){if(confirm('Clear all appointments?')){localStorage.removeItem('wt_appts'); renderAP();}}
 function renderAP(){var a=AP().sort(function(x,y){return x.d<y.d?-1:1;});
   var now=new Date(); now.setHours(0,0,0,0);
-  document.getElementById('preview').innerHTML='<h3>'+a.length+' appointment(s)</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">'+a.length+' appointment(s)</h3>'
     +a.map(function(x){var days=Math.round((new Date(x.d+'T00:00:00')-now)/86400000);
       var status=days<0?'past':days===0?'today':days+' day(s) away';
       return '<p><b>'+x.d+' '+x.t+'</b> — '+x.n+' — '+status+'</p>';}).join('');

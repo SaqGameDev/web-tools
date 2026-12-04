@@ -19,7 +19,7 @@ function buildRota(){
     var role=roles[(i+week-1)%roles.length];
     return '<p><b>'+person.trim()+':</b> '+role+'</p>';
   }).join('');
-  document.getElementById('preview').innerHTML='<h3>WEEK '+week+' ROTA</h3>'+rows+'<p class="muted">Next week, everyone moves one role along.</p>';
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">WEEK '+week+' ROTA</h3>'+rows+'<p class="muted">Next week, everyone moves one role along.</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

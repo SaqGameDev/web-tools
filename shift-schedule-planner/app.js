@@ -20,7 +20,7 @@ function buildShifts(){
     for(var s=0;s<shifts;s++){on.push(staff[(di*shifts+s)%staff.length].trim());}
     return '<p><b>'+d+':</b> '+on.join(' + ')+'</p>';
   }).join('');
-  document.getElementById('preview').innerHTML='<h3>THIS WEEK — '+staff.length+' staff, '+shifts+' shift(s) a day</h3>'+rows;
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">THIS WEEK — '+staff.length+' staff, '+shifts+' shift(s) a day</h3>'+rows;
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

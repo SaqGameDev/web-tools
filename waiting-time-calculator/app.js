@@ -15,6 +15,6 @@ function calcWait(){
   var counters=+document.getElementById('counters').value||1;
   if(!mins||counters<=0){alert('Enter service time and counters.');return;}
   var wait=Math.ceil(people/counters)*mins;
-  document.getElementById('out').innerHTML='Estimated wait: <b>'+wait+' minutes</b> ('+people+' people, '+counters+' counter(s), about '+mins+' min each).';
+  document.getElementById('out').innerHTML='<p style="font-size:24px">Estimated wait: <b>'+wait+' minutes</b></p><p>('+people+' people, '+counters+' counter(s), about '+mins+' min each).</p>';
   document.getElementById('out').style.display='block';
 }

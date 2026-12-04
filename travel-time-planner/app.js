@@ -20,6 +20,6 @@ function planTravel(){
   var parts=arrive.split(':'); var arriveMin=(+parts[0])*60+(+parts[1]);
   var leave=arriveMin-total;
   function fmt(m){m=((m%1440)+1440)%1440; var h=Math.floor(m/60), mm=m%60; return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm;}
-  document.getElementById('out').innerHTML='Travel: <b>'+travel+' min</b> + parking '+park+' min + buffer '+buffer+' min = <b>'+total+' min total</b>.<br>Leave by <b>'+fmt(leave)+'</b> to arrive by '+arrive+'.';
+  document.getElementById('out').innerHTML='<p>Travel: <b>'+travel+' min</b> + parking '+park+' min + buffer '+buffer+' min = <b>'+total+' min total</b>.</p><p style="font-size:24px">Leave by <b>'+fmt(leave)+'</b></p><p>To arrive by '+arrive+'.</p>';
   document.getElementById('out').style.display='block';
 }

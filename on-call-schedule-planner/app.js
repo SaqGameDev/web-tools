@@ -19,7 +19,7 @@ function buildOnCall(){
   var start=new Date(s);
   var rows='';
   for(var w=0;w<weeks;w++){rows+='<p><b>Week of '+fmt(addDays(start,w*7))+':</b> '+team[w%team.length].trim()+' on call</p>';}
-  document.getElementById('preview').innerHTML='<h3>ON-CALL SCHEDULE — '+weeks+' weeks</h3>'+rows;
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">ON-CALL SCHEDULE — '+weeks+' weeks</h3>'+rows;
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
