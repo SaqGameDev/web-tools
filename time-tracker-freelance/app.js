@@ -29,7 +29,7 @@ function stopWork(){
 function clearSessions(){if(confirm('Clear the whole log?')){localStorage.removeItem('wt_sessions'); renderSS();}}
 function renderSS(){var s=SS();
   var total=s.reduce(function(a,x){return a+x.mins;},0);
-  document.getElementById('out').innerHTML='<h3>'+s.length+' session(s) — total <b>'+total+' minutes ('+(total/60).toFixed(1)+' hours)</b></h3>'
+  document.getElementById('out').innerHTML='<h3>'+s.length+' session(s) — total <b>'+Math.round(total).toLocaleString('en-US')+' minutes ('+(total/60).toFixed(1)+' hours)</b></h3>'
     +s.map(function(x){return '<p>'+x.t+' — '+x.mins+' min</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderSS();
