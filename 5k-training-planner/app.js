@@ -16,6 +16,6 @@ function plan5k(){
   var rows='';
   for(var w=1;w<=8;w++){var run=Math.round(start+(30-start)*w/8); var walk=Math.max(0, 10-w);
     rows+='<p>Week '+w+': run <b>'+run+' min</b> with '+walk+' min walking, 3 times</p>';}
-  document.getElementById('out').innerHTML='<h3>Your 8-week plan to 5K</h3>'+rows+'<p><b>Week 8: run 30 minutes non-stop — that is your 5K.</b></p>';
+  document.getElementById('out').innerHTML='<h3>Your 8-week plan to 5K</h3>'+rows+'<p style="font-size:24px;font-weight:700;margin:12px 0 4px"><b>Week 8: run 30 minutes non-stop — that is your 5K.</b></p>';
   document.getElementById('out').style.display='block';
 }

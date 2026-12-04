@@ -20,7 +20,7 @@ function clearRHR(){if(confirm('Clear the whole heart rate log?')){localStorage.
 function renderRH(){var r=RH();
   var avg=r.length?r.reduce(function(s,x){return s+x.b;},0)/r.length:0;
   var trend=r.length>1?(r[r.length-1].b-r[0].b):0;
-  document.getElementById('out').innerHTML='<h3>'+r.length+' reading(s) — average <b>'+avg.toFixed(1)+' bpm</b></h3>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">'+r.length+' reading(s) — average <b>'+avg.toFixed(1)+' bpm</b></p>'
     +(r.length>1?'<p>Trend: '+(trend>0?'+'+trend:'')+trend+' bpm since first reading.</p>':'')
     +r.map(function(x){return '<p>'+x.d+' — '+x.b+' bpm</p>';}).join('');
   document.getElementById('out').style.display='block';}

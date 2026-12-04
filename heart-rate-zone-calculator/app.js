@@ -17,6 +17,6 @@ function calcZones(){
   var zones=[[50,60,'Recovery — easy, can talk'],[60,70,'Fat burn — steady, comfortable'],[70,80,'Cardio — breathing hard'],[80,90,'Hard — short efforts'],[90,100,'Maximum — sprints only']];
   var rows=zones.map(function(z,i){var lo=Math.round(rest+hrr*z[0]/100), hi=Math.round(rest+hrr*z[1]/100);
     return '<p><b>Zone '+(i+1)+' ('+z[0]+'–'+z[1]+'%): '+lo+'–'+hi+' bpm</b> — '+z[2]+'</p>';}).join('');
-  document.getElementById('out').innerHTML='<h3>Max heart rate: '+max+' bpm (estimated)</h3>'+rows;
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Max heart rate: '+max+' bpm (estimated)</p>'+rows;
   document.getElementById('out').style.display='block';
 }

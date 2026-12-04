@@ -18,7 +18,7 @@ function addMed(){var m=document.getElementById('med').value.trim();
   document.getElementById('med').value=''; renderMD();}
 function clearMeds(){if(confirm('Clear the whole schedule?')){localStorage.removeItem('wt_meds'); renderMD();}}
 function renderMD(){var d=MD();
-  document.getElementById('out').innerHTML='<h3>'+d.length+' medication(s) on schedule</h3>'
-    +d.map(function(x){return '<p><label><input type="checkbox" style="width:auto"> <b>'+x.m+'</b> — '+x.t+'× a day at '+x.c+'</label></p>';}).join('');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">'+d.length+' medication(s) on schedule</p>'
+    +d.map(function(x){return '<p><label><input type="checkbox" style="width:auto" aria-label="Medication taken: '+x.m+'"> <b>'+x.m+'</b> — '+x.t+'× a day at '+x.c+'</label></p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderMD();

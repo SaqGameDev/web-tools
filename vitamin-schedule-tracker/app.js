@@ -18,8 +18,8 @@ function addVit(){var v=document.getElementById('vit').value.trim();
 function clearVits(){if(confirm('Clear all vitamins?')){localStorage.removeItem('wt_vits'); renderVT();}}
 function renderVT(){var d=VT();
   var taken=d.filter(function(x){return x.taken;}).length;
-  document.getElementById('out').innerHTML='<h3>'+taken+' of '+d.length+' taken today</h3>'
-    +d.map(function(x,i){return '<p><label><input type="checkbox" class="vitc" data-i="'+i+'" style="width:auto" '+(x.taken?'checked':'')+'> '+x.v+'</label></p>';}).join('');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">'+taken+' of '+d.length+' taken today</p>'
+    +d.map(function(x,i){return '<p><label><input type="checkbox" class="vitc" data-i="'+i+'" style="width:auto" aria-label="Vitamin taken: '+x.v+'" '+(x.taken?'checked':'')+'> '+x.v+'</label></p>';}).join('');
   document.getElementById('out').style.display='block';
   document.querySelectorAll('.vitc').forEach(function(box){box.addEventListener('change',function(){var dd=VT(); dd[+box.getAttribute('data-i')].taken=box.checked; localStorage.setItem('wt_vits', JSON.stringify(dd)); renderVT();});});
 }

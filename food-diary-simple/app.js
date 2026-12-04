@@ -18,7 +18,7 @@ function addDiary(){var w=document.getElementById('what').value.trim();
   document.getElementById('what').value=''; renderFD();}
 function clearDiary(){if(confirm('Clear the whole diary?')){localStorage.removeItem('wt_food_diary'); renderFD();}}
 function renderFD(){var d=FD();
-  document.getElementById('out').innerHTML='<h3>'+d.length+' entr'+(d.length===1?'y':'ies')+' today</h3>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">'+d.length+' entr'+(d.length===1?'y':'ies')+' today</p>'
     +d.map(function(x){return '<p>'+x.t+' — '+x.w+' — '+x.f+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFD();

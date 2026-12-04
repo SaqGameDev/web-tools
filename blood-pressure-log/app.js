@@ -21,7 +21,7 @@ function bpCat(s,d){if(s>=140||d>=90)return 'High'; if(s>=130||d>=80)return 'Sta
 function renderBP(){var b=BP();
   var avgS=b.length?b.reduce(function(x,y){return x+y.s;},0)/b.length:0;
   var avgD=b.length?b.reduce(function(x,y){return x+y.dia;},0)/b.length:0;
-  document.getElementById('out').innerHTML='<h3>'+b.length+' reading(s) — average <b>'+Math.round(avgS)+'/'+Math.round(avgD)+'</b> ('+bpCat(Math.round(avgS),Math.round(avgD))+')</h3>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">'+b.length+' reading(s) — average <b>'+Math.round(avgS)+'/'+Math.round(avgD)+'</b> ('+bpCat(Math.round(avgS),Math.round(avgD))+')</p>'
     +b.map(function(x){return '<p>'+x.d+' — '+x.s+'/'+x.dia+' ('+bpCat(x.s,x.dia)+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBP();
