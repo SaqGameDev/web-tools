@@ -19,7 +19,7 @@ function addChore(){var child=document.getElementById('child').value.trim();
   document.getElementById('child').value=''; document.getElementById('chore').value=''; renderChores();}
 function clearChores(){if(confirm('Clear the chart?')){localStorage.removeItem('wt_chores'); renderChores();}}
 function renderChores(){var a=CC();
-  document.getElementById('out').innerHTML='<h3>CHORE CHART — '+a.length+' chore(s) assigned</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CHORE CHART — '+a.length+' chore(s) assigned</h3>'
     +a.map(function(c){return '<p><b>'+c.day+':</b> '+c.child+' — '+c.chore+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

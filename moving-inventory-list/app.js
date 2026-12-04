@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function MI(){try{return JSON.parse(localStorage.getItem('wt_moveitems')||'[]');}catch(e){return [];}}
 function moveTotal(items){return items.reduce(function(n,i){return n+i.value;},0);}
 function addMoveItem(){var item=document.getElementById('item').value.trim();
@@ -21,8 +22,8 @@ function addMoveItem(){var item=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; document.getElementById('box').value=''; document.getElementById('value').value=''; renderMoveItems();}
 function clearMoveItems(){if(confirm('Clear the inventory?')){localStorage.removeItem('wt_moveitems'); renderMoveItems();}}
 function renderMoveItems(){var a=MI();
-  document.getElementById('out').innerHTML='<h3>MOVING INVENTORY — '+a.length+' item(s), total value '+moveTotal(a)+'</h3>'
-    +a.map(function(i){return '<p>'+i.item+' ('+i.box+') — '+i.value+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MOVING INVENTORY — '+a.length+' item(s), total value '+m(moveTotal(a),2,2)+'</h3>'
+    +a.map(function(i){return '<p>'+i.item+' ('+i.box+') — '+m(i.value,2,2)+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}
 renderMoveItems();

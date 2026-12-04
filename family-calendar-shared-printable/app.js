@@ -19,7 +19,7 @@ function addEvent(){var date=document.getElementById('date').value;
   document.getElementById('event').value=''; document.getElementById('who').value=''; renderEvents();}
 function clearEvents(){if(confirm('Clear the calendar?')){localStorage.removeItem('wt_familycal'); renderEvents();}}
 function renderEvents(){var a=FC().sort(function(x,y){return x.date<y.date?-1:1;});
-  document.getElementById('out').innerHTML='<h3>FAMILY CALENDAR — '+a.length+' event(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAMILY CALENDAR — '+a.length+' event(s)</h3>'
     +a.map(function(e){return '<p>'+e.date+': '+e.event+(e.who?' ('+e.who+')':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

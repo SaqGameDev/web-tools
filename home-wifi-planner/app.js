@@ -20,7 +20,7 @@ function addRoom(){var room=document.getElementById('room').value.trim();
   document.getElementById('room').value=''; renderRooms();}
 function clearRooms(){if(confirm('Clear all rooms?')){localStorage.removeItem('wt_wifi'); renderRooms();}}
 function renderRooms(){var a=WR();
-  document.getElementById('out').innerHTML='<h3>WIFI PLAN — '+a.length+' room(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WIFI PLAN — '+a.length+' room(s)</h3>'
     +a.map(function(r){return '<p>'+r.room+' ('+r.distance+' m): signal '+signalAt(r.distance)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderRooms();

@@ -20,7 +20,7 @@ function addLabel(){var number=document.getElementById('number').value;
   document.getElementById('room').value=''; document.getElementById('contents').value=''; renderLabels();}
 function clearLabels(){if(confirm('Clear all labels?')){localStorage.removeItem('wt_boxlabels'); renderLabels();}}
 function renderLabels(){var a=BL();
-  document.getElementById('out').innerHTML='<h3>MOVING LABELS — '+a.length+' box(es)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MOVING LABELS — '+a.length+' box(es)</h3>'
     +a.map(function(b){return '<p><b>BOX '+b.number+' — '+b.room+':</b> '+b.contents+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

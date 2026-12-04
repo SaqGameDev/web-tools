@@ -19,7 +19,7 @@ function addDevice(){var device=document.getElementById('device').value.trim();
   document.getElementById('device').value=''; document.getElementById('room').value=''; document.getElementById('app').value=''; renderDevices();}
 function clearDevices(){if(confirm('Clear all devices?')){localStorage.removeItem('wt_devices'); renderDevices();}}
 function renderDevices(){var a=SD();
-  document.getElementById('out').innerHTML='<h3>SMART HOME — '+a.length+' device(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SMART HOME — '+a.length+' device(s)</h3>'
     +a.map(function(d){return '<p>'+d.device+' ('+d.room+')'+(d.app?' — app: '+d.app:'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderDevices();

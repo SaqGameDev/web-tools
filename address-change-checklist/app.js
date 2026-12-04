@@ -16,10 +16,10 @@ function renderAddress(){
   var done=JSON.parse(localStorage.getItem('wt_address')||'[]');
   document.getElementById('checks').innerHTML=ADDRESS.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleAddress('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Address change: '+c+'" '+(on?'checked':'')+' onchange="toggleAddress('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, ADDRESS.length);
-  document.getElementById('out').innerHTML='<h3>ADDRESS CHANGE — '+pct+'%</h3><p>'+done.length+' of '+ADDRESS.length+' places told.'+(pct===100?' Everyone told.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">ADDRESS CHANGE — '+pct+'%</h3><p>'+done.length+' of '+ADDRESS.length+' places told.'+(pct===100?' Everyone told.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleAddress(i){

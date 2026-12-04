@@ -16,10 +16,10 @@ function renderUtilities(){
   var done=JSON.parse(localStorage.getItem('wt_utilities')||'[]');
   document.getElementById('checks').innerHTML=UTILITIES.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleUtility('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Utility step: '+c+'" '+(on?'checked':'')+' onchange="toggleUtility('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, UTILITIES.length);
-  document.getElementById('out').innerHTML='<h3>UTILITY SETUP — '+pct+'%</h3><p>'+done.length+' of '+UTILITIES.length+' steps done.'+(pct===100?' All set up.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">UTILITY SETUP — '+pct+'%</h3><p>'+done.length+' of '+UTILITIES.length+' steps done.'+(pct===100?' All set up.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleUtility(i){
