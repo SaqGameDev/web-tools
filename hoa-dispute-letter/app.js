@@ -15,7 +15,7 @@ function makeHoa(){
   var hoa=document.getElementById('hoa').value.trim();
   var issue=document.getElementById('issue').value.trim();
   if(!homeowner||!hoa||!issue){alert('Fill in homeowner, HOA and dispute.');return;}
-  document.getElementById('out').innerHTML='<h3>HOA DISPUTE LETTER (DRAFT)</h3><p>Dear '+hoa+',</p><p>I, <b>'+homeowner+'</b>, dispute '+issue+'. Please review it and reply in writing within 14 days.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px;font-weight:700;margin:12px 0 4px">HOA DISPUTE LETTER (DRAFT)</h3><p>Dear '+hoa+',</p><p>I, <b>'+homeowner+'</b>, dispute '+issue+'. Please review it and reply in writing within 14 days.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

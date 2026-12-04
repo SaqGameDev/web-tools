@@ -10,13 +10,14 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function makeDepositDemand(){
   var tenant=document.getElementById('tenant').value.trim();
   var landlord=document.getElementById('landlord').value.trim();
   var deposit=document.getElementById('deposit').value;
   var moved=document.getElementById('moved').value;
   if(!tenant||!landlord||!deposit||!moved){alert('Fill in tenant, landlord, deposit and move-out date.');return;}
-  document.getElementById('out').innerHTML='<h3>SECURITY DEPOSIT DEMAND LETTER (DRAFT)</h3><p>Dear '+landlord+',</p><p>I, <b>'+tenant+'</b>, moved out on '+moved+' and ask for the return of my security deposit of '+deposit+' within 14 days.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px;font-weight:700;margin:12px 0 4px">SECURITY DEPOSIT DEMAND LETTER (DRAFT)</h3><p>Dear '+landlord+',</p><p>I, <b>'+tenant+'</b>, moved out on '+moved+' and ask for the return of my security deposit of '+m(deposit,2)+' within 14 days.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

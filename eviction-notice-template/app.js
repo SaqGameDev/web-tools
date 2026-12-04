@@ -18,7 +18,7 @@ function makeEviction(){
   var days=parseInt(document.getElementById('days').value,10);
   var date=document.getElementById('date').value;
   if(!landlord||!tenant||!property||isNaN(days)||!date){alert('Fill in landlord, tenant, property, days and date.');return;}
-  document.getElementById('out').innerHTML='<h3>EVICTION NOTICE (DRAFT)</h3><p>From <b>'+landlord+'</b> to <b>'+tenant+'</b>, for '+property+'.</p><p>You must vacate by <b>'+noticeDate(date, days)+'</b> ('+days+' days from '+date+').</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px;font-weight:700;margin:12px 0 4px">EVICTION NOTICE (DRAFT)</h3><p>From <b>'+landlord+'</b> to <b>'+tenant+'</b>, for '+property+'.</p><p>You must vacate by <b>'+noticeDate(date, days)+'</b> ('+days+' days from '+date+').</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

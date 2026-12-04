@@ -17,7 +17,7 @@ function makeWarranty(){
   var purchased=document.getElementById('purchased').value;
   var issue=document.getElementById('issue').value.trim();
   if(!name||!company||!product||!purchased||!issue){alert('Fill in all fields.');return;}
-  document.getElementById('out').innerHTML='<h3>WARRANTY CLAIM LETTER (DRAFT)</h3><p>Dear '+company+',</p><p>I, <b>'+name+'</b>, bought a '+product+' from you on '+purchased+'. It has this problem: '+issue+'.</p><p>Please repair or replace it under warranty within 14 days.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px;font-weight:700;margin:12px 0 4px">WARRANTY CLAIM LETTER (DRAFT)</h3><p>Dear '+company+',</p><p>I, <b>'+name+'</b>, bought a '+product+' from you on '+purchased+'. It has this problem: '+issue+'.</p><p>Please repair or replace it under warranty within 14 days.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

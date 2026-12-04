@@ -15,6 +15,6 @@ function showSmallClaims(){
   var boxes=document.querySelectorAll('.sc');
   var done=0; boxes.forEach(function(b){if(b.checked)done++;});
   var total=boxes.length;
-  document.getElementById('out').innerHTML='<h3>SMALL CLAIMS</h3><p>'+done+' of '+total+' steps done — '+checkProgress(done, total)+'%.</p>';
+  document.getElementById('out').innerHTML='<h3>SMALL CLAIMS</h3><p style="font-size:26px;font-weight:700;margin:12px 0 4px">'+done+' of '+total+' steps done — '+checkProgress(done, total)+'%.</p>';
   document.getElementById('out').style.display='block';
 }

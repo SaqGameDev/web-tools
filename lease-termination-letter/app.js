@@ -16,7 +16,7 @@ function makeTermination(){
   var property=document.getElementById('property').value.trim();
   var end=document.getElementById('end').value;
   if(!from||!to||!property||!end){alert('Fill in from, to, property and end date.');return;}
-  document.getElementById('out').innerHTML='<h3>LEASE TERMINATION LETTER (DRAFT)</h3><p>Dear '+to+',</p><p>I, <b>'+from+'</b>, give notice to end the lease for '+property+' on '+end+'.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px;font-weight:700;margin:12px 0 4px">LEASE TERMINATION LETTER (DRAFT)</h3><p>Dear '+to+',</p><p>I, <b>'+from+'</b>, give notice to end the lease for '+property+' on '+end+'.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

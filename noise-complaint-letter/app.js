@@ -15,7 +15,7 @@ function makeNoise(){
   var neighbour=document.getElementById('neighbour').value.trim();
   var issue=document.getElementById('issue').value.trim();
   if(!name||!neighbour||!issue){alert('Fill in your name, neighbour and issue.');return;}
-  document.getElementById('out').innerHTML='<h3>NOISE COMPLAINT LETTER (DRAFT)</h3><p>Dear '+neighbour+',</p><p>I, <b>'+name+'</b>, write about '+issue+'. Please keep noise down after 10pm.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px;font-weight:700;margin:12px 0 4px">NOISE COMPLAINT LETTER (DRAFT)</h3><p>Dear '+neighbour+',</p><p>I, <b>'+name+'</b>, write about '+issue+'. Please keep noise down after 10pm.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
