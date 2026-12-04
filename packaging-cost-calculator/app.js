@@ -16,8 +16,8 @@ function calcPack(){
     return {n:p[0]||'Item', a:+p[1]||0};});
   var orders=+document.getElementById('orders').value||0;
   var per=items.reduce(function(s,x){return s+x.a;},0);
-  document.getElementById('out').innerHTML='<h3>Packaging per order: $'+per.toFixed(2)+'</h3>'
-    +items.map(function(x){return '<p>'+x.n+': $'+x.a.toFixed(2)+'</p>';}).join('')
-    +'<p>At '+orders+' orders a month, packaging costs <b>$'+(per*orders).toFixed(2)+'/month</b>.</p>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Packaging per order: <b>$'+per.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>'
+    +items.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</p>';}).join('')
+    +'<p>At '+orders+' orders a month, packaging costs <b>$'+(per*orders).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'/month</b>.</p>';
   document.getElementById('out').style.display='block';
 }

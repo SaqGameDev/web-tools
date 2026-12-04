@@ -15,7 +15,7 @@ function calcReorder(){
   var safety=+document.getElementById('safety').value||0, stock=+document.getElementById('stock').value||0;
   if(daily<=0){alert('Enter average daily sales.');return;}
   var rop=daily*lead+safety, daysLeft=Math.floor((stock-safety)/daily);
-  document.getElementById('out').innerHTML='Reorder point: <b>'+rop+' units</b> ('+daily+' a day × '+lead+' days lead time + '+safety+' safety stock)<br>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Reorder point: <b>'+rop.toLocaleString(undefined,{maximumFractionDigits:0})+' units</b></p>('+daily+' a day × '+lead+' days lead time + '+safety+' safety stock)<br>'
     +'You have '+stock+' units — at current sales you hit the reorder point in about <b>'+Math.max(0,daysLeft)+' days</b>.<br>'
     +(stock<=rop?'<b>Order now — you are at or below the reorder point.</b>':'<span class="muted">No need to order yet.</span>');
   document.getElementById('out').style.display='block';

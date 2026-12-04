@@ -15,6 +15,6 @@ function calcCap(){
   var exp=+document.getElementById('exp').value||0;
   if(value<=0){alert('Enter the property value.');return;}
   var noi=income-exp, cap=noi/value*100;
-  document.getElementById('out').innerHTML='Net operating income: <b>$'+noi.toLocaleString()+'/yr</b> ($'+income.toLocaleString()+' − $'+exp.toLocaleString()+')<br><b>Cap rate: '+cap.toFixed(2)+'%</b><br><span class="muted">Higher is better. Compare cap rates only between similar properties in similar areas.</span>';
+  document.getElementById('out').innerHTML='Net operating income: <b>$'+noi.toLocaleString(undefined,{maximumFractionDigits:0})+'/yr</b> ($'+income.toLocaleString(undefined,{maximumFractionDigits:0})+' − $'+exp.toLocaleString(undefined,{maximumFractionDigits:0})+')<br><p style="font-size:24px;margin:12px 0 0"><b>Cap rate: '+cap.toFixed(2)+'%</b></p><span class="muted">Higher is better. Compare cap rates only between similar properties in similar areas.</span>';
   document.getElementById('out').style.display='block';
 }

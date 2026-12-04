@@ -18,9 +18,9 @@ function buildPL(){
   var rTotal=rev.reduce(function(s,x){return s+x.a;},0), cTotal=costs.reduce(function(s,x){return s+x.a;},0);
   var profit=rTotal-cTotal, margin=rTotal>0?profit/rTotal*100:0;
   document.getElementById('preview').innerHTML='<h3>PROFIT & LOSS — '+new Date().toLocaleDateString([], {month:'long', year:'numeric'})+'</h3>'
-    +'<p><b>Revenue: $'+rTotal.toLocaleString()+'</b></p>'+rev.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString()+'</p>';}).join('')
-    +'<p><b>Costs: $'+cTotal.toLocaleString()+'</b></p>'+costs.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString()+'</p>';}).join('')
-    +'<p><b>Net '+(profit>=0?'profit':'loss')+': $'+profit.toLocaleString()+' ('+margin.toFixed(1)+'% margin)</b></p>';
+    +'<p><b>Revenue: $'+rTotal.toLocaleString(undefined,{maximumFractionDigits:0})+'</b></p>'+rev.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString(undefined,{maximumFractionDigits:0})+'</p>';}).join('')
+    +'<p><b>Costs: $'+cTotal.toLocaleString(undefined,{maximumFractionDigits:0})+'</b></p>'+costs.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString(undefined,{maximumFractionDigits:0})+'</p>';}).join('')
+    +'<p style="font-size:24px;margin:12px 0 0"><b>Net '+(profit>=0?'profit':'loss')+': $'+profit.toLocaleString(undefined,{maximumFractionDigits:0})+' ('+margin.toFixed(1)+'% margin)</b></p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

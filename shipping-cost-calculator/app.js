@@ -17,6 +17,6 @@ function calcShip(){
   if(w<=0){alert('Enter the package weight.');return;}
   var cost=(base+w*rate)*zone;
   var left=price-cost;
-  document.getElementById('out').innerHTML='Shipping cost: <b>$'+cost.toFixed(2)+'</b><br>Product price $'+price.toFixed(2)+' − shipping $'+cost.toFixed(2)+' = <b>$'+left.toFixed(2)+' left</b>'+(left<0?'<br><b>You lose money on free shipping at this price — raise the price or charge for delivery.</b>':'<br><span class="muted">Free shipping is safe at this price.</span>');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Shipping cost: <b>$'+cost.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p>Product price $'+price.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+' − shipping $'+cost.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+' = <b>$'+left.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+' left</b>'+(left<0?'<br><b>You lose money on free shipping at this price — raise the price or charge for delivery.</b>':'<br><span class="muted">Free shipping is safe at this price.</span>');
   document.getElementById('out').style.display='block';
 }

@@ -17,8 +17,8 @@ function countStock(){
   var counted=document.getElementById('counted').value.split('\n').map(function(x){return +x.trim()||0;});
   var varValue=0, rows='';
   items.forEach(function(it,i){var c=counted[i]||0, v=c-it.e; varValue+=v*it.u;
-    rows+='<tr><td>'+it.n+'</td><td>'+it.e+'</td><td>'+c+'</td><td>'+(v>0?'+':'')+v+'</td><td>$'+(v*it.u).toFixed(2)+'</td></tr>';});
-  document.getElementById('preview').innerHTML='<h3>STOCK COUNT — '+new Date().toLocaleDateString()+'</h3><table><tr><th>Item</th><th>Expected</th><th>Counted</th><th>Variance</th><th>Value</th></tr>'+rows+'</table><p><b>Total variance value: $'+varValue.toFixed(2)+'</b> '+(varValue<0?'(stock is short)':varValue>0?'(extra stock found)':'(perfect count)')+'</p>';
+    rows+='<tr><td>'+it.n+'</td><td>'+it.e+'</td><td>'+c+'</td><td>'+(v>0?'+':'')+v+'</td><td>$'+(v*it.u).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</td></tr>';});
+  document.getElementById('preview').innerHTML='<h3>STOCK COUNT — '+new Date().toLocaleDateString()+'</h3><table><tr><th>Item</th><th>Expected</th><th>Counted</th><th>Variance</th><th>Value</th></tr>'+rows+'</table><p style="font-size:24px;margin:12px 0 0"><b>Total variance value: $'+varValue.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></p><p>'+(varValue<0?'(stock is short)':varValue>0?'(extra stock found)':'(perfect count)')+'</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

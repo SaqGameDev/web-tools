@@ -17,8 +17,8 @@ function calcInv(){
   var total=items.reduce(function(s,x){return s+x.q*x.u;},0);
   var units=items.reduce(function(s,x){return s+x.q;},0);
   var top=items.slice().sort(function(a,b){return b.q*b.u-a.q*a.u;})[0];
-  document.getElementById('out').innerHTML='<h3>Stock value: $'+total.toLocaleString()+'</h3>'
-    +items.map(function(x){return '<p>'+x.n+': '+x.q+' × $'+x.u.toFixed(2)+' = $'+(x.q*x.u).toLocaleString()+'</p>';}).join('')
-    +'<p>Total units: <b>'+units+'</b></p><p>Most cash tied up in: <b>'+(top?top.n:'—')+' ($'+(top?top.q*top.u:0).toLocaleString()+')</b></p>';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;margin:0 0 8px">Stock value: <b>$'+total.toLocaleString(undefined,{maximumFractionDigits:0})+'</b></p>'
+    +items.map(function(x){return '<p>'+x.n+': '+x.q.toLocaleString(undefined,{maximumFractionDigits:0})+' × $'+x.u.toFixed(2)+' = $'+(x.q*x.u).toLocaleString(undefined,{maximumFractionDigits:0})+'</p>';}).join('')
+    +'<p>Total units: <b>'+units.toLocaleString(undefined,{maximumFractionDigits:0})+'</b></p><p>Most cash tied up in: <b>'+(top?top.n:'—')+' ($'+(top?top.q*top.u:0).toLocaleString(undefined,{maximumFractionDigits:0})+')</b></p>';
   document.getElementById('out').style.display='block';
 }

@@ -17,9 +17,9 @@ function buildBS(){
   var a=parseLines2('assets'), l=parseLines2('liab');
   var aTotal=a.reduce(function(s,x){return s+x.a;},0), lTotal=l.reduce(function(s,x){return s+x.a;},0);
   var equity=aTotal-lTotal;
-  document.getElementById('out').innerHTML='<h3>Total assets: $'+aTotal.toLocaleString()+'</h3>'
-    +a.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString()+'</p>';}).join('')
-    +'<p><b>Total liabilities: $'+lTotal.toLocaleString()+'</b></p>'+l.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString()+'</p>';}).join('')
-    +'<p><b>Owner equity (assets − liabilities): $'+equity.toLocaleString()+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>Total assets: $'+aTotal.toLocaleString(undefined,{maximumFractionDigits:0})+'</h3>'
+    +a.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString(undefined,{maximumFractionDigits:0})+'</p>';}).join('')
+    +'<p><b>Total liabilities: $'+lTotal.toLocaleString(undefined,{maximumFractionDigits:0})+'</b></p>'+l.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString(undefined,{maximumFractionDigits:0})+'</p>';}).join('')
+    +'<p style="font-size:24px;margin:12px 0 0"><b>Owner equity (assets − liabilities): $'+equity.toLocaleString(undefined,{maximumFractionDigits:0})+'</b></p>';
   document.getElementById('out').style.display='block';
 }
