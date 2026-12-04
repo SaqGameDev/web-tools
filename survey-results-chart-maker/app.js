@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function chartBars(answers){
   return answers.split(',').map(function(pair){
     var parts=pair.split(':');
@@ -24,8 +25,8 @@ function makeSurveyChart(){
   var answers=document.getElementById('answers').value.trim();
   if(!question||!answers){alert('Fill in question and answers.');return;}
   var bars=chartBars(answers);
-  var html='<h3>CHART — '+question+'</h3>';
-  bars.forEach(function(b){html+='<p>'+b.label+' ('+b.count+') '+b.bar+'</p>';});
+  var html='<h3 style="font-size:24px">CHART — '+question+'</h3>';
+  bars.forEach(function(b){html+='<p>'+b.label+' ('+m(b.count,0)+') '+b.bar+'</p>';});
   document.getElementById('out').innerHTML=html;
   document.getElementById('out').style.display='block';
 }

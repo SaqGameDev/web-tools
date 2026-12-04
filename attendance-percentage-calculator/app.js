@@ -15,6 +15,6 @@ function showAttendance(){
   var attended=parseFloat(document.getElementById('attended').value);
   var total=parseFloat(document.getElementById('total').value);
   if(isNaN(attended)||isNaN(total)||total===0){alert('Fill in days attended and total days.');return;}
-  document.getElementById('out').innerHTML='<h3>ATTENDANCE</h3><p>'+attended+' of '+total+' days — <b>'+attendancePct(attended, total)+'%</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>ATTENDANCE</h3><p style="font-size:26px">'+attended+' of '+total+' days — <b>'+attendancePct(attended, total)+'%</b>.</p>';
   document.getElementById('out').style.display='block';
 }

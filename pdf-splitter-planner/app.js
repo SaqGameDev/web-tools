@@ -23,6 +23,6 @@ function makeSplitPlan(){
   var per=parseInt(document.getElementById('per').value,10);
   if(isNaN(total)||isNaN(per)||total<1||per<1){alert('Fill in total pages and pages per part.');return;}
   var parts=splitPlan(total, per);
-  document.getElementById('out').innerHTML='<h3>SPLIT PLAN</h3><p>'+parts.length+' part(s): '+parts.join(', ')+'.</p>';
+  document.getElementById('out').innerHTML='<h3>SPLIT PLAN</h3><p style="font-size:24px">'+parts.length+' part(s): '+parts.join(', ')+'.</p>';
   document.getElementById('out').style.display='block';
 }

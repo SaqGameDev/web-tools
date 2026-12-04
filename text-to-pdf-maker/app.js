@@ -17,7 +17,7 @@ function makeTextPdf(){
   var title=document.getElementById('title').value.trim();
   var body=document.getElementById('text').value.trim();
   if(!title||!body){alert('Fill in title and text.');return;}
-  document.getElementById('out').innerHTML='<h3>'+title+'</h3><p>'+body.replace(/\n/g,'<br>')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+title+'</h3><p>'+body.replace(/\n/g,'<br>')+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

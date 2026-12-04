@@ -14,6 +14,6 @@ var FORMULAS={sum:'SUM(A1:A10) â€” adds A1 to A10.', average:'AVERAGE(A1:A10) â€
 function formulaFor(task){return FORMULAS[task]||'Pick a task to see its formula.';}
 function findFormula(){
   var task=document.getElementById('task').value;
-  document.getElementById('out').innerHTML='<h3>FORMULA</h3><p>='+formulaFor(task)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FORMULA</h3><p>='+formulaFor(task)+'</p>';
   document.getElementById('out').style.display='block';
 }

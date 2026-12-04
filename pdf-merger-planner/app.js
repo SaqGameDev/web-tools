@@ -17,6 +17,6 @@ function makeMergePlan(){
   var files=document.getElementById('files').value.split('\n').map(function(f){return f.trim();}).filter(function(f){return f;});
   if(!files.length){alert('List at least one PDF file.');return;}
   var plan=mergePlan(files);
-  document.getElementById('out').innerHTML='<h3>MERGE PLAN</h3><p>'+files.length+' file(s), in this order:</p><ol><li>'+plan.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3>MERGE PLAN</h3><p style="font-size:24px">'+files.length+' file(s), in this order:</p><ol><li>'+plan.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

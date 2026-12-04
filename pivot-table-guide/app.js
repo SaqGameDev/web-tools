@@ -23,6 +23,6 @@ function showPivotSteps(){
   var topic=document.getElementById('topic').value.trim();
   if(!topic){alert('Fill in what you are summarising.');return;}
   var steps=pivotSteps(topic);
-  document.getElementById('out').innerHTML='<h3>PIVOT TABLE — '+topic+'</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PIVOT TABLE — '+topic+'</h3><ol><li>'+steps.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }
