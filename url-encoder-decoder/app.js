@@ -10,21 +10,22 @@ window.WT = {
 };
 
 
+function heroH(t){return '<h3 style="font-size:24px">'+t+'</h3>';}
 function urlEncode(s){return encodeURIComponent(s);}
 function urlDecode(s){return decodeURIComponent(s);}
 function encodeUrl(){
   var s=document.getElementById('text').value;
   if(!s){alert('Fill in the text.');return;}
-  document.getElementById('out').innerHTML='<h3>ENCODED</h3><p>'+urlEncode(s)+'</p>';
+  document.getElementById('out').innerHTML=heroH('ENCODED')+'<p>'+urlEncode(s)+'</p>';
   document.getElementById('out').style.display='block';
 }
 function decodeUrl(){
   var s=document.getElementById('text').value.trim();
   if(!s){alert('Fill in the text.');return;}
   try{
-    document.getElementById('out').innerHTML='<h3>DECODED</h3><p>'+urlDecode(s)+'</p>';
+    document.getElementById('out').innerHTML=heroH('DECODED')+'<p>'+urlDecode(s)+'</p>';
   }catch(e){
-    document.getElementById('out').innerHTML='<h3>ERROR</h3><p>Not valid URL encoding.</p>';
+    document.getElementById('out').innerHTML=heroH('ERROR')+'<p>Not valid URL encoding.</p>';
   }
   document.getElementById('out').style.display='block';
 }

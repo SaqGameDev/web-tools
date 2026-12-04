@@ -24,6 +24,6 @@ function makeTaglines(){
   var benefit=document.getElementById('benefit').value.trim();
   if(!business||!benefit){alert('Fill in business and benefit.');return;}
   var taglines=taglinesFor(business, benefit);
-  document.getElementById('out').innerHTML='<h3>TAGLINES — '+business+'</h3><ol><li>'+taglines.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TAGLINES — '+business+'</h3><ol><li>'+taglines.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

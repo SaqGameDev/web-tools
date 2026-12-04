@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function heroH(t){return '<h3 style="font-size:24px">'+t+'</h3>';}
 function formatJson(s){
   return JSON.stringify(JSON.parse(s), null, 2);
 }
@@ -18,9 +19,9 @@ function formatJsonUI(){
   if(!s){alert('Paste some JSON.');return;}
   try{
     var pretty=formatJson(s);
-    document.getElementById('out').innerHTML='<h3>VALID JSON</h3><pre>'+pretty+'</pre>';
+    document.getElementById('out').innerHTML=heroH('VALID JSON')+'<pre>'+pretty+'</pre>';
   }catch(e){
-    document.getElementById('out').innerHTML='<h3>INVALID JSON</h3><p>'+e.message+'</p>';
+    document.getElementById('out').innerHTML=heroH('INVALID JSON')+'<p>'+e.message+'</p>';
   }
   document.getElementById('out').style.display='block';
 }

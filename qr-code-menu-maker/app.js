@@ -15,6 +15,6 @@ function makeQrMenu(){
   var url=document.getElementById('url').value.trim();
   if(!name||!url){alert('Fill in restaurant and menu URL.');return;}
   var qr='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data='+encodeURIComponent(url);
-  document.getElementById('out').innerHTML='<h3>QR MENU — '+name+'</h3><p>Scan to see the menu: '+url+'</p><p><img src="'+qr+'" alt="QR code for the menu"></p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">QR MENU — '+name+'</h3><p>Scan to see the menu: '+url+'</p><p><img src="'+qr+'" alt="QR code for the menu"></p>';
   document.getElementById('out').style.display='block';
 }

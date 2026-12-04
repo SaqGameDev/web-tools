@@ -22,6 +22,6 @@ function mdPreview(s){
 function previewMarkdown(){
   var s=document.getElementById('input').value;
   if(!s.trim()){alert('Write some markdown.');return;}
-  document.getElementById('out').innerHTML='<h3>PREVIEW</h3><div>'+mdPreview(s)+'</div>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PREVIEW</h3><div>'+mdPreview(s)+'</div>';
   document.getElementById('out').style.display='block';
 }

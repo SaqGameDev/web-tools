@@ -16,6 +16,6 @@ function htmlEscape(s){
 function encodeHtml(){
   var s=document.getElementById('text').value;
   if(!s){alert('Fill in the text.');return;}
-  document.getElementById('out').innerHTML='<h3>ESCAPED</h3><p>'+htmlEscape(s)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ESCAPED</h3><p>'+htmlEscape(s)+'</p>';
   document.getElementById('out').style.display='block';
 }

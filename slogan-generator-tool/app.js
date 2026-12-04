@@ -23,6 +23,6 @@ function makeSlogans(){
   var brand=document.getElementById('brand').value.trim();
   if(!brand){alert('Fill in the brand.');return;}
   var slogans=slogansFor(brand);
-  document.getElementById('out').innerHTML='<h3>SLOGANS — '+brand+'</h3><ol><li>'+slogans.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SLOGANS — '+brand+'</h3><ol><li>'+slogans.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

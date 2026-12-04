@@ -17,7 +17,7 @@ function showGradient(){
   var angle=parseInt(document.getElementById('angle').value,10);
   if(isNaN(angle)){alert('Fill in the angle.');return;}
   var css=gradientCss(c1, c2, angle);
-  document.getElementById('out').innerHTML='<h3>GRADIENT CSS</h3><p>'+css+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GRADIENT CSS</h3><p>'+css+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('preview').style.background=css;
 }

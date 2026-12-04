@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function heroH(t){return '<h3 style="font-size:24px">'+t+'</h3>';}
 function regexMatches(pattern, text){
   var re=new RegExp(pattern, 'g');
   return text.match(re)||[];
@@ -20,9 +21,9 @@ function testRegex(){
   if(!pattern||!text){alert('Fill in pattern and test text.');return;}
   try{
     var matches=regexMatches(pattern, text);
-    document.getElementById('out').innerHTML='<h3>MATCHES</h3><p>'+matches.length+' match(es): '+matches.join(', ')+'</p>';
+    document.getElementById('out').innerHTML=heroH('MATCHES')+'<p>'+matches.length+' match(es): '+matches.join(', ')+'</p>';
   }catch(e){
-    document.getElementById('out').innerHTML='<h3>ERROR</h3><p>'+e.message+'</p>';
+    document.getElementById('out').innerHTML=heroH('ERROR')+'<p>'+e.message+'</p>';
   }
   document.getElementById('out').style.display='block';
 }
