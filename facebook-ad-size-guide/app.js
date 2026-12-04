@@ -14,6 +14,6 @@ var AD_SIZES={Feed:'1080 x 1080', Story:'1080 x 1920', Reels:'1080 x 1920', 'Rig
 function adSize(placement){return AD_SIZES[placement]||'1080 x 1080';}
 function showAdSize(){
   var placement=document.getElementById('placement').value;
-  document.getElementById('out').innerHTML='<h3>FACEBOOK AD SIZE — '+placement+'</h3><p>Make your image <b>'+adSize(placement)+'</b> pixels.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FACEBOOK AD SIZE — '+placement+'</h3><p>Make your image <b>'+adSize(placement)+'</b> pixels.</p>';
   document.getElementById('out').style.display='block';
 }

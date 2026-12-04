@@ -23,6 +23,6 @@ function makeKeywordIdeas(){
   var seed=document.getElementById('seed').value.trim();
   if(!seed){alert('Fill in the seed keyword.');return;}
   var ideas=keywordIdeas(seed);
-  document.getElementById('out').innerHTML='<h3>KEYWORD IDEAS — '+seed+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">KEYWORD IDEAS — '+seed+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

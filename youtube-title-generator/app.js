@@ -23,6 +23,6 @@ function makeYoutubeTitles(){
   var topic=document.getElementById('topic').value.trim();
   if(!topic){alert('Fill in the topic.');return;}
   var titles=youtubeTitles(topic);
-  document.getElementById('out').innerHTML='<h3>YOUTUBE TITLES — '+topic+'</h3><ol><li>'+titles.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">YOUTUBE TITLES — '+topic+'</h3><ol><li>'+titles.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

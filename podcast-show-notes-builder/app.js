@@ -15,6 +15,6 @@ function makeShowNotes(){
   var guest=document.getElementById('guest').value.trim();
   var topics=document.getElementById('topics').value.trim();
   if(!title||!guest||!topics){alert('Fill in title, guest and topics.');return;}
-  document.getElementById('out').innerHTML='<h3>SHOW NOTES</h3><p><b>'+title+'</b> — with guest '+guest+'.</p><p>In this episode: '+topics+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHOW NOTES</h3><p><b>'+title+'</b> — with guest '+guest+'.</p><p>In this episode: '+topics+'.</p>';
   document.getElementById('out').style.display='block';
 }

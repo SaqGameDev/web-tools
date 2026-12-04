@@ -22,6 +22,6 @@ function checkTitle(){
   var title=document.getElementById('title').value.trim();
   var keyword=document.getElementById('keyword').value.trim();
   if(!title||!keyword){alert('Fill in title and keyword.');return;}
-  document.getElementById('out').innerHTML='<h3>SEO TITLE SCORE</h3><p>'+title+'</p><p>Score: <b>'+titleScore(title, keyword)+'</b> / 100.</p>';
+  document.getElementById('out').innerHTML='<h3>SEO TITLE SCORE</h3><p>'+title+'</p><p style="font-size:26px">Score: <b>'+titleScore(title, keyword)+'</b> / 100.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -20,6 +20,6 @@ function metaScore(d){
 function checkMeta(){
   var d=document.getElementById('description').value.trim();
   if(!d){alert('Fill in the description.');return;}
-  document.getElementById('out').innerHTML='<h3>META DESCRIPTION SCORE</h3><p>'+d.length+' characters.</p><p>Score: <b>'+metaScore(d)+'</b> / 100.</p>';
+  document.getElementById('out').innerHTML='<h3>META DESCRIPTION SCORE</h3><p>'+d.length+' characters.</p><p style="font-size:26px">Score: <b>'+metaScore(d)+'</b> / 100.</p>';
   document.getElementById('out').style.display='block';
 }

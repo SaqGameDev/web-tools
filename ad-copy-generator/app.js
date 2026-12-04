@@ -15,6 +15,6 @@ function makeAdCopy(){
   var price=document.getElementById('price').value;
   var benefit=document.getElementById('benefit').value.trim();
   if(!product||!price||!benefit){alert('Fill in product, price and benefit.');return;}
-  document.getElementById('out').innerHTML='<h3>AD COPY</h3><p><b>'+product+'</b> — '+benefit+'. Only '+price+'. Try it now.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">AD COPY</h3><p><b>'+product+'</b> — '+benefit+'. Only '+price+'. Try it now.</p>';
   document.getElementById('out').style.display='block';
 }

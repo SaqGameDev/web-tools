@@ -18,6 +18,6 @@ var CAPTIONS={
 function captionAt(mood, i){return CAPTIONS[mood][i%CAPTIONS[mood].length];}
 function showCaption(){
   var mood=document.getElementById('mood').value;
-  document.getElementById('out').innerHTML='<h3>CAPTION — '+mood+'</h3><p>'+captionAt(mood, 0)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CAPTION — '+mood+'</h3><p>'+captionAt(mood, 0)+'</p>';
   document.getElementById('out').style.display='block';
 }

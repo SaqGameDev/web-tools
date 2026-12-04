@@ -23,6 +23,6 @@ function makeTiktokIdeas(){
   var topic=document.getElementById('topic').value.trim();
   if(!topic){alert('Fill in the topic.');return;}
   var ideas=tiktokIdeas(topic);
-  document.getElementById('out').innerHTML='<h3>TIKTOK IDEAS — '+topic+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TIKTOK IDEAS — '+topic+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }
