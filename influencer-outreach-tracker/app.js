@@ -12,6 +12,7 @@ window.WT = {
 
 function loadInfluencers(){try{return JSON.parse(localStorage.getItem('wt_influencers')||'[]');}catch(e){return [];}}
 function countInfluencers(){return loadInfluencers().length;}
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function addInfluencer(){
   var name=document.getElementById('name').value.trim();
   var platform=document.getElementById('platform').value;
@@ -19,6 +20,6 @@ function addInfluencer(){
   if(!name||isNaN(rate)){alert('Fill in influencer and rate.');return;}
   var list=loadInfluencers(); list.push({name:name, platform:platform, rate:rate});
   localStorage.setItem('wt_influencers', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>INFLUENCER OUTREACH</h3><p>'+list.length+' influencer(s) tracked.</p><p>Latest: '+name+' on '+platform+' ('+rate+').</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">INFLUENCER OUTREACH</h3><p>'+list.length+' influencer(s) tracked.</p><p>Latest: '+name+' on '+platform+' ('+m(rate,2)+').</p>';
   document.getElementById('out').style.display='block';
 }

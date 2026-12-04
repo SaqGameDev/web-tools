@@ -23,6 +23,6 @@ function makeSurveyQuestions(){
   var topic=document.getElementById('topic').value.trim();
   if(!topic){alert('Fill in the topic.');return;}
   var questions=surveyQuestions(topic);
-  document.getElementById('out').innerHTML='<h3>SURVEY QUESTIONS — '+topic+'</h3><ol><li>'+questions.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SURVEY QUESTIONS — '+topic+'</h3><ol><li>'+questions.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

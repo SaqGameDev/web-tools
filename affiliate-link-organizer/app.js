@@ -18,6 +18,6 @@ function addAffiliateLink(){
   if(!name||!url){alert('Fill in link name and URL.');return;}
   var list=loadLinks(); list.push({name:name, url:url});
   localStorage.setItem('wt_affiliatelinks', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>AFFILIATE LINKS</h3><p>'+list.length+' link(s) organized.</p><p>Latest: '+name+' — '+url+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">AFFILIATE LINKS</h3><p>'+list.length+' link(s) organized.</p><p>Latest: '+name+' — '+url+'.</p>';
   document.getElementById('out').style.display='block';
 }

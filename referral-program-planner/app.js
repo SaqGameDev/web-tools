@@ -14,6 +14,6 @@ function makeReferralPlan(){
   var product=document.getElementById('product').value.trim();
   var reward=document.getElementById('reward').value.trim();
   if(!product||!reward){alert('Fill in product and reward.');return;}
-  document.getElementById('out').innerHTML='<h3>REFERRAL PROGRAM</h3><p>Share '+product+' with a friend — you both get '+reward+' when they join.</p><p>Step 1: give every customer a link. Step 2: track the signups. Step 3: pay the reward.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">REFERRAL PROGRAM</h3><p>Share '+product+' with a friend — you both get '+reward+' when they join.</p><p>Step 1: give every customer a link. Step 2: track the signups. Step 3: pay the reward.</p>';
   document.getElementById('out').style.display='block';
 }

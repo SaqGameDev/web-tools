@@ -23,6 +23,6 @@ function makeContestIdeas(){
   var niche=document.getElementById('niche').value.trim();
   if(!niche){alert('Fill in the niche.');return;}
   var ideas=contestIdeas(niche);
-  document.getElementById('out').innerHTML='<h3>CONTEST IDEAS — '+niche+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CONTEST IDEAS — '+niche+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

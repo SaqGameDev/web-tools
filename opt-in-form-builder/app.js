@@ -14,7 +14,7 @@ function makeOptInForm(){
   var site=document.getElementById('site').value.trim();
   var offer=document.getElementById('offer').value.trim();
   if(!site||!offer){alert('Fill in site name and free offer.');return;}
-  document.getElementById('out').innerHTML='<h3>OPT-IN FORM</h3><p>Join the '+site+' list and get: '+offer+'.</p><p>Email: [your email] — Button: Get it free</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">OPT-IN FORM</h3><p>Join the '+site+' list and get: '+offer+'.</p><p>Email: [your email] — Button: Get it free</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('copyBtn').style.display='inline-block';
 }
