@@ -19,6 +19,7 @@ function startMetronome(){
   stopMetronome();
   MET.ctx=new (window.AudioContext||window.webkitAudioContext)();
   MET.beats=0;
+  var head='<h3 style="font-size:24px">METRONOME — '+bpm+' BPM</h3>';
   MET.timer=setInterval(function(){
     var osc=MET.ctx.createOscillator(); var gain=MET.ctx.createGain();
     osc.frequency.value=MET.beats%4===0?880:660;
@@ -27,9 +28,9 @@ function startMetronome(){
     osc.connect(gain); gain.connect(MET.ctx.destination);
     osc.start(); osc.stop(MET.ctx.currentTime+0.09);
     MET.beats++;
-    document.getElementById('out').innerHTML='<h3>METRONOME — '+bpm+' BPM</h3><p>Beat '+MET.beats+' ('+beatInterval(bpm)+' ms per beat).</p>';
+    document.getElementById('out').innerHTML=head+'<p>Beat '+MET.beats+' ('+beatInterval(bpm)+' ms per beat).</p>';
   }, beatInterval(bpm));
-  document.getElementById('out').innerHTML='<h3>METRONOME — '+bpm+' BPM</h3><p>Playing…</p>';
+  document.getElementById('out').innerHTML=head+'<p>Playing…</p>';
   document.getElementById('out').style.display='block';
 }
 function stopMetronome(){if(MET.timer){clearInterval(MET.timer); MET.timer=null;}}

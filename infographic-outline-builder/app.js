@@ -14,7 +14,7 @@ function buildInfographic(){
   var topic=document.getElementById('topic').value.trim()||'Topic';
   var stats=[1,2,3].map(function(i){return document.getElementById('s'+i).value.trim();}).filter(function(x){return x;});
   var conclusion=document.getElementById('conclusion').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>INFOGRAPHIC OUTLINE — '+topic+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">INFOGRAPHIC OUTLINE — '+topic+'</h3>'
     +'<p><b>Title:</b> '+topic+'</p>'
     +stats.map(function(s,i){return '<p><b>Stat '+(i+1)+':</b> '+s+'</p>';}).join('')
     +(conclusion?'<p><b>Conclusion:</b> '+conclusion+'</p>':'');

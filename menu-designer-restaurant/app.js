@@ -20,7 +20,7 @@ function addDish(){var d=document.getElementById('dish').value.trim();
 function clearMenu(){if(confirm('Clear the whole menu?')){localStorage.removeItem('wt_menu'); renderMenu();}}
 function renderMenu(){var a=MN();
   var name=document.getElementById('name').value.trim()||'Restaurant';
-  document.getElementById('out').innerHTML='<h3>MENU — '+name+' ('+a.length+' dish(es))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MENU — '+name+' ('+a.length+' dish(es))</h3>'
     +a.map(function(x){return '<p>'+x.d+' .......... '+x.p+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

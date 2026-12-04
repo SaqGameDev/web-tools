@@ -20,7 +20,7 @@ function addService(){var s=document.getElementById('service').value.trim();
 function clearPrices(){if(confirm('Clear the whole list?')){localStorage.removeItem('wt_prices'); renderPrices();}}
 function renderPrices(){var a=PL();
   var name=document.getElementById('name').value.trim()||'Business';
-  document.getElementById('out').innerHTML='<h3>PRICE LIST — '+name+' ('+a.length+' service(s))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PRICE LIST — '+name+' ('+a.length+' service(s))</h3>'
     +a.map(function(x){return '<p>'+x.s+' .......... '+x.p+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

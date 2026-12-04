@@ -28,7 +28,7 @@ function stopRecording(){
     var blob=new Blob(REC.chunks, {type:'audio/webm'});
     var link=document.createElement('a'); link.download='voice-note.webm'; link.href=URL.createObjectURL(blob); link.click();
     var secs=Math.round((Date.now()-REC.started)/1000);
-    document.getElementById('out').innerHTML='<h3>RECORDED</h3><p>'+formatTime(secs)+' saved as a voice note.</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">RECORDED</h3><p>'+formatTime(secs)+' saved as a voice note.</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
     REC.recording=false;
   };

@@ -22,6 +22,6 @@ function playString(){
   gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime+2);
   osc.connect(gain); gain.connect(ctx.destination);
   osc.start(); osc.stop(ctx.currentTime+2);
-  document.getElementById('out').innerHTML='<h3>TUNER — '+name+'</h3><p>Playing '+freq.toFixed(2)+' Hz for 2 seconds. Tune your string to match.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TUNER — '+name+'</h3><p>Playing '+freq.toFixed(2)+' Hz for 2 seconds. Tune your string to match.</p>';
   document.getElementById('out').style.display='block';
 }

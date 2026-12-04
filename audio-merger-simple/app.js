@@ -24,7 +24,7 @@ function mergeAudio(){
     out.getChannelData(0).set(parts[1].getChannelData(0), parts[0].length);
     var blob=new Blob([encodeWAV(out.getChannelData(0), sr)], {type:'audio/wav'});
     var link=document.createElement('a'); link.download='merged.wav'; link.href=URL.createObjectURL(blob); link.click();
-    document.getElementById('out').innerHTML='<h3>MERGED</h3><p>Combined length: '+mergeDuration(parts[0].duration, parts[1].duration)+'s, saved as WAV.</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">MERGED</h3><p>Combined length: '+mergeDuration(parts[0].duration, parts[1].duration)+'s, saved as WAV.</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   }).catch(function(){alert('Could not read one of those audio files. Try WAV or MP3 files.');});
 }

@@ -22,6 +22,6 @@ function playNote(){
   gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime+1.5);
   osc.connect(gain); gain.connect(ctx.destination);
   osc.start(); osc.stop(ctx.currentTime+1.5);
-  document.getElementById('out').innerHTML='<h3>PIANO — '+name+'</h3><p>Playing '+freq.toFixed(2)+' Hz.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PIANO — '+name+'</h3><p>Playing '+freq.toFixed(2)+' Hz.</p>';
   document.getElementById('out').style.display='block';
 }

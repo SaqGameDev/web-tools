@@ -39,7 +39,7 @@ function trimAudio(){
     var wav=encodeWAV(samples, sr);
     var blob=new Blob([wav], {type:'audio/wav'});
     var link=document.createElement('a'); link.download='trimmed-'+file.name.replace(/\.[^.]+$/,'')+'.wav'; link.href=URL.createObjectURL(blob); link.click();
-    document.getElementById('out').innerHTML='<h3>TRIMMED</h3><p>Kept '+start+'s to '+end+'s = '+trimSeconds(decoded.duration, start, end)+'s, saved as WAV.</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRIMMED</h3><p>Kept '+start+'s to '+end+'s = '+trimSeconds(decoded.duration, start, end)+'s, saved as WAV.</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   }).catch(function(){alert('Could not read that audio file. Try a WAV or MP3 file.');});
 }
