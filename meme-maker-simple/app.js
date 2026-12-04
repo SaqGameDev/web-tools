@@ -14,7 +14,7 @@ function buildMeme(){
   var top=document.getElementById('top').value.trim()||'';
   var bottom=document.getElementById('bottom').value.trim()||'';
   var color=document.getElementById('color').value;
-  document.getElementById('out').innerHTML='<h3>MEME</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEME</h3>'
     +'<div style="background:'+color+';color:#fff;border-radius:8px;padding:24px;max-width:360px;text-align:center">'
     +'<p style="font-size:20px;font-weight:bold;margin:8px 0">'+top+'</p>'
     +'<p style="font-size:20px;font-weight:bold;margin:8px 0">'+bottom+'</p></div>';

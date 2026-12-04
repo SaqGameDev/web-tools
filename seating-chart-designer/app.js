@@ -20,7 +20,7 @@ function addTable(){var t=document.getElementById('table').value.trim();
 function clearChart(){if(confirm('Clear the whole chart?')){localStorage.removeItem('wt_seating'); renderChart();}}
 function renderChart(){var a=SC();
   var total=a.reduce(function(n,t){return n+t.guests.length;},0);
-  document.getElementById('out').innerHTML='<h3>SEATING CHART — '+a.length+' table(s), '+total+' guest(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SEATING CHART — '+a.length+' table(s), '+total+' guest(s)</h3>'
     +a.map(function(t){return '<p><b>'+t.t+':</b> '+t.guests.join(', ')+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

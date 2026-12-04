@@ -24,7 +24,7 @@ function renderGrid(){var a=GP();
     cells+=p?'<div style="background:'+p.color+';color:#fff;aspect-ratio:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px;font-size:12px">'+p.c+'</div>'
             :'<div style="border:1px dashed #ccc;aspect-ratio:1;display:flex;align-items:center;justify-content:center;color:#999">Empty</div>';
   }
-  document.getElementById('out').innerHTML='<h3>INSTAGRAM GRID — '+a.length+' of 9 planned</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">INSTAGRAM GRID — '+a.length+' of 9 planned</h3>'
     +'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:320px">'+cells+'</div>';
   document.getElementById('out').style.display='block';}
 renderGrid();

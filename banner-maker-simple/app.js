@@ -14,7 +14,7 @@ function buildBanner(){
   var text=document.getElementById('text').value.trim()||'Banner';
   var size=document.getElementById('size').value;
   var color=document.getElementById('color').value;
-  document.getElementById('out').innerHTML='<h3>BANNER — '+size+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BANNER — '+size+'</h3>'
     +'<div style="background:'+color+';color:#fff;border-radius:8px;padding:24px;text-align:center">'
     +'<p style="font-size:22px;font-weight:bold;margin:0">'+text+'</p></div>';
   document.getElementById('out').style.display='block';

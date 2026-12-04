@@ -15,7 +15,7 @@ function buildCertificate(){
   var course=document.getElementById('course').value.trim()||'';
   var date=document.getElementById('date').value||'';
   var issuer=document.getElementById('issuer').value.trim()||'';
-  document.getElementById('out').innerHTML='<h3>CERTIFICATE</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CERTIFICATE</h3>'
     +'<div style="border:4px double #b8860b;border-radius:8px;padding:32px;max-width:480px;text-align:center">'
     +'<p style="font-size:22px;font-weight:bold;margin:0">Certificate of Completion</p>'
     +'<p>This is to certify that</p>'

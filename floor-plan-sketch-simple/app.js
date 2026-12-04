@@ -21,7 +21,7 @@ function addRoom(){var name=document.getElementById('room').value.trim();
 function clearPlan(){if(confirm('Clear the whole plan?')){localStorage.removeItem('wt_floorplan'); renderPlan();}}
 function renderPlan(){var a=FP();
   var total=a.reduce(function(n,r){return n+roomArea(r.w, r.l);},0);
-  document.getElementById('out').innerHTML='<h3>FLOOR PLAN — '+a.length+' room(s), '+total+' sq m total</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FLOOR PLAN — '+a.length+' room(s), '+total+' sq m total</h3>'
     +a.map(function(r){return '<p><span style="display:inline-block;width:16px;height:16px;background:'+r.color+';border:1px solid #999"></span> <b>'+r.name+':</b> '+r.w+'m x '+r.l+'m = '+roomArea(r.w, r.l)+' sq m</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

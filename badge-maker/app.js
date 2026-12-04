@@ -14,11 +14,11 @@ function buildBadge(){
   var name=document.getElementById('name').value.trim()||'Name';
   var role=document.getElementById('role').value.trim()||'';
   var event=document.getElementById('event').value.trim()||'';
-  document.getElementById('out').innerHTML='<h3>BADGE</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BADGE</h3>'
     +'<div style="border:2px solid #3355ff;border-radius:10px;padding:20px;max-width:280px;text-align:center">'
     +'<p style="font-size:22px;font-weight:bold;margin:0">'+name+'</p>'
     +(role?'<p style="margin:4px 0">'+role+'</p>':'')
-    +(event?'<p style="margin:4px 0;color:#555">'+event+'</p>':'')
+    +(event?'<p style="margin:4px 0;color:var(--muted)">'+event+'</p>':'')
     +'</div>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
