@@ -15,7 +15,7 @@ function makeCopyright(){
   var year=document.getElementById('year').value;
   var title=document.getElementById('title').value.trim();
   if(!author||!year||!title){alert('Fill in author, year and title.');return;}
-  document.getElementById('out').innerHTML='<h3>COPYRIGHT NOTICE</h3><p>Copyright (c) '+year+' '+author+'. All rights reserved. Work: '+title+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COPYRIGHT NOTICE</h3><p>Copyright (c) '+year+' '+author+'. All rights reserved. Work: '+title+'.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('copyBtn').style.display='inline-block';
 }

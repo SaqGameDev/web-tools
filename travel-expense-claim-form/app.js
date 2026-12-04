@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function totalExpenses(list){return Math.round(list.reduce(function(a,b){return a+b;},0)*100)/100;}
 function loadTravelExpenses(){try{return JSON.parse(localStorage.getItem('wt_travelexpenses')||'[]');}catch(e){return [];}}
 function addTravelExpense(){
@@ -19,6 +20,6 @@ function addTravelExpense(){
   if(!trip||!item||isNaN(amount)){alert('Fill in trip, item and amount.');return;}
   var list=loadTravelExpenses(); list.push(amount);
   localStorage.setItem('wt_travelexpenses', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>TRAVEL EXPENSE CLAIM — '+trip+'</h3><p>'+list.length+' item(s) — total '+totalExpenses(list)+'.</p><p>Latest: '+item+' ('+amount+').</p>';
+  document.getElementById('out').innerHTML='<h3>TRAVEL EXPENSE CLAIM — '+trip+'</h3><p style="font-size:24px">'+list.length+' item(s) — total '+m(totalExpenses(list),2)+'.</p><p>Latest: '+item+' ('+m(amount,2)+').</p>';
   document.getElementById('out').style.display='block';
 }

@@ -16,7 +16,7 @@ function makeCoverLetter(){
   var company=document.getElementById('company').value.trim();
   var skill=document.getElementById('skill').value.trim();
   if(!name||!role||!company||!skill){alert('Fill in name, role, company and key skill.');return;}
-  document.getElementById('out').innerHTML='<h3>COVER LETTER (DRAFT)</h3><p>Dear '+company+' hiring team,</p><p>I, <b>'+name+'</b>, apply for the '+role+' role. My key skill is '+skill+', and I want to bring it to your team.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COVER LETTER (DRAFT)</h3><p>Dear '+company+' hiring team,</p><p>I, <b>'+name+'</b>, apply for the '+role+' role. My key skill is '+skill+', and I want to bring it to your team.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

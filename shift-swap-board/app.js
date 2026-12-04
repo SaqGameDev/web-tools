@@ -19,6 +19,6 @@ function addSwap(){
   if(!name||!date||!shift){alert('Fill in name, date and shift.');return;}
   var list=loadSwaps(); list.push({name:name, date:date, shift:shift});
   localStorage.setItem('wt_swaps', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>SHIFT SWAP BOARD</h3><p>'+list.length+' request(s) posted.</p><p>Latest: '+name+' — '+date+' ('+shift+').</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SHIFT SWAP BOARD</h3><p>'+list.length+' request(s) posted.</p><p>Latest: '+name+' — '+date+' ('+shift+').</p>';
   document.getElementById('out').style.display='block';
 }

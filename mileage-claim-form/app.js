@@ -10,11 +10,12 @@ window.WT = {
 };
 
 
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function mileageClaim(miles, rate){return Math.round(miles*rate*100)/100;}
 function makeMileageClaim(){
   var miles=parseFloat(document.getElementById('miles').value);
   var rate=parseFloat(document.getElementById('rate').value);
   if(isNaN(miles)||isNaN(rate)){alert('Fill in miles and rate.');return;}
-  document.getElementById('out').innerHTML='<h3>MILEAGE CLAIM</h3><p>'+miles+' miles at '+rate+' a mile — claim <b>'+mileageClaim(miles, rate)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>MILEAGE CLAIM</h3><p style="font-size:24px">'+m(miles,0,2)+' miles at '+rate+' a mile — claim <b>'+m(mileageClaim(miles, rate),2)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

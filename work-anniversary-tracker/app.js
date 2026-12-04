@@ -25,6 +25,6 @@ function addAnniversary(){
   var list=loadAnniversaries(); list.push({name:name, start:start});
   localStorage.setItem('wt_anniversaries', JSON.stringify(list));
   var today=new Date().toISOString().slice(0,10);
-  document.getElementById('out').innerHTML='<h3>WORK ANNIVERSARIES</h3><p>'+list.length+' person(s) tracked.</p><p>Latest: '+name+' — '+yearsOfService(start, today)+' year(s) of service.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WORK ANNIVERSARIES</h3><p>'+list.length+' person(s) tracked.</p><p>Latest: '+name+' — '+yearsOfService(start, today)+' year(s) of service.</p>';
   document.getElementById('out').style.display='block';
 }

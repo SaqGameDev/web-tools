@@ -18,6 +18,6 @@ function addSickDay(){
   if(!date||!reason){alert('Fill in date and reason.');return;}
   var list=loadSickDays(); list.push({date:date, reason:reason});
   localStorage.setItem('wt_sickdays', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>SICK DAY LOG</h3><p>'+list.length+' sick day(s) logged.</p><p>Latest: '+date+' — '+reason+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SICK DAY LOG</h3><p>'+list.length+' sick day(s) logged.</p><p>Latest: '+date+' — '+reason+'.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -24,6 +24,6 @@ function questionAt(i){return QUESTIONS[i%QUESTIONS.length];}
 function showQuestion(){
   var i=parseInt(document.getElementById('qIndex').value,10);
   var item=questionAt(i);
-  document.getElementById('out').innerHTML='<h3>QUESTION</h3><p><b>'+item.q+'</b></p><p>Tip: '+item.tip+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">QUESTION</h3><p><b>'+item.q+'</b></p><p>Tip: '+item.tip+'</p>';
   document.getElementById('out').style.display='block';
 }

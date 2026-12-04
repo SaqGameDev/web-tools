@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function totalExpenses(list){return Math.round(list.reduce(function(a,b){return a+b;},0)*100)/100;}
 function loadExpenses(){try{return JSON.parse(localStorage.getItem('wt_expenses')||'[]');}catch(e){return [];}}
 function addExpense(){
@@ -18,6 +19,6 @@ function addExpense(){
   if(!item||isNaN(amount)){alert('Fill in item and amount.');return;}
   var list=loadExpenses(); list.push(amount);
   localStorage.setItem('wt_expenses', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>EXPENSE CLAIM</h3><p>'+list.length+' item(s) — total '+totalExpenses(list)+'.</p><p>Latest: '+item+' ('+amount+').</p>';
+  document.getElementById('out').innerHTML='<h3>EXPENSE CLAIM</h3><p style="font-size:24px">'+list.length+' item(s) — total '+m(totalExpenses(list),2)+'.</p><p>Latest: '+item+' ('+m(amount,2)+').</p>';
   document.getElementById('out').style.display='block';
 }

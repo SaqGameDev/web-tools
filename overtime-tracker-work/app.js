@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function totalHours(list){return Math.round(list.reduce(function(a,b){return a+b;},0)*100)/100;}
 function loadOvertime(){try{return JSON.parse(localStorage.getItem('wt_overtime')||'[]');}catch(e){return [];}}
 function addOvertime(){
@@ -18,6 +19,6 @@ function addOvertime(){
   if(!date||isNaN(hours)){alert('Fill in date and hours.');return;}
   var list=loadOvertime(); list.push(hours);
   localStorage.setItem('wt_overtime', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>OVERTIME</h3><p>'+list.length+' entry(ies) — total '+totalHours(list)+' hours.</p>';
+  document.getElementById('out').innerHTML='<h3>OVERTIME</h3><p style="font-size:24px">'+list.length+' entry(ies) — total '+m(totalHours(list),0,2)+' hours.</p>';
   document.getElementById('out').style.display='block';
 }

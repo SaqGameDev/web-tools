@@ -19,6 +19,6 @@ function addApplication(){
   if(!company||!role){alert('Fill in company and role.');return;}
   var apps=loadApps(); apps.push({company:company, role:role, status:status});
   localStorage.setItem('wt_jobapps', JSON.stringify(apps));
-  document.getElementById('out').innerHTML='<h3>APPLICATIONS</h3><p>'+apps.length+' application(s) tracked.</p><p>Latest: '+company+' — '+role+' ('+status+').</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">APPLICATIONS</h3><p>'+apps.length+' application(s) tracked.</p><p>Latest: '+company+' — '+role+' ('+status+').</p>';
   document.getElementById('out').style.display='block';
 }

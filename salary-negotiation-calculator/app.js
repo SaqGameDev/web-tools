@@ -10,12 +10,13 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function counterOffer(offer, market){return Math.max(offer, market);}
 function makeCounter(){
   var current=parseFloat(document.getElementById('current').value);
   var offer=parseFloat(document.getElementById('offer').value);
   var market=parseFloat(document.getElementById('market').value);
   if(isNaN(current)||isNaN(offer)||isNaN(market)){alert('Fill in current salary, offer and market rate.');return;}
-  document.getElementById('out').innerHTML='<h3>COUNTER-OFFER</h3><p>Offer: '+offer+'. Market rate: '+market+'. Ask for <b>'+counterOffer(offer, market)+'</b> — the market rate, if it is higher than the offer.</p>';
+  document.getElementById('out').innerHTML='<h3>COUNTER-OFFER</h3><p style="font-size:24px">Offer: '+m(offer,2)+'. Market rate: '+m(market,2)+'. Ask for <b>'+m(counterOffer(offer, market),2)+'</b> — the market rate, if it is higher than the offer.</p>';
   document.getElementById('out').style.display='block';
 }

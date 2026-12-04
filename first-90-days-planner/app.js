@@ -17,7 +17,7 @@ function makeNinetyDayPlan(){
   var goal60=document.getElementById('goal60').value.trim();
   var goal90=document.getElementById('goal90').value.trim();
   if(!name||!role||!goal30||!goal60||!goal90){alert('Fill in name, role and all three goals.');return;}
-  document.getElementById('out').innerHTML='<h3>FIRST 90 DAYS — '+name+' ('+role+')</h3><p>Day 30: '+goal30+'.</p><p>Day 60: '+goal60+'.</p><p>Day 90: '+goal90+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FIRST 90 DAYS — '+name+' ('+role+')</h3><p>Day 30: '+goal30+'.</p><p>Day 60: '+goal60+'.</p><p>Day 90: '+goal90+'.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

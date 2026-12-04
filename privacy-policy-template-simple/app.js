@@ -15,7 +15,7 @@ function makePrivacy(){
   var email=document.getElementById('email').value.trim();
   var data=document.getElementById('data').value.trim();
   if(!site||!email||!data){alert('Fill in site, email and data collected.');return;}
-  document.getElementById('out').innerHTML='<h3>PRIVACY POLICY (DRAFT)</h3><p><b>'+site+'</b> collects: '+data+'. Contact: '+email+'.</p><p>We never sell your data. Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PRIVACY POLICY (DRAFT)</h3><p><b>'+site+'</b> collects: '+data+'. Contact: '+email+'.</p><p>We never sell your data. Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
