@@ -16,7 +16,7 @@ function makeVolunteer(){
   var role=document.getElementById('role').value.trim();
   var hours=document.getElementById('hours').value;
   if(!volunteer||!charity||!role||!hours){alert('Fill in volunteer, charity, role and hours.');return;}
-  document.getElementById('out').innerHTML='<h3>VOLUNTEER AGREEMENT (DRAFT)</h3><p>This agreement is between <b>'+charity+'</b> and <b>'+volunteer+'</b>.</p><p>Role: '+role+', '+hours+' hours a week. The volunteer is unpaid and can end this at any time.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VOLUNTEER AGREEMENT (DRAFT)</h3><p>This agreement is between <b>'+charity+'</b> and <b>'+volunteer+'</b>.</p><p>Role: '+role+', '+hours+' hours a week. The volunteer is unpaid and can end this at any time.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

@@ -16,7 +16,7 @@ function makeModelRelease(){
   var date=document.getElementById('date').value;
   var usage=document.getElementById('usage').value.trim();
   if(!model||!photographer||!date||!usage){alert('Fill in model, photographer, date and usage.');return;}
-  document.getElementById('out').innerHTML='<h3>MODEL RELEASE FORM (DRAFT)</h3><p>I, <b>'+model+'</b>, give <b>'+photographer+'</b> permission to use photos from the shoot on '+date+' for '+usage+'.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MODEL RELEASE FORM (DRAFT)</h3><p>I, <b>'+model+'</b>, give <b>'+photographer+'</b> permission to use photos from the shoot on '+date+' for '+usage+'.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function makeInsuranceClaim(){
   var name=document.getElementById('name').value.trim();
   var insurer=document.getElementById('insurer').value.trim();
@@ -17,7 +18,7 @@ function makeInsuranceClaim(){
   var amount=document.getElementById('amount').value;
   var incident=document.getElementById('incident').value.trim();
   if(!name||!insurer||!policy||!amount||!incident){alert('Fill in all fields.');return;}
-  document.getElementById('out').innerHTML='<h3>INSURANCE CLAIM LETTER (DRAFT)</h3><p>Dear '+insurer+',</p><p>I, <b>'+name+'</b>, claim '+amount+' under policy '+policy+' for: '+incident+'.</p><p>Please confirm the claim in writing within 14 days.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">INSURANCE CLAIM LETTER (DRAFT)</h3><p>Dear '+insurer+',</p><p>I, <b>'+name+'</b>, claim '+m(amount,2)+' under policy '+policy+' for: '+incident+'.</p><p>Please confirm the claim in writing within 14 days.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

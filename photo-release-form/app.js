@@ -16,7 +16,7 @@ function makePhotoRelease(){
   var event=document.getElementById('event').value.trim();
   var date=document.getElementById('date').value;
   if(!photographer||!subject||!event||!date){alert('Fill in photographer, subject, event and date.');return;}
-  document.getElementById('out').innerHTML='<h3>PHOTO RELEASE FORM (DRAFT)</h3><p>I, <b>'+subject+'</b>, give <b>'+photographer+'</b> permission to use photos of me from '+event+' on '+date+'.</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PHOTO RELEASE FORM (DRAFT)</h3><p>I, <b>'+subject+'</b>, give <b>'+photographer+'</b> permission to use photos of me from '+event+' on '+date+'.</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

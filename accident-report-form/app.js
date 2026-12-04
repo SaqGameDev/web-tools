@@ -16,7 +16,7 @@ function makeAccidentReport(){
   var location=document.getElementById('location').value.trim();
   var description=document.getElementById('description').value.trim();
   if(!reporter||!date||!location||!description){alert('Fill in reporter, date, location and what happened.');return;}
-  document.getElementById('out').innerHTML='<h3>ACCIDENT REPORT</h3><p>Reporter: <b>'+reporter+'</b>. Date: '+date+'. Location: '+location+'.</p><p>What happened: '+description+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ACCIDENT REPORT</h3><p>Reporter: <b>'+reporter+'</b>. Date: '+date+'. Location: '+location+'.</p><p>What happened: '+description+'</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

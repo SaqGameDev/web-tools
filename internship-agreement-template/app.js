@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function monthlyPay(weekly){return Math.round(weekly*4*100)/100;}
 function makeInternship(){
   var intern=document.getElementById('intern').value.trim();
@@ -18,7 +19,7 @@ function makeInternship(){
   var pay=parseFloat(document.getElementById('pay').value);
   var hours=document.getElementById('hours').value;
   if(!intern||!employer||!role||isNaN(pay)||!hours){alert('Fill in intern, employer, role, pay and hours.');return;}
-  document.getElementById('out').innerHTML='<h3>INTERNSHIP AGREEMENT (DRAFT)</h3><p>This agreement is between <b>'+employer+'</b> and <b>'+intern+'</b>.</p><p>Role: '+role+', '+hours+' hours a week, pay '+pay+' a week ('+monthlyPay(pay)+' a month).</p><p>Template only, not legal advice.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">INTERNSHIP AGREEMENT (DRAFT)</h3><p>This agreement is between <b>'+employer+'</b> and <b>'+intern+'</b>.</p><p>Role: '+role+', '+hours+' hours a week, pay '+m(pay,2)+' a week ('+m(monthlyPay(pay),2)+' a month).</p><p>Template only, not legal advice.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

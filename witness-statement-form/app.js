@@ -16,7 +16,7 @@ function makeWitnessStatement(){
   var location=document.getElementById('location').value.trim();
   var statement=document.getElementById('statement').value.trim();
   if(!witness||!date||!location||!statement){alert('Fill in witness, date, location and statement.');return;}
-  document.getElementById('out').innerHTML='<h3>WITNESS STATEMENT</h3><p>I, <b>'+witness+'</b>, was at '+location+' on '+date+'.</p><p>What I saw: '+statement+'</p><p>This is my true statement.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WITNESS STATEMENT</h3><p>I, <b>'+witness+'</b>, was at '+location+' on '+date+'.</p><p>What I saw: '+statement+'</p><p>This is my true statement.</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }
