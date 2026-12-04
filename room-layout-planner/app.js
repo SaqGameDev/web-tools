@@ -23,7 +23,7 @@ function renderLayout(){var a=RL();
   var roomW=parseFloat(document.getElementById('roomW').value)||0, roomL=parseFloat(document.getElementById('roomL').value)||0;
   var roomArea=Math.round(roomW*roomL*100)/100;
   var used=a.reduce(function(n,r){return n+itemArea(r.w, r.l);},0);
-  document.getElementById('out').innerHTML='<h3>ROOM LAYOUT — '+roomW+'m x '+roomL+'m = '+roomArea+' sq m</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ROOM LAYOUT — '+roomW+'m x '+roomL+'m = '+roomArea+' sq m</h3>'
     +'<p>Furniture uses '+used+' sq m of '+roomArea+' sq m.</p>'
     +a.map(function(r){var fits=(r.w<=roomW&&r.l<=roomL)?'Fits':'TOO BIG for this room';
       return '<p><span style="display:inline-block;width:16px;height:16px;background:'+r.color+';border:1px solid #999"></span> <b>'+r.name+':</b> '+r.w+'m x '+r.l+'m = '+itemArea(r.w, r.l)+' sq m — '+fits+'</p>';}).join('');

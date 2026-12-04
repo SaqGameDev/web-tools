@@ -30,7 +30,7 @@ function addWatermark(){
     var p=watermarkXY(pos, img.width, img.height, tw);
     ctx.fillText(text, p.x, p.y);
     var link=document.createElement('a'); link.download='watermarked-'+file.name; link.href=canvas.toDataURL('image/png'); link.click();
-    document.getElementById('out').innerHTML='<h3>WATERMARKED</h3><p>Text "'+text+'" at '+pos+'.</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">WATERMARKED</h3><p>Text "'+text+'" at '+pos+'.</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

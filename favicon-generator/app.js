@@ -22,7 +22,7 @@ function makeFavicons(){
       var ctx=canvas.getContext('2d'); ctx.drawImage(img,0,0,s,s);
       var link=document.createElement('a'); link.download='favicon-'+s+'.png'; link.href=canvas.toDataURL('image/png'); link.click();
     });
-    document.getElementById('out').innerHTML='<h3>FAVICONS MADE</h3><p>Sizes: '+sizes.join(', ')+' px. Downloads started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAVICONS MADE</h3><p>Sizes: '+sizes.join(', ')+' px. Downloads started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

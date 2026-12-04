@@ -20,7 +20,7 @@ function genTexture(){
   var type=document.getElementById('texture').value;
   var color=document.getElementById('color').value;
   var css=textureCSS(type, color);
-  document.getElementById('out').innerHTML='<h3>TEXTURE — '+type+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TEXTURE — '+type+'</h3>'
     +'<div style="height:120px;border-radius:8px;'+css+'"></div>'
     +'<p><code>'+css.replace(/</g,'&lt;')+'</code></p>';
   document.getElementById('out').style.display='block';

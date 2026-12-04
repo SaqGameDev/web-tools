@@ -20,7 +20,7 @@ function genPattern(){
   var type=document.getElementById('pattern').value;
   var c1=document.getElementById('c1').value, c2=document.getElementById('c2').value;
   var css=patternCSS(type, c1, c2);
-  document.getElementById('out').innerHTML='<h3>PATTERN — '+type+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PATTERN — '+type+'</h3>'
     +'<div style="height:120px;border-radius:8px;'+css+'"></div>'
     +'<p><code>'+css.replace(/</g,'&lt;')+'</code></p>';
   document.getElementById('out').style.display='block';

@@ -18,7 +18,7 @@ var ICON_SETS={
 function showIcons(){
   var set=document.getElementById('set').value;
   var icons=ICON_SETS[set];
-  document.getElementById('out').innerHTML='<h3>ICON SET — '+set+' ('+icons.length+' icons)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ICON SET — '+set+' ('+icons.length+' icons)</h3>'
     +'<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:320px">'
     +icons.map(function(i){return '<div style="border:1px solid #ccc;border-radius:8px;padding:16px;text-align:center;font-size:24px">'+i+'</div>';}).join('')
     +'</div>';

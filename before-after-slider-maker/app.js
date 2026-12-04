@@ -18,7 +18,7 @@ function buildSlider(){
   if(!b||!a){alert('Choose both photos first.');return;}
   var pos=parseInt(document.getElementById('pos').value,10);
   var bu=URL.createObjectURL(b), au=URL.createObjectURL(a);
-  document.getElementById('out').innerHTML='<h3>BEFORE / AFTER — '+pos+'%</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">BEFORE / AFTER — '+pos+'%</h3>'
     +'<div style="position:relative;max-width:480px;aspect-ratio:4/3;overflow:hidden;border-radius:8px">'
     +'<img src="'+au+'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">'
     +'<img src="'+bu+'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:'+sliderClip(pos)+'">'

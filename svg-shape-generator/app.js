@@ -25,6 +25,6 @@ function genSVG(){
   var color=document.getElementById('color').value;
   var size=parseInt(document.getElementById('size').value,10)||100;
   var code=svgCode(shape, color, size);
-  document.getElementById('out').innerHTML='<h3>SVG — '+shape+'</h3>'+code+'<p><code>'+code.replace(/</g,'&lt;')+'</code></p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SVG — '+shape+'</h3>'+code+'<p><code>'+code.replace(/</g,'&lt;')+'</code></p>';
   document.getElementById('out').style.display='block';
 }
