@@ -19,6 +19,6 @@ function showEnrollment(){
   var deadline=document.getElementById('deadline').value;
   var today=new Date().toISOString().slice(0,10);
   var left=deadline?daysBetween(today, deadline):null;
-  document.getElementById('out').innerHTML='<h3>ENROLLMENT</h3><p>'+done+' of '+total+' steps done — '+checkProgress(done, total)+'%.'+(left!==null?' '+(left<0?'Deadline passed '+Math.abs(left)+' day(s) ago.':left===0?'Deadline is today.':left+' day(s) left.'):'')+'</p>';
+  document.getElementById('out').innerHTML='<h3>ENROLLMENT</h3><p style="font-size:26px">'+done+' of '+total+' steps done — '+checkProgress(done, total)+'%.'+(left!==null?' '+(left<0?'Deadline passed '+Math.abs(left)+' day(s) ago.':left===0?'Deadline is today.':left+' day(s) left.'):'')+'</p>';
   document.getElementById('out').style.display='block';
 }

@@ -15,6 +15,6 @@ function showReveal(){
   var method=document.getElementById('method').value;
   var date=document.getElementById('date').value;
   if(isNaN(guests)||!date){alert('Enter guests and a date.');return;}
-  document.getElementById('out').innerHTML='<h3>GENDER REVEAL — '+date+', '+guests+' guest(s)</h3><p>Reveal method: <b>'+method+'</b>.</p><p>Plan food for '+guests+' and one camera person to catch the moment.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GENDER REVEAL — '+date+', '+guests+' guest(s)</h3><p>Reveal method: <b>'+method+'</b>.</p><p>Plan food for '+guests+' and one camera person to catch the moment.</p>';
   document.getElementById('out').style.display='block';
 }

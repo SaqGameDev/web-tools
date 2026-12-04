@@ -19,7 +19,7 @@ function addMedical(){var date=document.getElementById('date').value;
   document.getElementById('reason').value=''; document.getElementById('doctor').value=''; renderMedical();}
 function clearMedical(){if(confirm('Clear the log?')){localStorage.removeItem('wt_medical'); renderMedical();}}
 function renderMedical(){var a=MR();
-  document.getElementById('out').innerHTML='<h3>MEDICAL RECORDS — '+a.length+' visit(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEDICAL RECORDS — '+a.length+' visit(s)</h3>'
     +a.map(function(v){return '<p>'+v.date+' — '+v.reason+(v.doctor?' ('+v.doctor+')':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderMedical();

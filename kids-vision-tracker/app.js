@@ -17,7 +17,7 @@ function addVision(){var date=document.getElementById('date').value;
   localStorage.setItem('wt_vision', JSON.stringify(a)); renderVision();}
 function clearVision(){if(confirm('Clear the log?')){localStorage.removeItem('wt_vision'); renderVision();}}
 function renderVision(){var a=VI();
-  document.getElementById('out').innerHTML='<h3>VISION — '+a.length+' check(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VISION — '+a.length+' check(s)</h3>'
     +a.map(function(v){return '<p>'+v.date+' — '+v.result+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderVision();

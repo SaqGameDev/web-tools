@@ -16,7 +16,7 @@ function showAllergyPlan(){
   var allergen=document.getElementById('allergen').value;
   var child=document.getElementById('child').value.trim();
   var steps=allergySteps(allergen);
-  document.getElementById('out').innerHTML='<h3>ALLERGY ACTION PLAN — '+allergen+(child?' ('+child+')':'')+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">ALLERGY ACTION PLAN — '+allergen+(child?' ('+child+')':'')+'</h3>'
     +steps.map(function(s,i){return '<p>'+(i+1)+'. '+s+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }
