@@ -19,6 +19,6 @@ function calcWpm(){
   var correct=0;
   for(var i=0;i<Math.min(typed.length, target.length);i++){if(typed[i]===target[i])correct++;}
   var acc=Math.round(correct/target.length*100);
-  document.getElementById('out').innerHTML='<h3>TYPING SPEED</h3><p>'+wpm(typed.length, seconds)+' words per minute.</p><p>Accuracy: '+acc+'%.</p>';
+  document.getElementById('out').innerHTML='<h3>TYPING SPEED</h3><p style="font-size:24px">'+wpm(typed.length, seconds)+' words per minute.</p><p>Accuracy: '+acc+'%.</p>';
   document.getElementById('out').style.display='block';
 }

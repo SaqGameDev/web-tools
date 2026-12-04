@@ -18,6 +18,6 @@ function checkNote(){
   var answer=document.getElementById('answer').value.trim().toUpperCase();
   if(!answer){alert('Type the note name.');return;}
   var correct=noteName(note);
-  document.getElementById('out').innerHTML='<h3>PIANO NOTES</h3><p>'+note+' is the note <b>'+correct+'</b> ('+noteFreq(note)+' Hz).</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'.')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PIANO NOTES</h3><p>'+note+' is the note <b>'+correct+'</b> ('+noteFreq(note)+' Hz).</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'.')+'</p>';
   document.getElementById('out').style.display='block';
 }

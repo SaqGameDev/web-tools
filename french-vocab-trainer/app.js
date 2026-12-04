@@ -15,6 +15,6 @@ function translateFr(en){return FRENCH[en.toLowerCase()];}
 function frenchScore(answers){var correct=['chat','maison','eau']; var n=0; answers.forEach(function(a,i){if(String(a).trim().toLowerCase()===correct[i])n++;}); return n;}
 function checkFrench(){
   var n=frenchScore([document.getElementById('a1').value, document.getElementById('a2').value, document.getElementById('a3').value]);
-  document.getElementById('out').innerHTML='<h3>FRENCH VOCAB</h3><p>You got <b>'+n+' of 3</b> right.</p><p>Answers: cat = chat, house = maison, water = eau.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FRENCH VOCAB</h3><p>You got <b>'+n+' of 3</b> right.</p><p>Answers: cat = chat, house = maison, water = eau.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -18,7 +18,7 @@ function addExperiment(){var title=document.getElementById('title').value.trim()
   document.getElementById('title').value=''; document.getElementById('hypothesis').value=''; document.getElementById('result').value=''; renderExperiments();}
 function clearExperiments(){if(confirm('Clear the whole log?')){localStorage.removeItem('wt_experiments'); renderExperiments();}}
 function renderExperiments(){var a=EL();
-  document.getElementById('out').innerHTML='<h3>SCIENCE EXPERIMENTS — '+a.length+' logged</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SCIENCE EXPERIMENTS — '+a.length+' logged</h3>'
     +a.map(function(e){return '<p><b>'+e.title+'</b><br>Hypothesis: '+e.hypothesis+'<br>Result: '+e.result+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderExperiments();

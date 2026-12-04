@@ -16,6 +16,6 @@ function checkTyping(){
   var target='Practice makes perfect when the fingers know the way.';
   if(!typed){alert('Type the line first.');return;}
   var acc=accuracy(typed, target);
-  document.getElementById('out').innerHTML='<h3>TYPING PRACTICE</h3><p>Accuracy: <b>'+acc+'%</b>.</p><p>'+(acc===100?'Perfect! Try a longer line.':acc>=90?'Nearly there — check the letters you missed.':'Keep practising — slow down and watch the keys.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>TYPING PRACTICE</h3><p style="font-size:26px">Accuracy: <b>'+acc+'%</b>.</p><p>'+(acc===100?'Perfect! Try a longer line.':acc>=90?'Nearly there — check the letters you missed.':'Keep practising — slow down and watch the keys.')+'</p>';
   document.getElementById('out').style.display='block';
 }

@@ -18,6 +18,6 @@ function checkVerb(){
   var answer=document.getElementById('answer').value.trim().toLowerCase();
   if(!answer){alert('Type your conjugation.');return;}
   var correct=conjugate(verb, pronoun);
-  document.getElementById('out').innerHTML='<h3>SPANISH VERBS</h3><p>'+verb+' + '+pronoun+' = <b>'+correct+'</b>.</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'.')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SPANISH VERBS</h3><p>'+verb+' + '+pronoun+' = <b>'+correct+'</b>.</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'.')+'</p>';
   document.getElementById('out').style.display='block';
 }

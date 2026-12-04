@@ -19,7 +19,7 @@ function addConcept(){var concept=document.getElementById('concept').value.trim(
   document.getElementById('concept').value=''; document.getElementById('meaning').value=''; renderConcepts();}
 function clearConcepts(){if(confirm('Clear the whole deck?')){localStorage.removeItem('wt_codecards'); renderConcepts();}}
 function renderConcepts(){var a=CF();
-  document.getElementById('out').innerHTML='<h3>CODING CONCEPTS — '+a.length+' card(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CODING CONCEPTS — '+a.length+' card(s)</h3>'
     +a.map(function(c){return '<p><b>'+c.concept+':</b> '+c.meaning+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderConcepts();

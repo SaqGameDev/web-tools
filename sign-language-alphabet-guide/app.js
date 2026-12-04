@@ -14,6 +14,6 @@ var SIGNS={A:'Fist, thumb up along the fingers.', B:'Four fingers up, thumb acro
 function signDesc(letter){return SIGNS[letter];}
 function showSign(){
   var letter=document.getElementById('letter').value;
-  document.getElementById('out').innerHTML='<h3>SIGN — '+letter+'</h3><p>'+signDesc(letter)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SIGN — '+letter+'</h3><p>'+signDesc(letter)+'</p>';
   document.getElementById('out').style.display='block';
 }

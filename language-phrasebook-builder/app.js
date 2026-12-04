@@ -20,7 +20,7 @@ function addPhrase(){var phrase=document.getElementById('phrase').value.trim();
 function clearPhrasebook(){if(confirm('Clear the whole phrasebook?')){localStorage.removeItem('wt_phrasebook'); renderPhrasebook();}}
 function renderPhrasebook(){var a=PB();
   var trip=document.getElementById('trip').value.trim()||'Trip';
-  document.getElementById('out').innerHTML='<h3>PHRASEBOOK — '+trip+' ('+a.length+' phrase(s))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PHRASEBOOK — '+trip+' ('+a.length+' phrase(s))</h3>'
     +a.map(function(p){return '<p><b>'+p.phrase+':</b> '+p.translation+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}
