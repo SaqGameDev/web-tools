@@ -21,7 +21,7 @@ function addVaccine(){var pet=document.getElementById('pet').value.trim();
   document.getElementById('pet').value=''; document.getElementById('vaccine').value=''; renderVaccines();}
 function clearVaccines(){if(confirm('Clear all vaccinations?')){localStorage.removeItem('wt_vaccines'); renderVaccines();}}
 function renderVaccines(){var a=PV();
-  document.getElementById('out').innerHTML='<h3>VACCINATIONS — '+a.length+' recorded</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VACCINATIONS — '+a.length+' recorded</h3>'
     +a.map(function(v){return '<p>'+v.pet+' — '+v.vaccine+', given '+v.given+', next due '+nextVaccineDue(v.given, 12)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderVaccines();

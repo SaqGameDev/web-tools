@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function dailyWaterLitres(showerMins, flushes, tapMins, people){return Math.round((showerMins*9+flushes*6+tapMins*6)*people);}
 function calcWater(){
   var shower=parseFloat(document.getElementById('shower').value)||0;
@@ -17,6 +18,6 @@ function calcWater(){
   var tap=parseFloat(document.getElementById('tap').value)||0;
   var people=parseFloat(document.getElementById('people').value)||1;
   var litres=dailyWaterLitres(shower, flushes, tap, people);
-  document.getElementById('out').innerHTML='<h3>WATER USAGE</h3><p>About <b>'+litres+' litres</b> per day for '+people+' people.</p><p>That is about '+Math.round(litres/people)+' litres per person per day.</p>';
+  document.getElementById('out').innerHTML='<h3>WATER USAGE</h3><p style="font-size:24px">About <b>'+m(litres,0,0)+' litres</b> per day for '+people+' people.</p><p>That is about '+m(Math.round(litres/people),0,0)+' litres per person per day.</p>';
   document.getElementById('out').style.display='block';
 }

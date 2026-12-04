@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function monthlyKwh(watts, hoursPerDay){return Math.round(watts*hoursPerDay*30/1000*100)/100;}
 function calcElectricity(){
   var appliance=document.getElementById('appliance').value.trim()||'Appliance';
@@ -19,6 +20,6 @@ function calcElectricity(){
   if(isNaN(watts)||isNaN(hours)||isNaN(rate)){alert('Enter watts, hours and a rate.');return;}
   var kwh=monthlyKwh(watts, hours);
   var cost=Math.round(kwh*rate*100)/100;
-  document.getElementById('out').innerHTML='<h3>ELECTRICITY — '+appliance+'</h3><p>'+kwh+' kWh per month.</p><p>Cost: <b>'+cost+'</b> per month at '+rate+' per kWh.</p>';
+  document.getElementById('out').innerHTML='<h3>ELECTRICITY — '+appliance+'</h3><p>'+m(kwh,0,2)+' kWh per month.</p><p style="font-size:24px">Cost: <b>'+m(cost,2,2)+'</b> per month at '+rate+' per kWh.</p>';
   document.getElementById('out').style.display='block';
 }

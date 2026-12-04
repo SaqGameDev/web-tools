@@ -16,10 +16,10 @@ function renderAid(){
   var done=JSON.parse(localStorage.getItem('wt_aid')||'[]');
   document.getElementById('checks').innerHTML=AID.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleAid('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="First aid item: '+c+'" '+(on?'checked':'')+' onchange="toggleAid('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, AID.length);
-  document.getElementById('out').innerHTML='<h3>FIRST AID KIT — '+pct+'%</h3><p>'+done.length+' of '+AID.length+' items stocked.'+(pct===100?' Kit complete.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">FIRST AID KIT — '+pct+'%</h3><p>'+done.length+' of '+AID.length+' items stocked.'+(pct===100?' Kit complete.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleAid(i){

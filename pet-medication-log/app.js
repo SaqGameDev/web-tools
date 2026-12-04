@@ -24,7 +24,7 @@ function addDose(){var pet=document.getElementById('pet').value.trim();
   renderDoses();}
 function clearDoses(){if(confirm('Clear the medication log?')){localStorage.removeItem('wt_doses'); renderDoses();}}
 function renderDoses(){var a=PM();
-  document.getElementById('out').innerHTML='<h3>MEDICATION LOG — '+a.length+' dose(s) logged</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEDICATION LOG — '+a.length+' dose(s) logged</h3>'
     +a.map(function(d){return '<p>'+d.pet+' — '+d.medicine+', '+d.date+' at '+d.time+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderDoses();

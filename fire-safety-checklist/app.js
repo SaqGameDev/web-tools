@@ -16,10 +16,10 @@ function renderFire(){
   var done=JSON.parse(localStorage.getItem('wt_fire')||'[]');
   document.getElementById('checks').innerHTML=FIRE.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleFire('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Fire safety check: '+c+'" '+(on?'checked':'')+' onchange="toggleFire('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, FIRE.length);
-  document.getElementById('out').innerHTML='<h3>FIRE SAFETY — '+pct+'%</h3><p>'+done.length+' of '+FIRE.length+' checks done.'+(pct===100?' Fire safety complete.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">FIRE SAFETY — '+pct+'%</h3><p>'+done.length+' of '+FIRE.length+' checks done.'+(pct===100?' Fire safety complete.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleFire(i){

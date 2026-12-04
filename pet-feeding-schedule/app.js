@@ -20,7 +20,7 @@ function addFeeding(){var pet=document.getElementById('pet').value.trim();
   renderFeedings();}
 function clearFeedings(){if(confirm('Clear the feeding log?')){localStorage.removeItem('wt_feedings'); renderFeedings();}}
 function renderFeedings(){var a=PF();
-  document.getElementById('out').innerHTML='<h3>FEEDING LOG — '+a.length+' meal(s) logged</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FEEDING LOG — '+a.length+' meal(s) logged</h3>'
     +a.map(function(f){return '<p>'+f.pet+' — '+f.time+(f.who?' (fed by '+f.who+')':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderFeedings();

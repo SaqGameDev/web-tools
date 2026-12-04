@@ -16,10 +16,10 @@ function renderKit(){
   var done=JSON.parse(localStorage.getItem('wt_kit')||'[]');
   document.getElementById('checks').innerHTML=KIT.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleKit('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Emergency kit item: '+c+'" '+(on?'checked':'')+' onchange="toggleKit('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, KIT.length);
-  document.getElementById('out').innerHTML='<h3>EMERGENCY KIT — '+pct+'%</h3><p>'+done.length+' of '+KIT.length+' items packed.'+(pct===100?' Kit complete.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">EMERGENCY KIT — '+pct+'%</h3><p>'+done.length+' of '+KIT.length+' items packed.'+(pct===100?' Kit complete.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleKit(i){

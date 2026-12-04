@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function heatingCost(kw, hoursPerDay, days, rate){return Math.round(kw*hoursPerDay*days*rate*100)/100;}
 function calcHeating(){
   var kw=parseFloat(document.getElementById('kw').value);
@@ -18,6 +19,6 @@ function calcHeating(){
   var rate=parseFloat(document.getElementById('rate').value);
   if(isNaN(kw)||isNaN(hours)||isNaN(days)||isNaN(rate)){alert('Enter power, hours, days and a rate.');return;}
   var cost=heatingCost(kw, hours, days, rate);
-  document.getElementById('out').innerHTML='<h3>HEATING COST</h3><p>'+kw+' kW for '+hours+' hours a day over '+days+' days = <b>'+cost+'</b> for the season.</p>';
+  document.getElementById('out').innerHTML='<h3>HEATING COST</h3><p style="font-size:24px">'+kw+' kW for '+hours+' hours a day over '+days+' days = <b>'+m(cost,2,2)+'</b> for the season.</p>';
   document.getElementById('out').style.display='block';
 }
