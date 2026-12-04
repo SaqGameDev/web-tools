@@ -18,7 +18,7 @@ function addAgenda(){var item=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; renderAgenda();}
 function clearAgenda(){if(confirm('Clear the agenda?')){localStorage.removeItem('wt_agenda'); renderAgenda();}}
 function renderAgenda(){var a=AG();
-  document.getElementById('out').innerHTML='<h3>FAMILY MEETING AGENDA — '+a.length+' item(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAMILY MEETING AGENDA — '+a.length+' item(s)</h3>'
     +a.map(function(i,n){return '<p>'+(n+1)+'. '+i+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderAgenda();

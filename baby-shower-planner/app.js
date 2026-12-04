@@ -19,7 +19,7 @@ function addShowerGame(){var game=document.getElementById('game').value.trim();
 function clearShowerGames(){if(confirm('Clear the games?')){localStorage.removeItem('wt_showergames'); renderShower();}}
 function renderShower(){var a=SG();
   var guests=parseInt(document.getElementById('guests').value,10)||0;
-  document.getElementById('out').innerHTML='<h3>BABY SHOWER — '+guests+' guest(s), '+a.length+' game(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BABY SHOWER — '+guests+' guest(s), '+a.length+' game(s)</h3>'
     +a.map(function(g){return '<p>'+g+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderShower();

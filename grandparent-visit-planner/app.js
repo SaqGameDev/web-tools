@@ -15,6 +15,6 @@ function showVisit(){
   var nights=parseInt(document.getElementById('nights').value,10);
   var sleeping=document.getElementById('sleeping').value.trim();
   if(!arrival||isNaN(nights)){alert('Enter an arrival date and nights.');return;}
-  document.getElementById('out').innerHTML='<h3>GRANDPARENT VISIT — arrive '+arrival+', '+nights+' night(s)</h3><p>Sleeping: '+(sleeping||'not planned yet')+'.</p><p>Meals: plan one favourite meal per day.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GRANDPARENT VISIT — arrive '+arrival+', '+nights+' night(s)</h3><p>Sleeping: '+(sleeping||'not planned yet')+'.</p><p>Meals: plan one favourite meal per day.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function PC(){try{return JSON.parse(localStorage.getItem('wt_partycosts')||'[]');}catch(e){return [];}}
 function budgetRemaining(budget, costs){return Math.round((budget-costs)*100)/100;}
 function addPartyCost(){var item=document.getElementById('item').value.trim();
@@ -22,7 +23,7 @@ function clearPartyCosts(){if(confirm('Clear the budget?')){localStorage.removeI
 function renderPartyCosts(){var a=PC();
   var total=a.reduce(function(n,i){return n+i.cost;},0);
   var budget=parseFloat(document.getElementById('budget').value)||0;
-  document.getElementById('out').innerHTML='<h3>PARTY BUDGET — spent '+total+' of '+budget+', '+budgetRemaining(budget, total)+' left</h3>'
-    +a.map(function(i){return '<p>'+i.item+' — '+i.cost+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PARTY BUDGET — spent '+m(total,2)+' of '+m(budget,2)+', '+m(budgetRemaining(budget, total),2)+' left</h3>'
+    +a.map(function(i){return '<p>'+i.item+' — '+m(i.cost,2)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPartyCosts();

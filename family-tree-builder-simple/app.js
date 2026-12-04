@@ -18,7 +18,7 @@ function addMember(){var name=document.getElementById('name').value.trim();
   document.getElementById('name').value=''; renderTree();}
 function clearTree(){if(confirm('Clear the tree?')){localStorage.removeItem('wt_familytree'); renderTree();}}
 function renderTree(){var a=FT();
-  document.getElementById('out').innerHTML='<h3>FAMILY TREE — '+a.length+' member(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAMILY TREE — '+a.length+' member(s)</h3>'
     +a.map(function(m){return '<p>['+m.relation+'] '+m.name+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderTree();

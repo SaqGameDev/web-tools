@@ -19,7 +19,7 @@ function addPartyGame(){var game=document.getElementById('game').value.trim();
 function clearPartyGames(){if(confirm('Clear the games?')){localStorage.removeItem('wt_partygames'); renderParty();}}
 function renderParty(){var a=PG();
   var guests=parseInt(document.getElementById('guests').value,10)||0;
-  document.getElementById('out').innerHTML='<h3>BIRTHDAY PARTY — '+guests+' guest(s), '+a.length+' game(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BIRTHDAY PARTY — '+guests+' guest(s), '+a.length+' game(s)</h3>'
     +a.map(function(g){return '<p>'+g+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderParty();

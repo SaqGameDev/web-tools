@@ -15,7 +15,7 @@ function conflictSteps(conflict){return CONFLICTS[conflict];}
 function showConflictSteps(){
   var conflict=document.getElementById('conflict').value;
   var steps=conflictSteps(conflict);
-  document.getElementById('out').innerHTML='<h3>MEDIATION — '+conflict+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEDIATION — '+conflict+'</h3>'
     +steps.map(function(s,i){return '<p>'+(i+1)+'. '+s+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }

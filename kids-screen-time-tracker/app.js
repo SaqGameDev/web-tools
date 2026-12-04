@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function ST(){try{return JSON.parse(localStorage.getItem('wt_screentime')||'[]');}catch(e){return [];}}
 function addScreenTime(){var minutes=parseFloat(document.getElementById('minutes').value);
   if(isNaN(minutes)){alert('Enter minutes.');return;}
@@ -19,7 +20,7 @@ function clearScreenTime(){if(confirm('Clear the week?')){localStorage.removeIte
 function renderScreenTime(){var a=ST();
   var total=a.reduce(function(n,d){return n+d.minutes;},0);
   var avg=a.length?Math.round(total/a.length):0;
-  document.getElementById('out').innerHTML='<h3>SCREEN TIME — '+a.length+' day(s), '+total+' minutes total, '+avg+' minutes a day on average</h3>'
-    +a.map(function(d){return '<p>'+d.day+' — '+d.minutes+' minutes</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SCREEN TIME — '+a.length+' day(s), '+m(total,0)+' minutes total, '+m(avg,0)+' minutes a day on average</h3>'
+    +a.map(function(d){return '<p>'+d.day+' — '+m(d.minutes,0)+' minutes</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderScreenTime();

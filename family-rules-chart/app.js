@@ -19,7 +19,7 @@ function addRule(){var rule=document.getElementById('rule').value.trim();
   document.getElementById('rule').value=''; document.getElementById('consequence').value=''; renderRules();}
 function clearRules(){if(confirm('Clear the chart?')){localStorage.removeItem('wt_familyrules'); renderRules();}}
 function renderRules(){var a=RU();
-  document.getElementById('out').innerHTML='<h3>FAMILY RULES — '+a.length+' rule(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FAMILY RULES — '+a.length+' rule(s)</h3>'
     +a.map(function(r){return '<p><b>'+r.rule+'</b>'+(r.consequence?' — if broken: '+r.consequence:'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderRules();
