@@ -11,11 +11,12 @@ window.WT = {
 
 
 function calcReadTime(){
+  function m(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
   var text=document.getElementById('text').value;
   var words=text.trim()?text.trim().split(/\s+/).length:(+document.getElementById('words').value||0);
   if(!words){alert('Paste text or enter a word count.');return;}
   function fmt(wpm){var m=words/wpm; return m<1?'under a minute':Math.ceil(m)+' min';}
-  document.getElementById('out').innerHTML='<h3>'+words.toLocaleString()+' words</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+m(words,0)+' words</h3>'
     +'<p>Slow (150 wpm): <b>'+fmt(150)+'</b></p>'
     +'<p>Average (200 wpm): <b>'+fmt(200)+'</b></p>'
     +'<p>Fast (250 wpm): <b>'+fmt(250)+'</b></p>';

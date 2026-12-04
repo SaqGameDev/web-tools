@@ -27,6 +27,6 @@ function checkReadability(){
   var asl=words.length/sentences, asw=syl/words.length;
   var grade=0.39*asl+11.8*asw-15.59;
   var label=grade<=5?'Very easy — anyone can read it.':grade<=8?'Easy — plain language.':grade<=10?'Fairly easy.':grade<=12?'A bit hard — high school level.':'Hard — university level.';
-  document.getElementById('out').innerHTML='<h3>Grade level: '+grade.toFixed(1)+'</h3><p>'+label+'</p><p class="muted">'+words.length+' words, '+sentences+' sentences, about '+asw.toFixed(2)+' syllables per word.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">Grade level: '+grade.toFixed(1)+'</h3><p>'+label+'</p><p class="muted">'+words.length+' words, '+sentences+' sentences, about '+asw.toFixed(2)+' syllables per word.</p>';
   document.getElementById('out').style.display='block';
 }

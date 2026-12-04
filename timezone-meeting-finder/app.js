@@ -19,6 +19,6 @@ function findTime(){
   var theirTime=fmt(theirMin);
   var hour=Math.floor(((theirMin%1440)+1440)%1440/60);
   var verdict=hour>=9&&hour<17?'A good time for them.':hour>=7&&hour<22?'Workable, but not ideal.':'Too early or too late — pick another time.';
-  document.getElementById('out').innerHTML='Your '+t+' (UTC'+(mine>=0?'+':'')+mine+') is <b>'+theirTime+'</b> for them (UTC'+(theirs>=0?'+':'')+theirs+').<br>'+verdict;
+  document.getElementById('out').innerHTML='<p style="font-size:24px">Your '+t+' (UTC'+(mine>=0?'+':'')+mine+') is <b>'+theirTime+'</b> for them (UTC'+(theirs>=0?'+':'')+theirs+').</p><p>'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

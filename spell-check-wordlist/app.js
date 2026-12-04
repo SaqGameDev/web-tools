@@ -30,6 +30,6 @@ function checkSpelling(){
   var text=document.getElementById('text').value.toLowerCase();
   var found=CONFUSABLES.filter(function(c){return new RegExp('\\b'+c.w+'\\b').test(text);});
   var line=found.length?found.map(function(c){return '<p><b>'+c.w+'</b> — '+c.note+'</p>';}).join(''):'<p>No tricky words from the list found.</p>';
-  document.getElementById('out').innerHTML='<h3>'+found.length+' tricky word(s) found</h3>'+line;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+found.length+' tricky word(s) found</h3>'+line;
   document.getElementById('out').style.display='block';
 }

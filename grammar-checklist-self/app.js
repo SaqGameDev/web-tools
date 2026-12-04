@@ -19,6 +19,6 @@ function checkGrammar(){
   if(/[.?!]\s+[a-z]/.test(text))issues.push('A sentence starts with a lowercase letter.');
   if(/\s[.,!?]/.test(text))issues.push('A space sits before a punctuation mark.');
   if(!issues.length)issues.push('No common slips found — good work.');
-  document.getElementById('out').innerHTML='<h3>'+issues.length+' issue(s) found</h3>'+issues.map(function(x){return '<p>• '+x+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+issues.length+' issue(s) found</h3>'+issues.map(function(x){return '<p>• '+x+'</p>';}).join('');
   document.getElementById('out').style.display='block';
 }
