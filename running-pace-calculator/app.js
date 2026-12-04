@@ -15,7 +15,7 @@ function calcPace(){
   var dist=+document.getElementById('dist').value||0, mins=+document.getElementById('mins').value||0;
   if(dist<=0||mins<=0){alert('Enter distance and target time.');return;}
   var perKm=mins*60/dist, perMile=perKm*1.60934;
-  document.getElementById('out').innerHTML='To run '+dist+' km in '+mins+' minutes you need <b>'+fmtPace(perKm)+' per km</b> ('+fmtPace(perMile)+' per mile).';
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">To run '+dist+' km in '+mins+' minutes you need <b>'+fmtPace(perKm)+' per km</b></p><p>('+fmtPace(perMile)+' per mile).</p>';
   document.getElementById('out').style.display='block';
 }
 function calcTime(){

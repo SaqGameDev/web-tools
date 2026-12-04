@@ -17,10 +17,11 @@ function logPush(){var d=+document.getElementById('day').value||1, n=+document.g
   var p=PU(); p[d]=n; localStorage.setItem('wt_pushup', JSON.stringify(p)); renderPush();}
 function clearPush(){if(confirm('Restart the 30-day challenge?')){localStorage.removeItem('wt_pushup'); renderPush();}}
 function renderPush(){var p=PU(), days=Object.keys(p).length;
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:0,maximumFractionDigits:0});};
   var done=Object.keys(p).filter(function(d){return p[d]>=pushTarget(+d);}).length;
   var d=+document.getElementById('day').value||1;
   var total=Object.keys(p).reduce(function(s,x){return s+p[x];},0);
-  document.getElementById('out').innerHTML='<h3>Day '+d+' target: <b>'+pushTarget(d)+' pushups</b></h3><p>Logged '+days+' day(s) — '+done+' on target — '+total+' total pushups.</p>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Day '+d+' target: <b>'+pushTarget(d)+' pushups</b></p><p>Logged '+days+' day(s) — '+done+' on target — '+m(total)+' total pushups.</p>'
     +Object.keys(p).sort(function(a,b){return a-b;}).map(function(x){return '<p>Day '+x+': '+p[x]+' (target '+pushTarget(+x)+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPush();

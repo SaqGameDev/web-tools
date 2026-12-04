@@ -20,7 +20,7 @@ function buildWorkout(){
   var rows='';
   for(var d=0;d<days;d++){var focus=goal==='strength'?['Legs + push','Pull + core','Full body'][d%3]:goal==='cardio'?['Easy run','Intervals','Long session'][d%3]:['Full body','Cardio + core','Full body'][d%3];
     rows+='<p><b>'+names[d]+' — '+focus+':</b> '+ex.slice(0,4).join(' • ')+'</p>';}
-  document.getElementById('preview').innerHTML='<h3>YOUR WEEK — '+goal.toUpperCase()+' ('+days+' days)</h3>'+rows+'<p class="muted">Rest at least one day between hard sessions. Add weight or time a little each week.</p>';
+  document.getElementById('preview').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">YOUR WEEK — '+goal.toUpperCase()+' ('+days+' days)</p>'+rows+'<p class="muted">Rest at least one day between hard sessions. Add weight or time a little each week.</p>';
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

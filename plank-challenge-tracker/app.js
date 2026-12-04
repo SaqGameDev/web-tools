@@ -19,7 +19,7 @@ function clearPlank(){if(confirm('Restart the 30-day challenge?')){localStorage.
 function renderPlank(){var p=PL(), days=Object.keys(p).length;
   var done=Object.keys(p).filter(function(d){return p[d]>=plankTarget(+d);}).length;
   var d=+document.getElementById('day').value||1;
-  document.getElementById('out').innerHTML='<h3>Day '+d+' target: <b>'+plankTarget(d)+' seconds</b></h3><p>Logged '+days+' day(s) — '+done+' on target.</p>'
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Day '+d+' target: <b>'+plankTarget(d)+' seconds</b></p><p>Logged '+days+' day(s) — '+done+' on target.</p>'
     +Object.keys(p).sort(function(a,b){return a-b;}).map(function(x){return '<p>Day '+x+': '+p[x]+'s (target '+plankTarget(+x)+'s)</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPlank();

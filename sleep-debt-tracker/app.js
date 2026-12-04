@@ -20,7 +20,7 @@ function clearSleep(){if(confirm('Clear the whole sleep log?')){localStorage.rem
 function renderSD(){var s=SD(), target=+document.getElementById('target').value||8;
   var total=s.reduce(function(a,x){return a+x.h;},0), need=s.length*target, debt=need-total;
   document.getElementById('out').innerHTML='<h3>'+s.length+' night(s) logged — slept '+total.toFixed(1)+'h of '+need.toFixed(1)+'h needed</h3>'
-    +'<p><b>Sleep debt: '+Math.max(0,debt).toFixed(1)+' hours</b></p>'
+    +'<p style="font-size:24px;font-weight:700;margin:12px 0 4px"><b>Sleep debt: '+Math.max(0,debt).toFixed(1)+' hours</b></p>'
     +s.map(function(x){return '<p>'+x.d+' — '+x.h+'h</p>';}).join('')
     +(debt>0?'<p class="muted">Pay it back with earlier bedtimes — one extra hour a night, not one huge lie-in.</p>':'<p class="muted">No debt — you are sleeping enough.</p>');
   document.getElementById('out').style.display='block';}

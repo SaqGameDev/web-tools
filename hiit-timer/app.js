@@ -16,7 +16,8 @@ function startHIIT(){
   var w=+document.getElementById('work').value||0, r=+document.getElementById('rest').value||0, n=+document.getElementById('rounds').value||0;
   if(w<=0||n<=0){alert('Enter work seconds and rounds.');return;}
   HIIT.totalRounds=n; HIIT.round=1; HIIT.phase='work'; HIIT.left=w;
-  document.getElementById('out').innerHTML='Total workout: <b>'+hiitTotal()+' seconds</b> ('+Math.floor(hiitTotal()/60)+' min '+hiitTotal()%60+' sec)';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:0,maximumFractionDigits:0});};
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Total workout: <b>'+m(hiitTotal())+' seconds</b></p><p>('+Math.floor(hiitTotal()/60)+' min '+hiitTotal()%60+' sec)</p>';
   document.getElementById('out').style.display='block';
   document.getElementById('timer').style.display='block';
   showHIIT();
