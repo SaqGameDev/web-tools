@@ -17,6 +17,6 @@ function showRandom(){
   var min=parseInt(document.getElementById('min').value,10);
   var max=parseInt(document.getElementById('max').value,10);
   if(isNaN(min)||isNaN(max)||max<min){alert('Enter a valid range.');return;}
-  document.getElementById('out').innerHTML='<h3>RANDOM NUMBER</h3><p>Your number is <b>'+randomInRange(min, max)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>RANDOM NUMBER</h3><p style="font-size:24px">Your number is <b>'+randomInRange(min, max)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

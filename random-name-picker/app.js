@@ -16,6 +16,6 @@ function pickRandom(names){
 function pickName(){
   var names=document.getElementById('names').value.split(',').map(function(s){return s.trim();}).filter(function(s){return s.length>0;});
   if(names.length===0){alert('Enter names separated by commas.');return;}
-  document.getElementById('out').innerHTML='<h3>RANDOM PICK</h3><p>The pick is <b>'+pickRandom(names)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>RANDOM PICK</h3><p style="font-size:24px">The pick is <b>'+pickRandom(names)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -18,6 +18,6 @@ function average(nums){
 function showAverage(){
   var nums=document.getElementById('nums').value.split(',').map(function(s){return parseFloat(s.trim());}).filter(function(n){return !isNaN(n);});
   if(nums.length===0){alert('Enter numbers separated by commas.');return;}
-  document.getElementById('out').innerHTML='<h3>AVERAGE</h3><p>The average of '+nums.length+' number(s) is <b>'+average(nums)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>AVERAGE</h3><p style="font-size:24px">The average of '+nums.length+' number(s) is <b>'+average(nums)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

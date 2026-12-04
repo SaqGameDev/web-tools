@@ -14,6 +14,6 @@ function flipCoin(){
   return Math.random()<0.5 ? 'Heads' : 'Tails';
 }
 function flipCoinUI(){
-  document.getElementById('out').innerHTML='<h3>COIN FLIP</h3><p>It landed on <b>'+flipCoin()+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>COIN FLIP</h3><p style="font-size:24px">It landed on <b>'+flipCoin()+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -19,6 +19,6 @@ function showRatio(){
   var a=parseInt(document.getElementById('a').value,10);
   var b=parseInt(document.getElementById('b').value,10);
   if(isNaN(a)||isNaN(b)||a<=0||b<=0){alert('Enter two positive numbers.');return;}
-  document.getElementById('out').innerHTML='<h3>RATIO</h3><p>'+a+':'+b+' simplifies to <b>'+simplifyRatio(a, b)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>RATIO</h3><p style="font-size:24px">'+a+':'+b+' simplifies to <b>'+simplifyRatio(a, b)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

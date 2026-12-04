@@ -14,6 +14,6 @@ function luckyNumber(){
   return Math.floor(Math.random()*100)+1;
 }
 function showLucky(){
-  document.getElementById('out').innerHTML='<h3>LUCKY NUMBER</h3><p>Your lucky number is <b>'+luckyNumber()+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>LUCKY NUMBER</h3><p style="font-size:24px">Your lucky number is <b>'+luckyNumber()+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

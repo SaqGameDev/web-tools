@@ -23,6 +23,6 @@ function showFriendship(){
   var a=document.getElementById('name1').value.trim();
   var b=document.getElementById('name2').value.trim();
   if(!a||!b){alert('Enter both names.');return;}
-  document.getElementById('out').innerHTML='<h3>FRIENDSHIP COMPATIBILITY</h3><p>'+a+' and '+b+' are <b>'+friendScore(a, b)+'%</b> compatible as friends — for fun only.</p>';
+  document.getElementById('out').innerHTML='<h3>FRIENDSHIP COMPATIBILITY</h3><p style="font-size:26px">'+a+' and '+b+' are <b>'+friendScore(a, b)+'%</b> compatible as friends — for fun only.</p>';
   document.getElementById('out').style.display='block';
 }
