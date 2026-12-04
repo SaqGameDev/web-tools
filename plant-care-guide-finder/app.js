@@ -15,6 +15,6 @@ function plantCare(plant){return CARE[plant];}
 function findCare(){
   var plant=document.getElementById('plant').value;
   var c=plantCare(plant);
-  document.getElementById('out').innerHTML='<h3>PLANT CARE — '+plant+'</h3><p>Light: '+c.light+'.</p><p>Water: '+c.water+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PLANT CARE — '+plant+'</h3><p>Light: '+c.light+'.</p><p>Water: '+c.water+'.</p>';
   document.getElementById('out').style.display='block';
 }

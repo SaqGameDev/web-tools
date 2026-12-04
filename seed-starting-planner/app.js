@@ -16,6 +16,6 @@ function calcStart(){
   var weeks=parseInt(document.getElementById('weeks').value,10);
   var frost=document.getElementById('frost').value;
   if(isNaN(weeks)||!frost){alert('Enter weeks before frost and the last frost date.');return;}
-  document.getElementById('out').innerHTML='<h3>SEED STARTING — '+seed+'</h3><p>Start indoors on <b>'+startDate(frost, weeks)+'</b> ('+weeks+' weeks before the last frost on '+frost+').</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SEED STARTING — '+seed+'</h3><p>Start indoors on <b>'+startDate(frost, weeks)+'</b> ('+weeks+' weeks before the last frost on '+frost+').</p>';
   document.getElementById('out').style.display='block';
 }

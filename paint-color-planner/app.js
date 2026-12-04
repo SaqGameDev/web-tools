@@ -18,7 +18,7 @@ function addPaintPlan(){var room=document.getElementById('room').value.trim();
   document.getElementById('room').value=''; renderPaintPlan();}
 function clearPaintPlan(){if(confirm('Clear the paint plan?')){localStorage.removeItem('wt_paintplan'); renderPaintPlan();}}
 function renderPaintPlan(){var a=PP();
-  document.getElementById('out').innerHTML='<h3>PAINT PLAN — '+a.length+' room(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PAINT PLAN — '+a.length+' room(s)</h3>'
     +a.map(function(p){return '<p>'+p.room+': walls '+p.color+', accent '+p.accent+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPaintPlan();

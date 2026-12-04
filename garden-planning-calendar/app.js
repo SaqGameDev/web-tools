@@ -14,6 +14,6 @@ var PLANT_MONTH={January:'Plan and order seeds; start onions indoors.', February
 function plantInMonth(month){return PLANT_MONTH[month];}
 function showMonth(){
   var month=document.getElementById('month').value;
-  document.getElementById('out').innerHTML='<h3>GARDEN — '+month+'</h3><p>'+plantInMonth(month)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GARDEN — '+month+'</h3><p>'+plantInMonth(month)+'</p>';
   document.getElementById('out').style.display='block';
 }

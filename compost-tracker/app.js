@@ -24,7 +24,7 @@ function logTurn(){var date=document.getElementById('date').value;
   renderCompost();}
 function clearCompost(){if(confirm('Clear the compost log?')){localStorage.removeItem('wt_compost'); renderCompost();}}
 function renderCompost(){var a=CT();
-  document.getElementById('out').innerHTML='<h3>COMPOST — '+a.length+' entr(ies)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COMPOST — '+a.length+' entr(ies)</h3>'
     +a.map(function(e){return '<p>'+e.date+' — '+e.what+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCompost();

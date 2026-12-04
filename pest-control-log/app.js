@@ -21,7 +21,7 @@ function addTreatment(){var pest=document.getElementById('pest').value.trim();
   document.getElementById('pest').value=''; document.getElementById('treatment').value=''; renderPests();}
 function clearTreatments(){if(confirm('Clear the pest log?')){localStorage.removeItem('wt_pests'); renderPests();}}
 function renderPests(){var a=PC();
-  document.getElementById('out').innerHTML='<h3>PEST CONTROL — '+a.length+' treatment(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PEST CONTROL — '+a.length+' treatment(s)</h3>'
     +a.map(function(t){return '<p>'+t.pest+' — '+t.treatment+' on '+t.date+', repeat by '+nextTreatment(t.date, 14)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPests();

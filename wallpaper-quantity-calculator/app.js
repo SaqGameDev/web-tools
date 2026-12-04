@@ -16,6 +16,6 @@ function calcWallpaper(){
   var coverage=parseFloat(document.getElementById('coverage').value);
   if(isNaN(area)||isNaN(coverage)||coverage<=0){alert('Enter an area and coverage per roll.');return;}
   var rolls=wallpaperRolls(area, coverage);
-  document.getElementById('out').innerHTML='<h3>WALLPAPER QUANTITY</h3><p>'+area+' m² at '+coverage+' m² per roll = <b>'+rolls+' roll(s)</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WALLPAPER QUANTITY</h3><p>'+area+' m² at '+coverage+' m² per roll = <b>'+rolls+' roll(s)</b>.</p>';
   document.getElementById('out').style.display='block';
 }

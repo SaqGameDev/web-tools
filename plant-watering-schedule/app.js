@@ -21,7 +21,7 @@ function addPlant(){var plant=document.getElementById('plant').value.trim();
   document.getElementById('plant').value=''; renderPlants();}
 function clearPlants(){if(confirm('Clear all plants?')){localStorage.removeItem('wt_plants'); renderPlants();}}
 function renderPlants(){var a=PW();
-  document.getElementById('out').innerHTML='<h3>PLANT WATERING — '+a.length+' plant(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PLANT WATERING — '+a.length+' plant(s)</h3>'
     +a.map(function(p){return '<p>'+p.plant+' — every '+p.interval+' day(s), next water '+nextWater(p.last, p.interval)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPlants();

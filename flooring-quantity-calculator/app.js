@@ -16,6 +16,6 @@ function calcFlooring(){
   var waste=parseFloat(document.getElementById('waste').value);
   if(isNaN(area)||isNaN(waste)){alert('Enter an area and a waste allowance.');return;}
   var needed=flooringNeeded(area, waste);
-  document.getElementById('out').innerHTML='<h3>FLOORING QUANTITY</h3><p>'+area+' m² plus '+waste+'% waste = <b>'+needed+' m²</b> of flooring.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FLOORING QUANTITY</h3><p>'+area+' m² plus '+waste+'% waste = <b>'+needed+' m²</b> of flooring.</p>';
   document.getElementById('out').style.display='block';
 }
