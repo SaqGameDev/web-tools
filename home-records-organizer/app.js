@@ -16,6 +16,7 @@ function homeTotal(items){
   items.forEach(function(i){total+=i.cost;});
   return total;
 }
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function addHomeRecord(){
   var date=document.getElementById('date').value;
   var job=document.getElementById('job').value.trim();
@@ -23,6 +24,6 @@ function addHomeRecord(){
   if(!date||!job||isNaN(cost)){alert('Fill in date, job and cost.');return;}
   var list=loadHome(); list.push({date:date, job:job, cost:cost});
   localStorage.setItem('wt_home', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>HOME RECORDS</h3><p>'+list.length+' record(s) — total spent <b>'+homeTotal(list)+'</b>.</p><p>Latest: '+job+' on '+date+'.</p>';
+  document.getElementById('out').innerHTML='<h3>HOME RECORDS</h3><p style="font-size:24px">'+list.length+' record(s) — total spent <b>'+m(homeTotal(list),2,2)+'</b>.</p><p>Latest: '+job+' on '+date+'.</p>';
   document.getElementById('out').style.display='block';
 }

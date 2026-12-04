@@ -18,6 +18,6 @@ function phishingRisk(signs){
 function showPhishingRisk(){
   var boxes=document.querySelectorAll('.ph');
   var signs=0; boxes.forEach(function(b){if(b.checked)signs++;});
-  document.getElementById('out').innerHTML='<h3>PHISHING CHECK</h3><p>'+signs+' warning sign(s) — '+phishingRisk(signs)+'</p>';
+  document.getElementById('out').innerHTML='<h3>PHISHING CHECK</h3><p style="font-size:24px">'+signs+' warning sign(s) — '+phishingRisk(signs)+'</p>';
   document.getElementById('out').style.display='block';
 }

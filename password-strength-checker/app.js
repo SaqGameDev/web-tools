@@ -25,6 +25,6 @@ function checkPassword(){
   if(!pw){alert('Type a password to check.');return;}
   var score=passwordScore(pw);
   var verdict=score>=5 ? 'Strong.' : (score>=3 ? 'Medium — add length, capitals, numbers or symbols.' : 'Weak — make it longer and mix in capitals, numbers and symbols.');
-  document.getElementById('out').innerHTML='<h3>PASSWORD STRENGTH</h3><p>Score <b>'+score+' of 6</b> — '+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3>PASSWORD STRENGTH</h3><p style="font-size:24px">Score <b>'+score+' of 6</b> — '+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

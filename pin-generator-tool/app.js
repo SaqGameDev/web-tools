@@ -18,6 +18,6 @@ function pinDigits(len){
 function makePin(){
   var len=parseInt(document.getElementById('len').value,10);
   var pin=pinDigits(len);
-  document.getElementById('out').innerHTML='<h3>YOUR PIN</h3><p><b>'+pin+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>YOUR PIN</h3><p style="font-size:24px"><b>'+pin+'</b></p>';
   document.getElementById('out').style.display='block';
 }

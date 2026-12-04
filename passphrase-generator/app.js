@@ -18,6 +18,6 @@ function passphraseWords(n){
 }
 function makePassphrase(){
   var words=passphraseWords(4);
-  document.getElementById('out').innerHTML='<h3>PASSPHRASE</h3><p><b>'+words.join('-')+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>PASSPHRASE</h3><p style="font-size:24px"><b>'+words.join('-')+'</b></p>';
   document.getElementById('out').style.display='block';
 }

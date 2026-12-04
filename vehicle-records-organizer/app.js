@@ -16,6 +16,7 @@ function vehicleTotal(items){
   items.forEach(function(i){total+=i.cost;});
   return total;
 }
+function m(v,a,b){return Number(v).toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function addVehicleRecord(){
   var date=document.getElementById('date').value;
   var service=document.getElementById('service').value.trim();
@@ -23,6 +24,6 @@ function addVehicleRecord(){
   if(!date||!service||isNaN(cost)){alert('Fill in date, service and cost.');return;}
   var list=loadVehicle(); list.push({date:date, service:service, cost:cost});
   localStorage.setItem('wt_vehicle', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>VEHICLE RECORDS</h3><p>'+list.length+' record(s) — total spent <b>'+vehicleTotal(list)+'</b>.</p><p>Latest: '+service+' on '+date+'.</p>';
+  document.getElementById('out').innerHTML='<h3>VEHICLE RECORDS</h3><p style="font-size:24px">'+list.length+' record(s) — total spent <b>'+m(vehicleTotal(list),2,2)+'</b>.</p><p>Latest: '+service+' on '+date+'.</p>';
   document.getElementById('out').style.display='block';
 }

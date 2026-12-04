@@ -17,6 +17,6 @@ function showAudit(){
   var total=boxes.length;
   var pct=checkProgress(done, total);
   var verdict=pct>=75 ? 'Good — keep it up.' : (pct>=50 ? 'Partly protected — fix the gaps above.' : 'At risk — work through the list today.');
-  document.getElementById('out').innerHTML='<h3>ACCOUNT SECURITY AUDIT</h3><p>'+done+' of '+total+' checks done — '+pct+'%.</p><p>'+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3>ACCOUNT SECURITY AUDIT</h3><p style="font-size:26px">'+done+' of '+total+' checks done — '+pct+'%.</p><p>'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }
