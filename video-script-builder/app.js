@@ -15,7 +15,7 @@ function buildVideoScript(){
   var hook=document.getElementById('hook').value.trim()||'';
   var beats=[1,2,3].map(function(i){return document.getElementById('b'+i).value.trim();}).filter(function(x){return x;});
   var cta=document.getElementById('cta').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>VIDEO SCRIPT — '+topic+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">VIDEO SCRIPT — '+topic+'</h3>'
     +(hook?'<p><b>Hook:</b> '+hook+'</p>':'')
     +beats.map(function(b,i){return '<p><b>Beat '+(i+1)+':</b> '+b+'</p>';}).join('')
     +(cta?'<p><b>Call to action:</b> '+cta+'</p>':'');

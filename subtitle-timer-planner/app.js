@@ -22,7 +22,7 @@ function addSubtitle(){var text=document.getElementById('text').value.trim();
 function clearSubtitles(){if(confirm('Clear all subtitles?')){localStorage.removeItem('wt_subs'); renderSubs();}}
 function renderSubs(){var a=ST();
   var overlap=findOverlap(a);
-  document.getElementById('out').innerHTML='<h3>SUBTITLES — '+a.length+' line(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SUBTITLES — '+a.length+' line(s)</h3>'
     +(overlap?'<p><b>Overlap:</b> lines '+overlap[0]+' and '+overlap[1]+' overlap — fix the timings.</p>':'<p>No overlaps.</p>')
     +a.map(function(s,i){return '<p>'+(i+1)+'. ['+s.start+'s–'+s.end+'s] '+s.text+'</p>';}).join('');
   document.getElementById('out').style.display='block';}

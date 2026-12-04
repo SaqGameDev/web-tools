@@ -17,6 +17,6 @@ function calcVideoLength(){
   var words=text.split(/\s+/).filter(Boolean).length;
   var wpm=parseInt(document.getElementById('wpm').value,10)||150;
   var mins=videoLengthMinutes(words, wpm);
-  document.getElementById('out').innerHTML='<h3>VIDEO LENGTH</h3><p>'+words+' words at '+wpm+' wpm = about <b>'+mins+' minutes</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>VIDEO LENGTH</h3><p style="font-size:24px">'+words+' words at '+wpm+' wpm = about <b>'+mins+' minutes</b>.</p>';
   document.getElementById('out').style.display='block';
 }

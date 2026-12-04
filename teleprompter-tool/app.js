@@ -20,7 +20,7 @@ function startPrompter(){
   var size=document.getElementById('size').value;
   var words=wordCount(text);
   var out=document.getElementById('out');
-  out.innerHTML='<h3>TELEPROMPTER — '+words+' words, about '+readTimeMinutes(words, wpm)+' min at '+wpm+' wpm</h3>'
+  out.innerHTML='<h3 style="font-size:24px">TELEPROMPTER — '+words+' words, about '+readTimeMinutes(words, wpm)+' min at '+wpm+' wpm</h3>'
     +'<div id="tpScroll" style="height:200px;overflow:hidden;background:#111;color:#fff;border-radius:8px;padding:16px;font-size:'+size+'px;line-height:1.6"><p>'+text+'</p></div>';
   out.style.display='block';
   var box=document.getElementById('tpScroll');

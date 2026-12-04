@@ -21,7 +21,7 @@ function addCut(){var from=parseFloat(document.getElementById('from').value);
 function clearCuts(){if(confirm('Clear all cuts?')){localStorage.removeItem('wt_cuts'); renderCuts();}}
 function renderCuts(){var a=VT();
   var duration=parseFloat(document.getElementById('duration').value)||0;
-  document.getElementById('out').innerHTML='<h3>TRIM PLAN — '+duration+'s video</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRIM PLAN — '+duration+'s video</h3>'
     +'<p>Kept: '+keptDuration(duration, a)+'s after '+a.length+' cut(s).</p>'
     +a.map(function(c,i){return '<p>Cut '+(i+1)+': remove '+c.from+'s–'+c.to+'s ('+(c.to-c.from)+'s)</p>';}).join('');
   document.getElementById('out').style.display='block';}

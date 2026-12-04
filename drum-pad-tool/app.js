@@ -21,7 +21,7 @@ function playPad(name){
   gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime+0.15);
   osc.connect(gain); gain.connect(ctx.destination);
   osc.start(); osc.stop(ctx.currentTime+0.16);
-  document.getElementById('out').innerHTML='<h3>DRUM PAD</h3><p>Played '+name.toUpperCase()+' ('+p.freq+' Hz, '+p.type+').</p>';
+  document.getElementById('out').innerHTML='<h3>DRUM PAD</h3><p style="font-size:24px">Played '+name.toUpperCase()+' ('+p.freq+' Hz, '+p.type+').</p>';
   document.getElementById('out').style.display='block';
 }
 document.addEventListener('keydown', function(e){

@@ -21,7 +21,7 @@ function addSegment(){var name=document.getElementById('segment').value.trim();
 function clearEpisode(){if(confirm('Clear the whole episode?')){localStorage.removeItem('wt_episode'); renderEpisode();}}
 function renderEpisode(){var a=EP();
   var title=document.getElementById('title').value.trim()||'Episode';
-  document.getElementById('out').innerHTML='<h3>EPISODE — '+title+' ('+totalMinutes(a)+' min total)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">EPISODE — '+title+' ('+totalMinutes(a)+' min total)</h3>'
     +a.map(function(s,i){return '<p>'+(i+1)+'. '+s.name+' — '+s.min+' min</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

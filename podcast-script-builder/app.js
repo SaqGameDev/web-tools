@@ -16,7 +16,7 @@ function buildPodcastScript(){
   var intro=document.getElementById('intro').value.trim()||'';
   var points=[1,2,3].map(function(i){return document.getElementById('p'+i).value.trim();}).filter(function(x){return x;});
   var outro=document.getElementById('outro').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>PODCAST SCRIPT — '+show+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">PODCAST SCRIPT — '+show+'</h3>'
     +'<p><b>Host:</b> '+host+'</p>'
     +(intro?'<p><b>Intro:</b> '+intro+'</p>':'')
     +points.map(function(p,i){return '<p><b>Point '+(i+1)+':</b> '+p+'</p>';}).join('')
