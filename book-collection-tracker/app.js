@@ -18,6 +18,6 @@ function addBook(){
   if(!title||!author){alert('Fill in title and author.');return;}
   var list=loadBooks(); list.push({title:title, author:author});
   localStorage.setItem('wt_books', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>BOOK COLLECTION</h3><p>'+list.length+' book(s) on your shelf.</p><p>Latest: '+title+' by '+author+'.</p>';
+  document.getElementById('out').innerHTML='<h3>BOOK COLLECTION</h3><p style="font-size:24px">'+list.length+' book(s) on your shelf.</p><p>Latest: '+title+' by '+author+'.</p>';
   document.getElementById('out').style.display='block';
 }

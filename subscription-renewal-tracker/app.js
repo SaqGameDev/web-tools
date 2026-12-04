@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function daysUntil(dateStr, fromStr){
   var from=fromStr ? new Date(fromStr) : new Date();
   var to=new Date(dateStr);
@@ -21,6 +22,6 @@ function showSubscription(){
   var renewal=document.getElementById('renewal').value;
   if(!name||isNaN(price)||!renewal){alert('Fill in subscription, price and renewal date.');return;}
   var days=daysUntil(renewal);
-  document.getElementById('out').innerHTML='<h3>SUBSCRIPTION — '+name+'</h3><p>Renews in <b>'+days+' day(s)</b> on '+renewal+' at '+price+'.</p><p>'+(days<7?'Renewing this week — decide now whether to keep it.':'You have time to decide.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>SUBSCRIPTION — '+name+'</h3><p style="font-size:24px">Renews in <b>'+m(days,0)+' day(s)</b> on '+renewal+' at '+m(price,2)+'.</p><p>'+(days<7?'Renewing this week — decide now whether to keep it.':'You have time to decide.')+'</p>';
   document.getElementById('out').style.display='block';
 }

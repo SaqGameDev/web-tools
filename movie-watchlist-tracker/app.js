@@ -18,6 +18,6 @@ function addMovie(){
   if(!title||!year){alert('Fill in movie and year.');return;}
   var list=loadMovies(); list.push({title:title, year:year});
   localStorage.setItem('wt_movies', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>WATCHLIST</h3><p>'+list.length+' movie(s) to watch.</p><p>Latest: '+title+' ('+year+').</p>';
+  document.getElementById('out').innerHTML='<h3>WATCHLIST</h3><p style="font-size:24px">'+list.length+' movie(s) to watch.</p><p>Latest: '+title+' ('+year+').</p>';
   document.getElementById('out').style.display='block';
 }

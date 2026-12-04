@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function loadCoins(){try{return JSON.parse(localStorage.getItem('wt_coins')||'[]');}catch(e){return [];}}
 function coinValue(items){
   var total=0;
@@ -23,6 +24,6 @@ function addCoin(){
   if(!country||!year||isNaN(value)){alert('Fill in country, year and value.');return;}
   var list=loadCoins(); list.push({country:country, year:year, value:value});
   localStorage.setItem('wt_coins', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>COIN COLLECTION</h3><p>'+list.length+' coin(s) — total value <b>'+coinValue(list)+'</b>.</p><p>Latest: '+country+' '+year+'.</p>';
+  document.getElementById('out').innerHTML='<h3>COIN COLLECTION</h3><p style="font-size:24px">'+list.length+' coin(s) — total value <b>'+m(coinValue(list),2)+'</b>.</p><p>Latest: '+country+' '+year+'.</p>';
   document.getElementById('out').style.display='block';
 }

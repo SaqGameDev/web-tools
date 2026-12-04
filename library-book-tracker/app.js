@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function daysUntil(dateStr, fromStr){
   var from=fromStr ? new Date(fromStr) : new Date();
   var to=new Date(dateStr);
@@ -20,7 +21,7 @@ function showLibraryBook(){
   var due=document.getElementById('due').value;
   if(!book||!due){alert('Fill in book and due date.');return;}
   var days=daysUntil(due);
-  var verdict=days<0 ? 'OVERDUE by '+(-days)+' day(s) — return it now.' : (days===0 ? 'Due today.' : 'Due in '+days+' day(s).');
-  document.getElementById('out').innerHTML='<h3>LIBRARY — '+book+'</h3><p>'+verdict+'</p>';
+  var verdict=days<0 ? 'OVERDUE by '+m(-days,0)+' day(s) — return it now.' : (days===0 ? 'Due today.' : 'Due in '+m(days,0)+' day(s).');
+  document.getElementById('out').innerHTML='<h3>LIBRARY — '+book+'</h3><p style="font-size:24px">'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

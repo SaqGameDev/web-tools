@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function daysUntil(dateStr, fromStr){
   var from=fromStr ? new Date(fromStr) : new Date();
   var to=new Date(dateStr);
@@ -21,6 +22,6 @@ function showWarranty(){
   if(!item||!expiry){alert('Fill in appliance and warranty end date.');return;}
   var days=daysUntil(expiry);
   var verdict=days<0 ? 'EXPIRED — the warranty has run out.' : (days<30 ? 'Expiring soon — under 30 days left.' : 'Covered — plenty of warranty left.');
-  document.getElementById('out').innerHTML='<h3>WARRANTY — '+item+'</h3><p><b>'+days+' day(s)</b> left until '+expiry+'.</p><p>'+verdict+'</p>';
+  document.getElementById('out').innerHTML='<h3>WARRANTY — '+item+'</h3><p style="font-size:24px"><b>'+m(days,0)+' day(s)</b> left until '+expiry+'.</p><p>'+verdict+'</p>';
   document.getElementById('out').style.display='block';
 }

@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function loadReceipts(){try{return JSON.parse(localStorage.getItem('wt_receipts')||'[]');}catch(e){return [];}}
 function receiptTotal(items){
   var total=0;
@@ -23,6 +24,6 @@ function addReceipt(){
   if(!store||isNaN(amount)||!date){alert('Fill in store, amount and date.');return;}
   var list=loadReceipts(); list.push({store:store, amount:amount, date:date});
   localStorage.setItem('wt_receipts', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>RECEIPTS</h3><p>'+list.length+' receipt(s) — total spent <b>'+receiptTotal(list)+'</b>.</p><p>Latest: '+store+' on '+date+'.</p>';
+  document.getElementById('out').innerHTML='<h3>RECEIPTS</h3><p style="font-size:24px">'+list.length+' receipt(s) — total spent <b>'+m(receiptTotal(list),2)+'</b>.</p><p>Latest: '+store+' on '+date+'.</p>';
   document.getElementById('out').style.display='block';
 }

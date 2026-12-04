@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function loadStamps(){try{return JSON.parse(localStorage.getItem('wt_stamps')||'[]');}catch(e){return [];}}
 function stampValue(items){
   var total=0;
@@ -23,6 +24,6 @@ function addStamp(){
   if(!country||!year||isNaN(value)){alert('Fill in country, year and value.');return;}
   var list=loadStamps(); list.push({country:country, year:year, value:value});
   localStorage.setItem('wt_stamps', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>STAMP COLLECTION</h3><p>'+list.length+' stamp(s) — total value <b>'+stampValue(list)+'</b>.</p><p>Latest: '+country+' '+year+'.</p>';
+  document.getElementById('out').innerHTML='<h3>STAMP COLLECTION</h3><p style="font-size:24px">'+list.length+' stamp(s) — total value <b>'+m(stampValue(list),2)+'</b>.</p><p>Latest: '+country+' '+year+'.</p>';
   document.getElementById('out').style.display='block';
 }

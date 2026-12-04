@@ -18,6 +18,6 @@ function addAlbum(){
   if(!artist||!album){alert('Fill in artist and album.');return;}
   var list=loadAlbums(); list.push({artist:artist, album:album});
   localStorage.setItem('wt_albums', JSON.stringify(list));
-  document.getElementById('out').innerHTML='<h3>MUSIC COLLECTION</h3><p>'+list.length+' album(s) in your collection.</p><p>Latest: '+artist+' — '+album+'.</p>';
+  document.getElementById('out').innerHTML='<h3>MUSIC COLLECTION</h3><p style="font-size:24px">'+list.length+' album(s) in your collection.</p><p>Latest: '+artist+' — '+album+'.</p>';
   document.getElementById('out').style.display='block';
 }
