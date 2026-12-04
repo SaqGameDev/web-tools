@@ -24,7 +24,7 @@ function renderStudy(){var a=SP();
   var days=daysUntil(document.getElementById('exam').value);
   var total=studyTotal(a);
   var perDay=days>0?Math.round(total/days*10)/10:total;
-  document.getElementById('out').innerHTML='<h3>STUDY PLAN — '+total+' hours over '+days+' days</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">STUDY PLAN — '+total+' hours over '+days+' days</h3>'
     +'<p>About '+perDay+' hours per day.</p>'
     +a.map(function(s){return '<p>'+s.subject+' — '+s.hours+' hours</p>';}).join('');
   document.getElementById('out').style.display='block';

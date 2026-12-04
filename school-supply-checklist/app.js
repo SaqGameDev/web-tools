@@ -16,10 +16,10 @@ function renderSupplies(){
   var done=JSON.parse(localStorage.getItem('wt_supplies')||'[]');
   document.getElementById('checks').innerHTML=SUPPLIES.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleSupply('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="School supply: '+c+'" '+(on?'checked':'')+' onchange="toggleSupply('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, SUPPLIES.length);
-  document.getElementById('out').innerHTML='<h3>SCHOOL SUPPLIES — '+pct+'%</h3><p>'+done.length+' of '+SUPPLIES.length+' items bought.'+(pct===100?' All set for the first day.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">SCHOOL SUPPLIES — '+pct+'%</h3><p>'+done.length+' of '+SUPPLIES.length+' items bought.'+(pct===100?' All set for the first day.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleSupply(i){

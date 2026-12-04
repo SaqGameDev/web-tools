@@ -20,7 +20,7 @@ function addRevision(){var subject=document.getElementById('subject').value.trim
   document.getElementById('subject').value=''; document.getElementById('hours').value=''; renderRevision();}
 function clearRevision(){if(confirm('Clear the whole timetable?')){localStorage.removeItem('wt_revision'); renderRevision();}}
 function renderRevision(){var a=RT();
-  document.getElementById('out').innerHTML='<h3>REVISION TIMETABLE — '+revisionTotal(a)+' hours per week</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">REVISION TIMETABLE — '+revisionTotal(a)+' hours per week</h3>'
     +a.map(function(r){return '<p>'+r.day+': '+r.subject+' — '+r.hours+' hours</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

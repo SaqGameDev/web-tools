@@ -11,6 +11,7 @@ window.WT = {
 
 
 function budgetBalance(income, expenses){return Math.round((income-expenses)*100)/100;}
+function m(v){return v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function calcStudentBudget(){
   var income=parseFloat(document.getElementById('income').value);
   var rent=parseFloat(document.getElementById('rent').value)||0;
@@ -18,6 +19,6 @@ function calcStudentBudget(){
   var other=parseFloat(document.getElementById('other').value)||0;
   if(isNaN(income)){alert('Enter your monthly income.');return;}
   var left=budgetBalance(income, rent+food+other);
-  document.getElementById('out').innerHTML='<h3>STUDENT BUDGET</h3><p>Income: '+income+'. Out: '+(rent+food+other)+'.</p><p>Left each month: <b>'+left+'</b>.</p><p>'+(left<0?'You are spending more than you have — cut something.':left===0?'Exactly balanced — no room for surprises.':'You have room to save.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>STUDENT BUDGET</h3><p>Income: '+m(income)+'. Out: '+m(rent+food+other)+'.</p><p style="font-size:24px">Left each month: <b>'+m(left)+'</b>.</p><p>'+(left<0?'You are spending more than you have — cut something.':left===0?'Exactly balanced — no room for surprises.':'You have room to save.')+'</p>';
   document.getElementById('out').style.display='block';
 }

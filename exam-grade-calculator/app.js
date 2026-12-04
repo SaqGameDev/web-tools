@@ -17,6 +17,6 @@ function calcNeeded(){
   var target=parseFloat(document.getElementById('target').value);
   if(isNaN(current)||isNaN(weight)||isNaN(target)||weight<=0||weight>=100){alert('Enter a current grade, a final weight under 100 and a target.');return;}
   var need=neededScore(current, weight, target);
-  document.getElementById('out').innerHTML='<h3>EXAM GRADE</h3><p>To reach '+target+'% with the final worth '+weight+'%, you need <b>'+need+'%</b> on the final.</p><p>'+(need>100?'That is over 100% — the target is not reachable on the final alone.':need<0?'You have already passed — the final cannot pull you below the target.':'Go for it.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>EXAM GRADE</h3><p style="font-size:26px">To reach '+target+'% with the final worth '+weight+'%, you need <b>'+need+'%</b> on the final.</p><p>'+(need>100?'That is over 100% — the target is not reachable on the final alone.':need<0?'You have already passed — the final cannot pull you below the target.':'Go for it.')+'</p>';
   document.getElementById('out').style.display='block';
 }

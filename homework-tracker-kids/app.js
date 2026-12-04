@@ -21,7 +21,7 @@ function addHomework(){var task=document.getElementById('task').value.trim();
 function clearHomework(){if(confirm('Clear all homework?')){localStorage.removeItem('wt_homework'); renderHomework();}}
 function renderHomework(){var a=HW();
   var done=a.filter(function(i){return i.done;}).length;
-  document.getElementById('out').innerHTML='<h3>HOMEWORK — '+a.length+' assignment(s), '+done+' done, '+overdueCount(a)+' overdue</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HOMEWORK — '+a.length+' assignment(s), '+done+' done, '+overdueCount(a)+' overdue</h3>'
     +a.map(function(h,i){return '<p>'+(i+1)+'. '+h.subject+' — '+h.task+' (due '+h.due+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderHomework();

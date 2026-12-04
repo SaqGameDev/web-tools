@@ -13,7 +13,7 @@ window.WT = {
 function buildLabReport(){
   var title=document.getElementById('title').value.trim()||'Lab Report';
   var parts=[['Aim','aim'],['Method','method'],['Results','results'],['Conclusion','conclusion']];
-  var html='<h3>LAB REPORT — '+title+'</h3>';
+  var html='<h3 style="font-size:24px">LAB REPORT — '+title+'</h3>';
   parts.forEach(function(p){var v=document.getElementById(p[1]).value.trim(); if(v)html+='<p><b>'+p[0]+':</b> '+v+'</p>';});
   document.getElementById('preview').innerHTML=html;
   document.getElementById('preview').style.display='block';

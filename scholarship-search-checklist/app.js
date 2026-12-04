@@ -16,10 +16,10 @@ function renderScholarships(){
   var done=JSON.parse(localStorage.getItem('wt_scholarships')||'[]');
   document.getElementById('checks').innerHTML=SCHOLARSHIPS.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleScholarship('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Scholarship step: '+c+'" '+(on?'checked':'')+' onchange="toggleScholarship('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, SCHOLARSHIPS.length);
-  document.getElementById('out').innerHTML='<h3>SCHOLARSHIP SEARCH — '+pct+'%</h3><p>'+done.length+' of '+SCHOLARSHIPS.length+' steps done.'+(pct===100?' Every step done — good luck.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">SCHOLARSHIP SEARCH — '+pct+'%</h3><p>'+done.length+' of '+SCHOLARSHIPS.length+' steps done.'+(pct===100?' Every step done — good luck.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleScholarship(i){

@@ -21,7 +21,7 @@ function addCollege(){var college=document.getElementById('college').value.trim(
 function clearColleges(){if(confirm('Clear all colleges?')){localStorage.removeItem('wt_colleges'); renderColleges();}}
 function renderColleges(){var a=CT();
   var submitted=a.filter(function(c){return c.status==='Submitted';}).length;
-  document.getElementById('out').innerHTML='<h3>COLLEGE APPLICATIONS — '+a.length+' college(s), '+submitted+' submitted</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">COLLEGE APPLICATIONS — '+a.length+' college(s), '+submitted+' submitted</h3>'
     +a.map(function(c){return '<p><b>'+c.college+'</b> — deadline '+c.deadline+' ('+daysUntil(c.deadline)+' days left), '+c.status+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderColleges();
