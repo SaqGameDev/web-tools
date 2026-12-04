@@ -18,7 +18,7 @@ function addBabyFood(){var food=document.getElementById('food').value.trim();
   document.getElementById('food').value=''; renderBabyFood();}
 function clearBabyFood(){if(confirm('Clear the log?')){localStorage.removeItem('wt_babyfood'); renderBabyFood();}}
 function renderBabyFood(){var a=BF();
-  document.getElementById('out').innerHTML='<h3>BABY FOOD LOG — '+a.length+' food(s) tried</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BABY FOOD LOG — '+a.length+' food(s) tried</h3>'
     +a.map(function(f){return '<p>'+f.food+' — '+f.reaction+' ('+f.date+')</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBabyFood();

@@ -18,7 +18,7 @@ function addToddlerMeal(){var meal=document.getElementById('meal').value.trim();
   document.getElementById('meal').value=''; renderToddler();}
 function clearToddler(){if(confirm('Clear the plan?')){localStorage.removeItem('wt_toddlermeals'); renderToddler();}}
 function renderToddler(){var a=TM();
-  document.getElementById('out').innerHTML='<h3>TODDLER MEAL PLAN — '+a.length+' meal(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TODDLER MEAL PLAN — '+a.length+' meal(s)</h3>'
     +a.map(function(m){return '<p><b>'+m.day+':</b> '+m.meal+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderToddler();

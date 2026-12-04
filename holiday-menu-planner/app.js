@@ -18,7 +18,7 @@ function addHolidayDish(){var dish=document.getElementById('dish').value.trim();
   document.getElementById('dish').value=''; renderHoliday();}
 function clearHoliday(){if(confirm('Clear the menu?')){localStorage.removeItem('wt_holidaymenu'); renderHoliday();}}
 function renderHoliday(){var a=HM();
-  document.getElementById('out').innerHTML='<h3>HOLIDAY MENU — '+a.length+' dish(es)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HOLIDAY MENU — '+a.length+' dish(es)</h3>'
     +a.map(function(d){return '<p>['+d.holiday+'] '+d.dish+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderHoliday();

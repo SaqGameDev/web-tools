@@ -15,6 +15,6 @@ function calcChristmas(){
   var serve=document.getElementById('serve').value;
   var cook=parseFloat(document.getElementById('cook').value);
   if(!serve||isNaN(cook)){alert('Enter a serving time and a cook time.');return;}
-  document.getElementById('out').innerHTML='<h3>CHRISTMAS DINNER — serve at '+serve+'</h3><p>Start the longest dish at <b>'+startTime(serve, cook)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CHRISTMAS DINNER — serve at '+serve+'</h3><p>Start the longest dish at <b>'+startTime(serve, cook)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

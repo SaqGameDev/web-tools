@@ -20,7 +20,7 @@ function addDiabeticMeal(){var meal=document.getElementById('meal').value.trim()
   document.getElementById('meal').value=''; document.getElementById('carbs').value=''; renderDiabetic();}
 function clearDiabetic(){if(confirm('Clear the day?')){localStorage.removeItem('wt_diabeticmeals'); renderDiabetic();}}
 function renderDiabetic(){var a=DM();
-  document.getElementById('out').innerHTML='<h3>DIABETIC MEAL PLAN — '+carbsTotal(a)+' g carbs today</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DIABETIC MEAL PLAN — '+carbsTotal(a)+' g carbs today</h3>'
     +a.map(function(m){return '<p>'+m.meal+' — '+m.carbs+' g carbs</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderDiabetic();

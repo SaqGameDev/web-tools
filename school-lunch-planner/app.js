@@ -18,7 +18,7 @@ function addSchoolLunch(){var lunch=document.getElementById('lunch').value.trim(
   document.getElementById('lunch').value=''; renderSchoolLunch();}
 function clearSchoolLunch(){if(confirm('Clear the plan?')){localStorage.removeItem('wt_schoollunch'); renderSchoolLunch();}}
 function renderSchoolLunch(){var a=SL();
-  document.getElementById('out').innerHTML='<h3>SCHOOL LUNCH PLAN — '+a.length+' day(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SCHOOL LUNCH PLAN — '+a.length+' day(s)</h3>'
     +a.map(function(l){return '<p><b>'+l.day+':</b> '+l.lunch+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderSchoolLunch();

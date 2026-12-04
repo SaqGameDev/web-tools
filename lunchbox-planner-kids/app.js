@@ -18,7 +18,7 @@ function addLunchbox(){var lunch=document.getElementById('lunch').value.trim();
   document.getElementById('lunch').value=''; renderLunchbox();}
 function clearLunchbox(){if(confirm('Clear the plan?')){localStorage.removeItem('wt_lunchbox'); renderLunchbox();}}
 function renderLunchbox(){var a=LB();
-  document.getElementById('out').innerHTML='<h3>LUNCHBOX PLAN — '+a.length+' day(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">LUNCHBOX PLAN — '+a.length+' day(s)</h3>'
     +a.map(function(l){return '<p><b>'+l.day+':</b> '+l.lunch+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderLunchbox();

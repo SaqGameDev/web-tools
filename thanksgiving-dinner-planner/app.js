@@ -17,6 +17,6 @@ function calcTurkey(){
   if(isNaN(weight)||isNaN(guests)){alert('Enter a turkey weight and guests.');return;}
   var mins=turkeyTime(weight);
   var hours=Math.floor(mins/60); var rem=mins%60;
-  document.getElementById('out').innerHTML='<h3>THANKSGIVING — '+weight+' lb turkey, '+guests+' guests</h3><p>Cook time: <b>'+mins+' minutes ('+hours+'h '+rem+'m)</b> at 325°F.</p><p>About '+(Math.round(weight/guests*10)/10)+' lb per guest — enough with sides.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">THANKSGIVING — '+weight+' lb turkey, '+guests+' guests</h3><p>Cook time: <b>'+mins+' minutes ('+hours+'h '+rem+'m)</b> at 325°F.</p><p>About '+(Math.round(weight/guests*10)/10)+' lb per guest — enough with sides.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -16,6 +16,6 @@ function calcBirthdayMenu(){
   var adults=parseInt(document.getElementById('adults').value,10);
   if(isNaN(kids)||isNaN(adults)){alert('Enter kids and adults.');return;}
   var servings=birthdayServings(kids, adults);
-  document.getElementById('out').innerHTML='<h3>BIRTHDAY PARTY — '+kids+' kids, '+adults+' adults</h3><p>Plan for <b>'+servings+' servings</b>.</p><p>About '+(Math.round(servings*0.15*100)/100)+' kg of main food (150 g per serving).</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BIRTHDAY PARTY — '+kids+' kids, '+adults+' adults</h3><p>Plan for <b>'+servings+' servings</b>.</p><p>About '+(Math.round(servings*0.15*100)/100)+' kg of main food (150 g per serving).</p>';
   document.getElementById('out').style.display='block';
 }
