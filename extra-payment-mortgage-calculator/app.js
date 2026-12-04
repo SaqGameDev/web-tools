@@ -20,6 +20,7 @@ function calcExtra(){
   var bal=P, months=0, intPaid=0;
   while(bal>0.01&&months<1200){var interest=bal*r; var pay=Math.min(m+extra,bal+interest); intPaid+=interest; bal=bal+interest-pay; months++;}
   var yearsNew=(months/12).toFixed(1);
-  document.getElementById('out').innerHTML='Normal payment: <b>$'+m.toFixed(2)+'/mo</b> — total interest: <b>$'+intBase.toLocaleString(undefined,{maximumFractionDigits:0})+'</b><br>With $'+extra+'/mo extra: paid off in <b>'+yearsNew+' years</b>, total interest <b>$'+intPaid.toLocaleString(undefined,{maximumFractionDigits:0})+'</b><br><b>You save about $'+(intBase-intPaid).toLocaleString(undefined,{maximumFractionDigits:0})+' in interest and '+(years-yearsNew).toFixed(1)+' years.</b>';
+  var fmt=function(v,a,b){return v.toLocaleString(undefined,{minimumFractionDigits:a,maximumFractionDigits:b});};
+  document.getElementById('out').innerHTML='Normal payment: <b>$'+fmt(m,2,2)+'/mo</b> — total interest: <b>$'+fmt(intBase,0,0)+'</b><br>With $'+fmt(extra,2,2)+'/mo extra: paid off in <b>'+yearsNew+' years</b>, total interest <b>$'+fmt(intPaid,0,0)+'</b><br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">You save about $'+fmt(intBase-intPaid,0,0)+' in interest and '+(years-yearsNew).toFixed(1)+' years.</p>';
   document.getElementById('out').style.display='block';
 }

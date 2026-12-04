@@ -20,6 +20,7 @@ function calcBiweekly(){
   var bal=P, bi=r===0?0:m/2, months=0, intBi=0;
   while(bal>0.01&&months<1200){var pay=Math.min(bi,bal+bal*annual/26); var interest=bal*annual/26; intBi+=interest; bal=bal+interest-pay; months+=0.5;}
   var yearsBi=(months/12).toFixed(1);
-  document.getElementById('out').innerHTML='Monthly payment: <b>$'+m.toFixed(2)+'</b> — total interest over '+years+' years: <b>$'+intMonthly.toLocaleString(undefined,{maximumFractionDigits:0})+'</b><br>Biweekly (half every 2 weeks): <b>$'+bi.toFixed(2)+'</b> — paid off in about <b>'+yearsBi+' years</b>, total interest <b>$'+intBi.toLocaleString(undefined,{maximumFractionDigits:0})+'</b><br><b>You save about $'+(intMonthly-intBi).toLocaleString(undefined,{maximumFractionDigits:0})+' in interest and '+(years-yearsBi).toFixed(1)+' years.</b>';
+  var fmt=function(v,a,b){return v.toLocaleString(undefined,{minimumFractionDigits:a,maximumFractionDigits:b});};
+  document.getElementById('out').innerHTML='Monthly payment: <b>$'+fmt(m,2,2)+'</b> — total interest over '+years+' years: <b>$'+fmt(intMonthly,0,0)+'</b><br>Biweekly (half every 2 weeks): <b>$'+fmt(bi,2,2)+'</b> — paid off in about <b>'+yearsBi+' years</b>, total interest <b>$'+fmt(intBi,0,0)+'</b><br><p style="font-size:24px;font-weight:700;margin:12px 0 4px">You save about $'+fmt(intMonthly-intBi,0,0)+' in interest and '+(years-yearsBi).toFixed(1)+' years.</p>';
   document.getElementById('out').style.display='block';
 }

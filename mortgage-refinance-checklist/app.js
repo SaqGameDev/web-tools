@@ -12,11 +12,11 @@ window.WT = {
 
 var REFI=['Check your credit score','Compare current rate with new rate','Work out the break-even month','Gather pay stubs and tax returns','Get quotes from 3 lenders','Pick a lender and lock the rate','Home appraisal','Review the closing disclosure','Sign and close','Confirm the old loan is paid off'];
 (function(){document.getElementById('items').innerHTML=REFI.map(function(c){
-  return '<label><input type="checkbox" class="rf" style="width:auto"> '+c+'</label>';}).join('');})();
+  return '<label><input type="checkbox" class="rf" style="width:auto" aria-label="Refinance step: '+c+'"> '+c+'</label>';}).join('');})();
 function checkRefi(){
   var boxes=document.querySelectorAll('.rf'), done=0;
   boxes.forEach(function(b){if(b.checked)done++;});
   var pct=Math.round(done/boxes.length*100);
-  document.getElementById('out').innerHTML='<b>'+done+' of '+boxes.length+' steps done ('+pct+'%)</b><br>'+(pct===100?'Refinance complete — check the first new statement carefully.':pct>=50?'Halfway — keep going in order.':'Early days — start with your rate comparison and break-even.');
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">'+done+' of '+boxes.length+' steps done ('+pct+'%)</p>'+(pct===100?'Refinance complete — check the first new statement carefully.':pct>=50?'Halfway — keep going in order.':'Early days — start with your rate comparison and break-even.');
   document.getElementById('out').style.display='block';
 }
