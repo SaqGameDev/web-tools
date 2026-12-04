@@ -18,7 +18,7 @@ function addMenu(){var dinner=document.getElementById('dinner').value.trim();
   document.getElementById('dinner').value=''; renderMenu();}
 function clearMenu(){if(confirm('Clear the menu?')){localStorage.removeItem('wt_menu'); renderMenu();}}
 function renderMenu(){var a=WM();
-  document.getElementById('out').innerHTML='<h3>WEEKLY MENU — '+a.length+' dinner(s) planned</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WEEKLY MENU — '+a.length+' dinner(s) planned</h3>'
     +a.map(function(m){return '<p><b>'+m.day+':</b> '+m.dinner+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

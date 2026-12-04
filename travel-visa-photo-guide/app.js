@@ -14,6 +14,6 @@ var PHOTO={USA:'2x2 inches (51x51 mm), white background, taken in the last 6 mon
 function photoRules(country){return PHOTO[country];}
 function showPhotoRules(){
   var country=document.getElementById('country').value;
-  document.getElementById('out').innerHTML='<h3>VISA PHOTO — '+country+'</h3><p>'+photoRules(country)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VISA PHOTO — '+country+'</h3><p>'+photoRules(country)+'</p>';
   document.getElementById('out').style.display='block';
 }

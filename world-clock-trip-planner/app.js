@@ -21,7 +21,7 @@ function addCity(){var city=document.getElementById('city').value.trim();
 function clearCities(){if(confirm('Clear all cities?')){localStorage.removeItem('wt_worldclock'); renderCities();}}
 function renderCities(){var a=WC();
   var utc=document.getElementById('utc').value||'12:00';
-  document.getElementById('out').innerHTML='<h3>WORLD CLOCK — UTC '+utc+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">WORLD CLOCK — UTC '+utc+'</h3>'
     +a.map(function(c){return '<p>'+c.city+' (UTC'+(c.offset>=0?'+':'')+c.offset+'): <b>'+localTime(utc, c.offset)+'</b></p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCities();

@@ -14,6 +14,6 @@ var SUBS={butter:'Margarine, or oil (use a little less).', eggs:'Mashed banana (
 function subFor(ingredient){return SUBS[ingredient];}
 function findSub(){
   var ingredient=document.getElementById('ingredient').value;
-  document.getElementById('out').innerHTML='<h3>SUBSTITUTE — '+ingredient+'</h3><p>'+subFor(ingredient)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SUBSTITUTE — '+ingredient+'</h3><p>'+subFor(ingredient)+'</p>';
   document.getElementById('out').style.display='block';
 }

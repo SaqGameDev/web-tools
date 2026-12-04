@@ -11,6 +11,7 @@ window.WT = {
 
 
 function GC(){try{return JSON.parse(localStorage.getItem('wt_groupcost')||'[]');}catch(e){return [];}}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function splitCost(amount, people){return Math.round(amount/people*100)/100;}
 function groupTotal(costs){return costs.reduce(function(n,c){return n+c.amount;},0);}
 function addGroupCost(){var item=document.getElementById('item').value.trim();
@@ -23,7 +24,7 @@ function clearGroupCosts(){if(confirm('Clear all costs?')){localStorage.removeIt
 function renderGroup(){var a=GC();
   var people=parseInt(document.getElementById('people').value,10)||1;
   var total=groupTotal(a);
-  document.getElementById('out').innerHTML='<h3>GROUP TRIP — total '+total+', '+splitCost(total, people)+' each across '+people+' people</h3>'
-    +a.map(function(c){return '<p>'+c.item+' — '+c.amount+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GROUP TRIP — total '+m(total,2)+', '+m(splitCost(total, people),2)+' each across '+people+' people</h3>'
+    +a.map(function(c){return '<p>'+c.item+' — '+m(c.amount,2)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderGroup();

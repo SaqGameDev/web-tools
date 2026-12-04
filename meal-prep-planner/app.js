@@ -18,7 +18,7 @@ function addPrep(){var meal=document.getElementById('meal').value.trim();
   document.getElementById('meal').value=''; renderPrep();}
 function clearPrep(){if(confirm('Clear the plan?')){localStorage.removeItem('wt_mealprep'); renderPrep();}}
 function renderPrep(){var a=MP();
-  document.getElementById('out').innerHTML='<h3>MEAL PREP — '+a.length+' meal(s) prepped</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">MEAL PREP — '+a.length+' meal(s) prepped</h3>'
     +a.map(function(m){return '<p><b>'+m.day+':</b> '+m.meal+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

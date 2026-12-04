@@ -16,7 +16,7 @@ function findRecipes(){
   var pantry=document.getElementById('pantry').value.split('\n').map(function(s){return s.trim().toLowerCase();}).filter(Boolean);
   if(!pantry.length){alert('Enter what is in the pantry.');return;}
   var found=matchRecipes(pantry);
-  document.getElementById('out').innerHTML='<h3>PANTRY RECIPES</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PANTRY RECIPES</h3>'
     +(found.length?found.map(function(r){return '<p><b>'+r.name+'</b> — needs '+r.needs.join(', ')+'</p>';}).join(''):'<p>No full recipe from these items — add more to the pantry list.</p>');
   document.getElementById('out').style.display='block';
 }

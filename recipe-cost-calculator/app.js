@@ -11,6 +11,7 @@ window.WT = {
 
 
 function RC(){try{return JSON.parse(localStorage.getItem('wt_recipecost')||'[]');}catch(e){return [];}}
+function m(v,d){return v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function perServing(total, servings){return Math.round(total/servings*100)/100;}
 function addCost(){var ingredient=document.getElementById('ingredient').value.trim();
   var cost=parseFloat(document.getElementById('cost').value);
@@ -22,7 +23,7 @@ function clearCosts(){if(confirm('Clear the recipe?')){localStorage.removeItem('
 function renderCosts(){var a=RC();
   var total=a.reduce(function(n,i){return n+i.cost;},0);
   var servings=parseInt(document.getElementById('servings').value,10)||1;
-  document.getElementById('out').innerHTML='<h3>RECIPE COST — total '+total+', '+perServing(total, servings)+' per serving ('+servings+' servings)</h3>'
-    +a.map(function(i){return '<p>'+i.ingredient+' — '+i.cost+'</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">RECIPE COST — total '+m(total,2)+', '+m(perServing(total, servings),2)+' per serving ('+servings+' servings)</h3>'
+    +a.map(function(i){return '<p>'+i.ingredient+' — '+m(i.cost,2)+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCosts();

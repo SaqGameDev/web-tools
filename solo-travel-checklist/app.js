@@ -16,10 +16,10 @@ function renderSolo(){
   var done=JSON.parse(localStorage.getItem('wt_solo')||'[]');
   document.getElementById('checks').innerHTML=SOLO.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleSolo('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Checklist item: '+c+'" '+(on?'checked':'')+' onchange="toggleSolo('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, SOLO.length);
-  document.getElementById('out').innerHTML='<h3>SOLO TRAVEL — '+pct+'%</h3><p>'+done.length+' of '+SOLO.length+' checks done.'+(pct===100?' Ready to travel solo.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">SOLO TRAVEL — '+pct+'%</h3><p>'+done.length+' of '+SOLO.length+' checks done.'+(pct===100?' Ready to travel solo.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleSolo(i){
