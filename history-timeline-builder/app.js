@@ -21,7 +21,7 @@ function addEvent(){var year=parseInt(document.getElementById('year').value,10);
 function clearTimeline(){if(confirm('Clear the whole timeline?')){localStorage.removeItem('wt_timeline'); renderTimeline();}}
 function renderTimeline(){var a=sortEvents(HT());
   var title=document.getElementById('title').value.trim()||'Timeline';
-  document.getElementById('out').innerHTML='<h3>TIMELINE — '+title+' ('+a.length+' event(s))</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TIMELINE — '+title+' ('+a.length+' event(s))</h3>'
     +a.map(function(e){return '<p><b>'+e.year+':</b> '+e.event+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display=a.length?'inline-block':'none';}

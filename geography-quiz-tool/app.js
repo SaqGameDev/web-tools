@@ -15,6 +15,6 @@ function capitalOf(country){return CAPITALS[country];}
 function geoScore(answers){var correct=['Islamabad','Paris','Tokyo']; var n=0; answers.forEach(function(a,i){if(String(a).trim().toLowerCase()===correct[i].toLowerCase())n++;}); return n;}
 function checkGeo(){
   var n=geoScore([document.getElementById('a1').value, document.getElementById('a2').value, document.getElementById('a3').value]);
-  document.getElementById('out').innerHTML='<h3>GEOGRAPHY QUIZ</h3><p>You got <b>'+n+' of 3</b> right.</p><p>Answers: Pakistan = Islamabad, France = Paris, Japan = Tokyo.</p>';
+  document.getElementById('out').innerHTML='<h3>GEOGRAPHY QUIZ</h3><p style="font-size:24px">You got <b>'+n+' of 3</b> right.</p><p>Answers: Pakistan = Islamabad, France = Paris, Japan = Tokyo.</p>';
   document.getElementById('out').style.display='block';
 }

@@ -16,6 +16,6 @@ function checkLabel(){
   var part=document.getElementById('part').value;
   var job=document.getElementById('job').value;
   var ok=labelCorrect(part, job);
-  document.getElementById('out').innerHTML='<h3>DIAGRAM — ANIMAL CELL</h3><p>'+(ok?'Correct! The '+part+' '+({control:'controls the cell', jelly:'is the jelly where reactions happen', border:'controls what enters and leaves', energy:'releases energy'})[job]+'.':'Not quite — check what the '+part+' does and try again.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>DIAGRAM — ANIMAL CELL</h3><p style="font-size:24px">'+(ok?'Correct! The '+part+' '+({control:'controls the cell', jelly:'is the jelly where reactions happen', border:'controls what enters and leaves', energy:'releases energy'})[job]+'.':'Not quite — check what the '+part+' does and try again.')+'</p>';
   document.getElementById('out').style.display='block';
 }

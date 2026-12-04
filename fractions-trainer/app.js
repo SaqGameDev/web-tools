@@ -17,11 +17,11 @@ function addFrac(f1, f2){var a=parseFrac(f1), b=parseFrac(f2); var n=a.n*b.d+b.n
 function simplifyFraction(){
   var num=parseInt(document.getElementById('num').value,10), den=parseInt(document.getElementById('den').value,10);
   if(!den){alert('The denominator cannot be zero.');return;}
-  document.getElementById('out').innerHTML='<h3>FRACTIONS</h3><p>'+num+'/'+den+' simplifies to <b>'+simplify(num, den)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>FRACTIONS</h3><p style="font-size:24px">'+num+'/'+den+' simplifies to <b>'+simplify(num, den)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }
 function addFractionsUI(){
   var f1=document.getElementById('f1').value.trim(), f2=document.getElementById('f2').value.trim();
-  document.getElementById('out').innerHTML='<h3>FRACTIONS</h3><p>'+f1+' + '+f2+' = <b>'+addFrac(f1, f2)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>FRACTIONS</h3><p style="font-size:24px">'+f1+' + '+f2+' = <b>'+addFrac(f1, f2)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

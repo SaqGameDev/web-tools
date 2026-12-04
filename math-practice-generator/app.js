@@ -19,7 +19,7 @@ function checkMath(){
   var op=document.getElementById('op').value;
   if(isNaN(a)||isNaN(b)||isNaN(answer)){alert('Enter both numbers and your answer.');return;}
   var correct=mathAnswer(a, b, op);
-  document.getElementById('out').innerHTML='<h3>MATH PRACTICE</h3><p>'+a+' '+opSymbol(op)+' '+b+' = '+correct+'.</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'. Try again.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>MATH PRACTICE</h3><p style="font-size:24px">'+a+' '+opSymbol(op)+' '+b+' = '+correct+'.</p><p>'+(answer===correct?'Correct! Well done.':'Not yet — the answer is '+correct+'. Try again.')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function newQuestion(){

@@ -18,6 +18,6 @@ function checkCapital(){
   var answer=document.getElementById('answer').value.trim();
   if(!answer){alert('Enter a capital.');return;}
   var correct=capitalOf(country);
-  document.getElementById('out').innerHTML='<h3>CAPITAL CITIES</h3><p>The capital of '+country+' is <b>'+correct+'</b>.</p><p>'+(answer.toLowerCase()===correct.toLowerCase()?'Correct! Well done.':'Not yet — the answer is '+correct+'.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>CAPITAL CITIES</h3><p style="font-size:24px">The capital of '+country+' is <b>'+correct+'</b>.</p><p>'+(answer.toLowerCase()===correct.toLowerCase()?'Correct! Well done.':'Not yet — the answer is '+correct+'.')+'</p>';
   document.getElementById('out').style.display='block';
 }

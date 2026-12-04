@@ -17,6 +17,6 @@ function findElement(){
   if(!sym){alert('Enter a symbol.');return;}
   var e=findElementBySymbol(sym);
   document.getElementById('out').innerHTML='<h3>ELEMENT — '+sym.toUpperCase()+'</h3>'
-    +(e?'<p><b>'+e[0]+'</b></p><p>Atomic number: '+e[1]+'</p><p>Atomic weight: '+e[2]+'</p>':'<p>Not in the top 20 list — check the full periodic table.</p>');
+    +(e?'<p style="font-size:24px"><b>'+e[0]+'</b></p><p>Atomic number: '+e[1]+'</p><p>Atomic weight: '+e[2]+'</p>':'<p>Not in the top 20 list — check the full periodic table.</p>');
   document.getElementById('out').style.display='block';
 }

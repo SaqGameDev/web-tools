@@ -20,7 +20,7 @@ function solveAlgebra(){
   document.getElementById('out').innerHTML='<h3>ALGEBRA — STEPS</h3>'
     +'<p>Step 1: '+a+'x + '+b+' = '+c+'</p>'
     +'<p>Step 2: subtract '+b+' from both sides: '+a+'x = '+(c-b)+'</p>'
-    +'<p>Step 3: divide both sides by '+a+': x = <b>'+x+'</b></p>'
+    +'<p style="font-size:24px">Step 3: divide both sides by '+a+': x = <b>'+x+'</b></p>'
     +'<p>Check: '+a+' x '+x+' + '+b+' = '+(a*x+b)+'.</p>';
   document.getElementById('out').style.display='block';
 }

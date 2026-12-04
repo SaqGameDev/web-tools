@@ -24,6 +24,6 @@ function calcArea(){
   var shape=document.getElementById('shape').value;
   var m1=parseFloat(document.getElementById('m1').value), m2=parseFloat(document.getElementById('m2').value);
   if(isNaN(m1)){alert('Enter the first measure.');return;}
-  document.getElementById('out').innerHTML='<h3>GEOMETRY — '+shape+'</h3><p>'+shapeFormula(shape)+'</p><p>Area = <b>'+shapeArea(shape, m1, m2)+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>GEOMETRY — '+shape+'</h3><p>'+shapeFormula(shape)+'</p><p style="font-size:24px">Area = <b>'+shapeArea(shape, m1, m2)+'</b></p>';
   document.getElementById('out').style.display='block';
 }
