@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function hikeTime(distance, speed, elevationFeet){return Math.round((distance/speed+elevationFeet/1000)*100)/100;}
 function calcHike(){
   var distance=parseFloat(document.getElementById('distance').value);
@@ -17,6 +18,6 @@ function calcHike(){
   var elevation=parseFloat(document.getElementById('elevation').value)||0;
   if(isNaN(distance)||isNaN(speed)||speed<=0){alert('Enter a distance and a speed.');return;}
   var hours=hikeTime(distance, speed, elevation);
-  document.getElementById('out').innerHTML='<h3>HIKING TIME</h3><p>'+distance+' miles at '+speed+' mph with '+elevation+' feet of climb = <b>'+hours+' hour(s)</b>.</p><p>Start early — finish before dark.</p>';
+  document.getElementById('out').innerHTML='<h3>HIKING TIME</h3><p style="font-size:24px">'+distance+' miles at '+speed+' mph with '+elevation+' feet of climb = <b>'+m(hours,2,2)+' hour(s)</b>.</p><p>Start early — finish before dark.</p>';
   document.getElementById('out').style.display='block';
 }

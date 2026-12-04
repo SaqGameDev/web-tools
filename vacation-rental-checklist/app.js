@@ -16,10 +16,10 @@ function renderRental(){
   var done=JSON.parse(localStorage.getItem('wt_rental')||'[]');
   document.getElementById('checks').innerHTML=RENTAL.map(function(c,i){
     var on=done.indexOf(i)>=0;
-    return '<label style="display:block;padding:6px"><input type="checkbox" '+(on?'checked':'')+' onchange="toggleRental('+i+')"> '+c+'</label>';
+    return '<label style="display:block;padding:6px"><input type="checkbox" aria-label="Vacation rental item: '+c+'" '+(on?'checked':'')+' onchange="toggleRental('+i+')"> '+c+'</label>';
   }).join('');
   var pct=checkProgress(done.length, RENTAL.length);
-  document.getElementById('out').innerHTML='<h3>VACATION RENTAL — '+pct+'%</h3><p>'+done.length+' of '+RENTAL.length+' checks done.'+(pct===100?' Rental checked.':'')+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:26px">VACATION RENTAL — '+pct+'%</h3><p>'+done.length+' of '+RENTAL.length+' checks done.'+(pct===100?' Rental checked.':'')+'</p>';
   document.getElementById('out').style.display='block';
 }
 function toggleRental(i){

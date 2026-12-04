@@ -18,7 +18,7 @@ function addCampItem(){var item=document.getElementById('item').value.trim();
   document.getElementById('item').value=''; renderCamp();}
 function clearCampItems(){if(confirm('Clear the camping list?')){localStorage.removeItem('wt_camp'); renderCamp();}}
 function renderCamp(){var a=CP();
-  document.getElementById('out').innerHTML='<h3>CAMPING LIST — '+a.length+' item(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CAMPING LIST — '+a.length+' item(s)</h3>'
     +a.map(function(i){return '<p>['+i.cat+'] '+i.item+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderCamp();

@@ -18,6 +18,6 @@ function planJetLag(){
   if(isNaN(home)||isNaN(dest)||isNaN(flight)){alert('Enter both time zones and the flight duration.');return;}
   var shift=tzShift(home, dest);
   var days=Math.ceil(shift/2);
-  document.getElementById('out').innerHTML='<h3>JET LAG PLAN</h3><p>Time shift: <b>'+shift+' hour(s)</b> across a '+flight+'-hour flight.</p><p>Shift your sleep by 1 hour a day for '+shift+' days before flying, and allow about '+days+' day(s) to adjust after landing.</p><p>Fly east: sleep earlier. Fly west: sleep later.</p>';
+  document.getElementById('out').innerHTML='<h3>JET LAG PLAN</h3><p style="font-size:24px">Time shift: <b>'+shift+' hour(s)</b> across a '+flight+'-hour flight.</p><p>Shift your sleep by 1 hour a day for '+shift+' days before flying, and allow about '+days+' day(s) to adjust after landing.</p><p>Fly east: sleep earlier. Fly west: sleep later.</p>';
   document.getElementById('out').style.display='block';
 }

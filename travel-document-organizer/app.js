@@ -21,12 +21,12 @@ function addDoc(){var doc=document.getElementById('doc').value.trim();
 function searchDocs(){var q=document.getElementById('search').value.trim();
   if(!q){alert('Enter what to search for.');return;}
   var found=findDoc(TD(), q);
-  document.getElementById('out').innerHTML='<h3>DOCUMENTS — "'+q+'"</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">DOCUMENTS — "'+q+'"</h3>'
     +(found.length?found.map(function(d){return '<p><b>'+d.doc+':</b> '+d.where+'</p>';}).join(''):'<p>No document logged for that.</p>');
   document.getElementById('out').style.display='block';}
 function clearDocs(){if(confirm('Clear all documents?')){localStorage.removeItem('wt_traveldocs'); renderDocs();}}
 function renderDocs(){var a=TD();
-  document.getElementById('out').innerHTML='<h3>TRAVEL DOCUMENTS — '+a.length+' logged</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">TRAVEL DOCUMENTS — '+a.length+' logged</h3>'
     +a.map(function(d){return '<p><b>'+d.doc+':</b> '+d.where+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderDocs();

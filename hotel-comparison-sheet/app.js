@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function HC(){try{return JSON.parse(localStorage.getItem('wt_hotels')||'[]');}catch(e){return [];}}
 function hotelTotal(pricePerNight, nights, fees){return pricePerNight*nights+fees;}
 function addHotel(){var hotel=document.getElementById('hotel').value.trim();
@@ -22,7 +23,7 @@ function addHotel(){var hotel=document.getElementById('hotel').value.trim();
   document.getElementById('hotel').value=''; renderHotels();}
 function clearHotels(){if(confirm('Clear all hotels?')){localStorage.removeItem('wt_hotels'); renderHotels();}}
 function renderHotels(){var a=HC().sort(function(x,y){return hotelTotal(x.price,x.nights,x.fees)-hotelTotal(y.price,y.nights,y.fees);});
-  document.getElementById('out').innerHTML='<h3>HOTELS — cheapest first, '+a.length+' compared</h3>'
-    +a.map(function(h){return '<p>'+h.hotel+' — '+h.price+' x '+h.nights+' nights + '+h.fees+' fees = <b>'+hotelTotal(h.price, h.nights, h.fees)+'</b></p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HOTELS — cheapest first, '+a.length+' compared</h3>'
+    +a.map(function(h){return '<p>'+h.hotel+' — '+m(h.price,2,2)+' x '+h.nights+' nights + '+m(h.fees,2,2)+' fees = <b>'+m(hotelTotal(h.price, h.nights, h.fees),2,2)+'</b></p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderHotels();

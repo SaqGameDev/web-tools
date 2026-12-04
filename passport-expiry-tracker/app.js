@@ -20,7 +20,7 @@ function addPassport(){var holder=document.getElementById('holder').value.trim()
   document.getElementById('holder').value=''; renderPassports();}
 function clearPassports(){if(confirm('Clear all passports?')){localStorage.removeItem('wt_passports'); renderPassports();}}
 function renderPassports(){var a=PP();
-  document.getElementById('out').innerHTML='<h3>PASSPORTS — '+a.length+' tracked</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PASSPORTS — '+a.length+' tracked</h3>'
     +a.map(function(p){var m=monthsUntil(p.expiry); return '<p>'+p.holder+' — expires '+p.expiry+' (about '+m+' month(s) left)'+(m<6?' — <b>renew soon</b>':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderPassports();

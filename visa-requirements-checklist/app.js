@@ -14,6 +14,6 @@ var VISA={UAE:'Many nationalities get a visa on arrival; check your passport typ
 function visaReq(dest){return VISA[dest];}
 function showVisa(){
   var dest=document.getElementById('dest').value;
-  document.getElementById('out').innerHTML='<h3>VISA — '+dest+'</h3><p>'+visaReq(dest)+'</p><p>Check the embassy site for your nationality before booking.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VISA — '+dest+'</h3><p>'+visaReq(dest)+'</p><p>Check the embassy site for your nationality before booking.</p>';
   document.getElementById('out').style.display='block';
 }
