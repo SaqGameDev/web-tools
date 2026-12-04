@@ -14,6 +14,6 @@ var BLENDS={'garam masala':'2 parts cumin, 2 parts coriander, 1 part cardamom, 1
 function blendRecipe(blend){return BLENDS[blend];}
 function showBlend(){
   var blend=document.getElementById('blend').value;
-  document.getElementById('out').innerHTML='<h3>SPICE BLEND — '+blend+'</h3><p>'+blendRecipe(blend)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SPICE BLEND — '+blend+'</h3><p>'+blendRecipe(blend)+'</p>';
   document.getElementById('out').style.display='block';
 }

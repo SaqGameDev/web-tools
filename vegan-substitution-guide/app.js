@@ -14,6 +14,6 @@ var VEGAN={eggs:'Flaxseed mixed with water (1 tbsp flax + 3 tbsp water per egg) 
 function veganSub(ingredient){return VEGAN[ingredient];}
 function showVeganSub(){
   var ingredient=document.getElementById('ingredient').value;
-  document.getElementById('out').innerHTML='<h3>VEGAN — '+ingredient+'</h3><p>Use <b>'+veganSub(ingredient)+'</b></p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VEGAN — '+ingredient+'</h3><p>Use <b>'+veganSub(ingredient)+'</b></p>';
   document.getElementById('out').style.display='block';
 }

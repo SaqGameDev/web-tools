@@ -16,6 +16,6 @@ function calcSauce(){
   var sauce=document.getElementById('sauce').value;
   var base=parseFloat(document.getElementById('base').value);
   if(isNaN(base)||base<=0){alert('Enter the base amount.');return;}
-  document.getElementById('out').innerHTML='<h3>SAUCE — '+sauce+'</h3><p>Ratio: <b>'+sauceRatio(sauce)+'</b>.</p><p>For '+base+' g of base, scale the rest by the same ratio.</p>';
+  document.getElementById('out').innerHTML='<h3>SAUCE — '+sauce+'</h3><p style="font-size:24px">Ratio: <b>'+sauceRatio(sauce)+'</b>.</p><p>For '+base+' g of base, scale the rest by the same ratio.</p>';
   document.getElementById('out').style.display='block';
 }

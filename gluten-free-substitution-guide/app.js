@@ -14,6 +14,6 @@ var GF={'wheat flour':'Rice flour blend, 1:1, plus 1 tsp xanthan gum per cup.', 
 function gfSub(flour){return GF[flour];}
 function showGfSub(){
   var flour=document.getElementById('flour').value;
-  document.getElementById('out').innerHTML='<h3>GLUTEN FREE — '+flour+'</h3><p>Use <b>'+gfSub(flour)+'</b></p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GLUTEN FREE — '+flour+'</h3><p>Use <b>'+gfSub(flour)+'</b></p>';
   document.getElementById('out').style.display='block';
 }

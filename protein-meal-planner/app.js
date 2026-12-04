@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function fmt(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function PM(){try{return JSON.parse(localStorage.getItem('wt_proteinmeals')||'[]');}catch(e){return [];}}
 function proteinTotal(meals){return meals.reduce(function(n,m){return n+m.protein;},0);}
 function addProteinMeal(){var meal=document.getElementById('meal').value.trim();
@@ -22,8 +23,8 @@ function clearProtein(){if(confirm('Clear the day?')){localStorage.removeItem('w
 function renderProtein(){var a=PM();
   var total=proteinTotal(a);
   var target=parseFloat(document.getElementById('target').value)||0;
-  document.getElementById('out').innerHTML='<h3>PROTEIN — '+total+' g of '+target+' g target</h3>'
-    +a.map(function(m){return '<p>'+m.meal+' — '+m.protein+' g protein</p>';}).join('')
-    +(target?'<p>'+(total>=target?'Target hit.':'Still need '+(target-total)+' g.')+'</p>':'');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PROTEIN — '+fmt(total,0)+' g of '+fmt(target,0)+' g target</h3>'
+    +a.map(function(m){return '<p>'+m.meal+' — '+fmt(m.protein,0)+' g protein</p>';}).join('')
+    +(target?'<p>'+(total>=target?'Target hit.':'Still need '+fmt(target-total,0)+' g.')+'</p>':'');
   document.getElementById('out').style.display='block';}
 renderProtein();

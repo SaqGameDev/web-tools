@@ -16,6 +16,6 @@ function calcHydration(){
   var water=parseFloat(document.getElementById('water').value);
   if(isNaN(flour)||isNaN(water)||flour<=0){alert('Enter flour and water.');return;}
   var pct=hydration(flour, water);
-  document.getElementById('out').innerHTML='<h3>DOUGH HYDRATION</h3><p>'+water+' g water on '+flour+' g flour = <b>'+pct+'%</b>.</p><p>'+(pct<60?'Firm dough — good for beginners.':pct<=75?'Soft dough — the usual bread range.':'Very wet dough — sticky, but airy.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>DOUGH HYDRATION</h3><p style="font-size:26px">'+water+' g water on '+flour+' g flour = <b>'+pct+'%</b>.</p><p>'+(pct<60?'Firm dough — good for beginners.':pct<=75?'Soft dough — the usual bread range.':'Very wet dough — sticky, but airy.')+'</p>';
   document.getElementById('out').style.display='block';
 }

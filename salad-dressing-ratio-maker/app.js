@@ -16,6 +16,6 @@ function calcDressing(){
   var acid=parseFloat(document.getElementById('acid').value);
   if(isNaN(oil)||isNaN(acid)||acid<=0){alert('Enter oil and acid amounts.');return;}
   var ratio=dressingRatio(oil, acid);
-  document.getElementById('out').innerHTML='<h3>SALAD DRESSING</h3><p>'+oil+' ml oil to '+acid+' ml acid = <b>'+ratio+'</b>.</p><p>'+(Math.abs(oil/acid-3)<0.5?'That is close to the classic 3:1.':'The classic is 3:1 — adjust the oil or the acid.')+'</p>';
+  document.getElementById('out').innerHTML='<h3>SALAD DRESSING</h3><p style="font-size:24px">'+oil+' ml oil to '+acid+' ml acid = <b>'+ratio+'</b>.</p><p>'+(Math.abs(oil/acid-3)<0.5?'That is close to the classic 3:1.':'The classic is 3:1 — adjust the oil or the acid.')+'</p>';
   document.getElementById('out').style.display='block';
 }

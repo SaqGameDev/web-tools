@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function SM(){try{return JSON.parse(localStorage.getItem('wt_smoothie')||'[]');}catch(e){return [];}}
 function smoothieTotal(items){return items.reduce(function(n,i){return n+i.grams;},0);}
 function addSmoothie(){var ingredient=document.getElementById('ingredient').value.trim();
@@ -20,7 +21,7 @@ function addSmoothie(){var ingredient=document.getElementById('ingredient').valu
   document.getElementById('ingredient').value=''; document.getElementById('grams').value=''; renderSmoothie();}
 function clearSmoothie(){if(confirm('Clear the recipe?')){localStorage.removeItem('wt_smoothie'); renderSmoothie();}}
 function renderSmoothie(){var a=SM();
-  document.getElementById('out').innerHTML='<h3>SMOOTHIE — '+smoothieTotal(a)+' g total</h3>'
-    +a.map(function(i){return '<p>'+i.ingredient+' — '+i.grams+' g</p>';}).join('');
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SMOOTHIE — '+m(smoothieTotal(a),0)+' g total</h3>'
+    +a.map(function(i){return '<p>'+i.ingredient+' — '+m(i.grams,0)+' g</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderSmoothie();
