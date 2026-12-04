@@ -19,7 +19,7 @@ function clearGrowth(){if(confirm('Clear the whole growth log?')){localStorage.r
 function renderGR(){var g=GR();
   var last=g.length?g[g.length-1]:null;
   document.getElementById('out').innerHTML='<h3>'+g.length+' measurement(s) logged</h3>'
-    +(last?'<p>Latest: <b>'+last.h+' cm, '+last.w+' kg</b> at '+last.age+' months ('+last.d+')</p>':'')
+    +(last?'<p style="font-size:24px">Latest: <b>'+last.h+' cm, '+last.w+' kg</b> at '+last.age+' months ('+last.d+')</p>':'')
     +g.map(function(x){return '<p>'+x.d+' — '+x.age+' mo — '+x.h+' cm, '+x.w+' kg</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderGR();

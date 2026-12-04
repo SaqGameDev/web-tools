@@ -17,7 +17,7 @@ function addMigraine(){var m=MG(); m.push({d:document.getElementById('date').val
 function clearMigraines(){if(confirm('Clear the whole diary?')){localStorage.removeItem('wt_migraine'); renderMG();}}
 function renderMG(){var m=MG();
   var avg=m.length?m.reduce(function(s,x){return s+x.p;},0)/m.length:0;
-  document.getElementById('out').innerHTML='<h3>'+m.length+' attack(s) logged — average pain <b>'+avg.toFixed(1)+'/10</b></h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+m.length+' attack(s) logged — average pain <b>'+avg.toFixed(1)+'/10</b></h3>'
     +m.map(function(x){return '<p>'+x.d+' — pain '+x.p+'/10 — aura: '+x.a+(x.med?' — '+x.med:'')+(x.dur?' ('+x.dur+'h)':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderMG();

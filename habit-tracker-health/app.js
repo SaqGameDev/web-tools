@@ -18,9 +18,9 @@ function addHabit(){var h=document.getElementById('habit').value.trim();
   document.getElementById('habit').value=''; renderHB();}
 function clearHabits(){if(confirm('Clear all habits?')){localStorage.removeItem('wt_habits'); renderHB();}}
 function renderHB(){var b=HB(), today=todayStr();
-  document.getElementById('out').innerHTML='<h3>'+b.length+' habit(s) — tick off today</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+b.length+' habit(s) — tick off today</h3>'
     +b.map(function(x,i){var done=x.days.indexOf(today)>=0;
-      return '<p><label><input type="checkbox" class="hbc" data-i="'+i+'" style="width:auto" '+(done?'checked':'')+'> '+x.h+' — '+x.days.length+' day(s) total</label></p>';}).join('');
+      return '<p><label><input type="checkbox" class="hbc" data-i="'+i+'" style="width:auto" aria-label="Habit: '+x.h+'" '+(done?'checked':'')+'> '+x.h+' — '+x.days.length+' day(s) total</label></p>';}).join('');
   document.getElementById('out').style.display='block';
   document.querySelectorAll('.hbc').forEach(function(box){box.addEventListener('change',function(){var bb=HB(); var idx=+box.getAttribute('data-i'); var d=bb[idx].days; var t=todayStr(); if(box.checked){if(d.indexOf(t)<0)d.push(t);}else{d=d.filter(function(x){return x!==t;});} bb[idx].days=d; localStorage.setItem('wt_habits', JSON.stringify(bb)); renderHB();});});
 }

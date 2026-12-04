@@ -17,7 +17,7 @@ function clearHeadaches(){if(confirm('Clear the whole log?')){localStorage.remov
 function renderHD(){var h=HD();
   var counts={}; h.forEach(function(x){counts[x.t]=(counts[x.t]||0)+1;});
   var top=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a];})[0]||'—';
-  document.getElementById('out').innerHTML='<h3>'+h.length+' headache(s) logged — most common trigger: <b>'+top+'</b></h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+h.length+' headache(s) logged — most common trigger: <b>'+top+'</b></h3>'
     +h.map(function(x){return '<p>'+x.d+' — pain '+x.p+'/10 — '+x.t+(x.dur?' ('+x.dur+'h)':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderHD();

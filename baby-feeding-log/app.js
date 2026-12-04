@@ -18,7 +18,7 @@ function addFeed(){var t=document.getElementById('time').value||new Date().toTim
 function clearFeeds(){if(confirm('Clear the whole feeding log?')){localStorage.removeItem('wt_feeds'); renderFL();}}
 function renderFL(){var f=FL();
   var last=f.length?f[f.length-1]:null;
-  document.getElementById('out').innerHTML='<h3>'+f.length+' feed(s) logged</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+f.length+' feed(s) logged</h3>'
     +(last?'<p>Last feed: <b>'+last.t+'</b> — '+last.type+(last.a?' ('+last.a+')':'')+'</p>':'<p>No feeds logged yet.</p>')
     +f.slice(-5).reverse().map(function(x){return '<p>'+x.t+' — '+x.type+(x.a?' ('+x.a+')':'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}

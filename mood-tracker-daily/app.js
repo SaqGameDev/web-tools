@@ -17,7 +17,7 @@ function addMood(){var m=MO(); m.push({d:document.getElementById('date').value||
 function clearMood(){if(confirm('Clear the whole mood log?')){localStorage.removeItem('wt_mood'); renderMO();}}
 function renderMO(){var m=MO();
   var avg=m.length?m.reduce(function(s,x){return s+x.mood;},0)/m.length:0;
-  document.getElementById('out').innerHTML='<h3>'+m.length+' day(s) logged — average mood <b>'+avg.toFixed(1)+'/5</b></h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+m.length+' day(s) logged — average mood <b>'+avg.toFixed(1)+'/5</b></h3>'
     +m.map(function(x){return '<p>'+x.d+' — '+x.mood+'/5'+(x.n?' — '+x.n:'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderMO();

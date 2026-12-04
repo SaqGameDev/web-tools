@@ -19,7 +19,7 @@ function addSymptom(){var s=document.getElementById('symptom').value.trim();
 function clearSymptoms(){if(confirm('Clear the whole diary?')){localStorage.removeItem('wt_symptoms'); renderSY();}}
 function renderSY(){var d=SY();
   var avg=d.length?d.reduce(function(s,x){return s+x.sev;},0)/d.length:0;
-  document.getElementById('out').innerHTML='<h3>'+d.length+' entr'+(d.length===1?'y':'ies')+' — average severity <b>'+avg.toFixed(1)+'/10</b></h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+d.length+' entr'+(d.length===1?'y':'ies')+' — average severity <b>'+avg.toFixed(1)+'/10</b></h3>'
     +d.map(function(x){return '<p>'+x.d+' — '+x.s+' ('+x.sev+'/10)'+(x.n?' — '+x.n:'')+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderSY();
