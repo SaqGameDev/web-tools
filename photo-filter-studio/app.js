@@ -20,7 +20,7 @@ function applyFilter(){
     var canvas=document.createElement('canvas'); canvas.width=img.width; canvas.height=img.height;
     var ctx=canvas.getContext('2d'); ctx.filter=filterCSS(name); ctx.drawImage(img,0,0);
     var link=document.createElement('a'); link.download='filtered-'+file.name; link.href=canvas.toDataURL('image/png'); link.click();
-    document.getElementById('out').innerHTML='<h3>FILTER APPLIED</h3><p>Filter: '+name+'.</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3>FILTER APPLIED</h3><p style="font-size:24px;font-weight:700">Filter: '+name+'.</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

@@ -21,7 +21,7 @@ function buildWorksheet(){
     else if(type==='Fill in the blank'){rows+='<p>'+i+'. ______________________ ('+topic+')</p>';}
     else{rows+='<p>'+i+'. '+topic+' — write your answer: ______________________</p>';}
   }
-  document.getElementById('preview').innerHTML='<h3>WORKSHEET — '+topic+' ('+type+')</h3><p>Name: ______________  Date: ______________</p>'+rows;
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">WORKSHEET — '+topic+' ('+type+')</h3><p>Name: ______________  Date: ______________</p>'+rows;
   document.getElementById('preview').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

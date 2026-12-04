@@ -24,6 +24,6 @@ function renderQuizCount(){var a=QQ();
   document.getElementById('out').style.display='block';}
 function startQuiz(){var a=QQ(); if(!a.length){alert('Add at least one question first.');return;}
   var score=0; a.forEach(function(x){var ans=prompt(x.q+'\n'+x.opts.map(function(o,i){return 'ABCD'[i]+'. '+o;}).join('\n')); if(ans&&ans.trim().toUpperCase()[0]==='ABCD'[x.correct])score++;});
-  document.getElementById('out').innerHTML='<h3>QUIZ RESULT</h3><p>You scored '+score+' out of '+a.length+'.</p>';
+  document.getElementById('out').innerHTML='<h3>QUIZ RESULT</h3><p style="font-size:24px;font-weight:700">You scored '+score+' out of '+a.length+'.</p>';
   document.getElementById('out').style.display='block';}
 renderQuizCount();

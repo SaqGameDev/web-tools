@@ -21,7 +21,7 @@ function resizeImage(){
     var canvas=document.createElement('canvas'); canvas.width=dims.w; canvas.height=dims.h;
     var ctx=canvas.getContext('2d'); ctx.drawImage(img,0,0,dims.w,dims.h);
     var link=document.createElement('a'); link.download='resized-'+file.name; link.href=canvas.toDataURL('image/png'); link.click();
-    document.getElementById('out').innerHTML='<h3>RESIZED</h3><p>'+img.width+'x'+img.height+' → '+dims.w+'x'+dims.h+'</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3>RESIZED</h3><p style="font-size:24px;font-weight:700">'+img.width+'x'+img.height+' → '+dims.w+'x'+dims.h+'</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

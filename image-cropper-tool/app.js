@@ -25,7 +25,7 @@ function cropImage(){
     var canvas=document.createElement('canvas'); canvas.width=r.w; canvas.height=r.h;
     var ctx=canvas.getContext('2d'); ctx.drawImage(img, r.x, r.y, r.w, r.h, 0, 0, r.w, r.h);
     var link=document.createElement('a'); link.download='cropped-'+file.name; link.href=canvas.toDataURL('image/png'); link.click();
-    document.getElementById('out').innerHTML='<h3>CROPPED</h3><p>'+img.width+'x'+img.height+' → '+r.w+'x'+r.h+'</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3>CROPPED</h3><p style="font-size:24px;font-weight:700">'+img.width+'x'+img.height+' → '+r.w+'x'+r.h+'</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

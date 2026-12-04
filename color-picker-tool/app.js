@@ -20,7 +20,7 @@ function rgbToHsl(r, g, b){r/=255; g/=255; b/=255;
 function pickColor(){
   var hex=document.getElementById('color').value.toUpperCase();
   var rgb=hexToRgb(hex), hsl=rgbToHsl(rgb.r, rgb.g, rgb.b);
-  document.getElementById('out').innerHTML='<h3>'+hex+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+hex+'</h3>'
     +'<p><b>RGB:</b> rgb('+rgb.r+', '+rgb.g+', '+rgb.b+')</p>'
     +'<p><b>HSL:</b> hsl('+hsl.h+', '+hsl.s+'%, '+hsl.l+'%)</p>'
     +'<p style="background:'+hex+';height:40px;border-radius:8px"></p>';

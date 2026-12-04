@@ -15,7 +15,7 @@ function buildSummary(){
   var author=document.getElementById('author').value.trim()||'';
   var ideas=[1,2,3].map(function(i){return document.getElementById('i'+i).value.trim();}).filter(function(x){return x;});
   var rating=document.getElementById('rating').value||'';
-  document.getElementById('preview').innerHTML='<h3>BOOK SUMMARY — '+title+(author?' by '+author:'')+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">BOOK SUMMARY — '+title+(author?' by '+author:'')+'</h3>'
     +ideas.map(function(x,i){return '<p><b>Idea '+(i+1)+':</b> '+x+'</p>';}).join('')
     +(rating?'<p><b>Rating:</b> '+rating+' / 5</p>':'');
   document.getElementById('preview').style.display='block';

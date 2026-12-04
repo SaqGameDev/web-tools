@@ -21,7 +21,7 @@ function convertImage(){
     var canvas=document.createElement('canvas'); canvas.width=img.width; canvas.height=img.height;
     var ctx=canvas.getContext('2d'); ctx.drawImage(img,0,0);
     var link=document.createElement('a'); link.download='converted-'+file.name.replace(/\.[^.]+$/,'')+'.'+formatExt(format); link.href=canvas.toDataURL(formatMime(format)); link.click();
-    document.getElementById('out').innerHTML='<h3>CONVERTED</h3><p>Saved as '+format.toUpperCase()+'.</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3>CONVERTED</h3><p style="font-size:24px;font-weight:700">Saved as '+format.toUpperCase()+'.</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

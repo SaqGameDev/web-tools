@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function qualityLabel(q){return q+'%';}
 document.getElementById('quality').addEventListener('input', function(e){document.getElementById('qLabel').textContent=qualityLabel(e.target.value);});
 function compressImage(){
@@ -23,7 +24,7 @@ function compressImage(){
     var dataUrl=canvas.toDataURL('image/jpeg', q);
     var link=document.createElement('a'); link.download='compressed-'+file.name.replace(/\.[^.]+$/,'')+'.jpg'; link.href=dataUrl; link.click();
     var before=Math.round(file.size/1024), after=Math.round(dataUrl.length*3/4/1024);
-    document.getElementById('out').innerHTML='<h3>COMPRESSED</h3><p>About '+before+' KB → about '+after+' KB (estimated).</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3>COMPRESSED</h3><p style="font-size:24px;font-weight:700">About '+m(before,0)+' KB → about '+m(after,0)+' KB (estimated).</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

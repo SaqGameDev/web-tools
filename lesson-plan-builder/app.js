@@ -17,7 +17,7 @@ function buildLesson(){
   var objective=document.getElementById('objective').value.trim()||'';
   var a1=document.getElementById('a1').value.trim(), a2=document.getElementById('a2').value.trim();
   var check=document.getElementById('check').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>LESSON PLAN — '+subject+' '+grade+': '+topic+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">LESSON PLAN — '+subject+' '+grade+': '+topic+'</h3>'
     +(objective?'<p><b>Objective:</b> '+objective+'</p>':'')
     +(a1?'<p><b>Activity 1:</b> '+a1+'</p>':'')
     +(a2?'<p><b>Activity 2:</b> '+a2+'</p>':'')
