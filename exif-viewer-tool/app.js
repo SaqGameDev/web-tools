@@ -24,7 +24,7 @@ function viewExif(){
     var bytes=new Uint8Array(reader.result);
     var img=new Image();
     img.onload=function(){
-      document.getElementById('out').innerHTML='<h3>PHOTO INFO</h3>'
+      document.getElementById('out').innerHTML='<h3 style="font-size:24px">PHOTO INFO</h3>'
         +'<p><b>File:</b> '+file.name+'</p>'
         +'<p><b>Size:</b> '+Math.round(file.size/1024)+' KB</p>'
         +'<p><b>Type:</b> '+file.type+'</p>'

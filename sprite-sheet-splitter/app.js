@@ -24,7 +24,7 @@ function splitSprites(){
       var ctx=canvas.getContext('2d'); ctx.drawImage(img, c*f.fw, r*f.fh, f.fw, f.fh, 0, 0, f.fw, f.fh);
       var link=document.createElement('a'); link.download='frame-'+(r*cols+c+1)+'.png'; link.href=canvas.toDataURL('image/png'); link.click();
     }}
-    document.getElementById('out').innerHTML='<h3>SPLIT</h3><p>'+img.width+'x'+img.height+' → '+(rows*cols)+' frames of '+f.fw+'x'+f.fh+'.</p><p>Downloads started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">SPLIT</h3><p>'+img.width+'x'+img.height+' → '+(rows*cols)+' frames of '+f.fw+'x'+f.fh+'.</p><p>Downloads started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

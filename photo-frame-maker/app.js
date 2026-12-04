@@ -21,7 +21,7 @@ function makeFrame(){
   var style=document.getElementById('style').value;
   var color=document.getElementById('color').value;
   var url=URL.createObjectURL(file);
-  document.getElementById('out').innerHTML='<h3>FRAMED PHOTO — '+style+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">FRAMED PHOTO — '+style+'</h3>'
     +'<div style="display:inline-block;'+frameCSS(style, color)+'"><img src="'+url+'" style="display:block;max-width:320px"></div>';
   document.getElementById('out').style.display='block';
 }

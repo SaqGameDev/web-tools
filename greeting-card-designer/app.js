@@ -15,7 +15,7 @@ function buildCard(){
   var to=document.getElementById('to').value.trim()||'Friend';
   var message=document.getElementById('message').value.trim()||'';
   var color=document.getElementById('color').value;
-  document.getElementById('out').innerHTML='<h3>GREETING CARD — '+occasion+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GREETING CARD — '+occasion+'</h3>'
     +'<div style="background:'+color+';color:#fff;border-radius:10px;padding:32px;max-width:360px;text-align:center">'
     +'<p style="font-size:24px;font-weight:bold;margin:0">Happy '+occasion+'!</p>'
     +'<p style="font-size:18px">Dear '+to+',</p>'

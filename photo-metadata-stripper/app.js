@@ -18,7 +18,7 @@ function stripMetadata(){
     var canvas=document.createElement('canvas'); canvas.width=img.width; canvas.height=img.height;
     var ctx=canvas.getContext('2d'); ctx.drawImage(img,0,0);
     var link=document.createElement('a'); link.download='clean-'+file.name; link.href=canvas.toDataURL('image/jpeg', 0.92); link.click();
-    document.getElementById('out').innerHTML='<h3>METADATA STRIPPED</h3><p>'+file.name+' was redrawn as a fresh JPEG — EXIF, GPS and device data removed.</p><p>Download started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">METADATA STRIPPED</h3><p>'+file.name+' was redrawn as a fresh JPEG — EXIF, GPS and device data removed.</p><p>Download started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

@@ -26,7 +26,7 @@ function convertAscii(){
     for(var y=0;y<h;y++){var row='';
       for(var x=0;x<w;x++){var i=(y*w+x)*4; var b=Math.round(0.2126*data[i]+0.7152*data[i+1]+0.0722*data[i+2]); row+=brightnessToChar(b);}
       rows.push(row);}
-    document.getElementById('out').innerHTML='<h3>ASCII ART</h3><pre style="font-size:6px;line-height:1">'+rows.join('\n')+'</pre>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">ASCII ART</h3><pre style="font-size:6px;line-height:1">'+rows.join('\n')+'</pre>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);

@@ -30,7 +30,7 @@ function paletteFromPhoto(){
     var pixels=[];
     for(var i=0;i<data.length;i+=4){pixels.push([data[i],data[i+1],data[i+2]]);}
     var cols=quantizeColors(pixels, count);
-    document.getElementById('out').innerHTML='<h3>PALETTE FROM PHOTO</h3>'
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">PALETTE FROM PHOTO</h3>'
       +cols.map(function(c){return '<p><span style="display:inline-block;width:24px;height:24px;background:'+c+';border-radius:4px;vertical-align:middle"></span> '+c+'</p>';}).join('');
     document.getElementById('out').style.display='block';
   };

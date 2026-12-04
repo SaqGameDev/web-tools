@@ -29,7 +29,7 @@ function renderPixelGrid(){
     var c=PIXEL.cells[i]||'#ffffff';
     cells+='<div onclick="paintCell('+i+')" style="background:'+c+';border:1px solid #ddd;aspect-ratio:1;cursor:pointer"></div>';
   }
-  document.getElementById('out').innerHTML='<h3>PIXEL ART — '+n+' x '+n+' ('+pixelCount()+' painted)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PIXEL ART — '+n+' x '+n+' ('+pixelCount()+' painted)</h3>'
     +'<div style="display:grid;grid-template-columns:repeat('+n+',1fr);gap:1px;max-width:320px">'+cells+'</div>';
   document.getElementById('out').style.display='block';
 }

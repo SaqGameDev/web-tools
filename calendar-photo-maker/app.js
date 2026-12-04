@@ -21,7 +21,7 @@ function buildCalendar(){
   ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(function(d){cells+='<div style="font-weight:bold;text-align:center;padding:4px">'+d+'</div>';});
   for(var i=0;i<first;i++){cells+='<div></div>';}
   for(var d=1;d<=days;d++){cells+='<div style="border:1px solid #ddd;padding:8px;text-align:center">'+d+'</div>';}
-  document.getElementById('out').innerHTML='<h3>'+title+' — '+names[month]+' '+year+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">'+title+' — '+names[month]+' '+year+'</h3>'
     +'<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:2px;max-width:420px">'+cells+'</div>';
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';

@@ -24,7 +24,7 @@ function splitImage(){
       var ctx=canvas.getContext('2d'); ctx.drawImage(img, c*t.tw, r*t.th, t.tw, t.th, 0, 0, t.tw, t.th);
       var link=document.createElement('a'); link.download='tile-'+(r+1)+'-'+(c+1)+'.png'; link.href=canvas.toDataURL('image/png'); link.click();
     }}
-    document.getElementById('out').innerHTML='<h3>SPLIT</h3><p>'+img.width+'x'+img.height+' → '+rows+'x'+cols+' tiles of '+t.tw+'x'+t.th+'.</p><p>Downloads started.</p>';
+    document.getElementById('out').innerHTML='<h3 style="font-size:24px">SPLIT</h3><p>'+img.width+'x'+img.height+' → '+rows+'x'+cols+' tiles of '+t.tw+'x'+t.th+'.</p><p>Downloads started.</p>';
     document.getElementById('out').style.display='block';
   };
   img.src=URL.createObjectURL(file);
