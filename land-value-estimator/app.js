@@ -15,6 +15,7 @@ function calcLand(){
   var sqft=+document.getElementById('sqft').value||0;
   if(total<=0){alert('Enter the total property value.');return;}
   var land=Math.max(0,total-building), per=sqft>0?land/sqft:0;
-  document.getElementById('out').innerHTML='Land value: <b>$'+land.toLocaleString()+'</b> ('+((land/total*100).toFixed(1))+'% of the property)<br>That is <b>$'+per.toFixed(2)+' per sq ft</b> of land.<br><span class="muted">Use this to compare lots: a cheaper price per sq ft on similar land is the better buy.</span>';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Land value: $'+Math.round(land).toLocaleString()+'</p><p>('+((land/total*100).toFixed(1))+'% of the property)</p>That is <b>$'+m(per)+' per sq ft</b> of land.<br><span class="muted">Use this to compare lots: a cheaper price per sq ft on similar land is the better buy.</span>';
   document.getElementById('out').style.display='block';
 }

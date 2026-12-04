@@ -21,9 +21,10 @@ function addRent(){var u=document.getElementById('unit').value.trim(), t=documen
   document.getElementById('unit').value=''; document.getElementById('tenant').value=''; document.getElementById('due').value=''; document.getElementById('paid').value=''; renderRR();}
 function clearRent(){if(confirm('Clear the whole rent roll?')){localStorage.removeItem('wt_rent_roll'); renderRR();}}
 function renderRR(){var r=RR(), due=0, paid=0, late=[];
-  r.forEach(function(x){due+=x.d; paid+=x.p; if(x.p<x.d)late.push(x.u+' ('+x.t+') owes $'+(x.d-x.p).toFixed(2));});
-  document.getElementById('out').innerHTML='<h3>Rent due: $'+due.toFixed(2)+' — collected: $'+paid.toFixed(2)+' — outstanding: $'+(due-paid).toFixed(2)+'</h3>'
-    +r.map(function(x){return '<p>'+x.u+' — '+x.t+': $'+x.p.toFixed(2)+' of $'+x.d.toFixed(2)+(x.p>=x.d?' — paid':' — <b>LATE</b>')+'</p>';}).join('')
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  r.forEach(function(x){due+=x.d; paid+=x.p; if(x.p<x.d)late.push(x.u+' ('+x.t+') owes $'+m(x.d-x.p));});
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Outstanding: $'+m(due-paid)+'</p><p>Rent due: $'+m(due)+' — collected: $'+m(paid)+'</p>'
+    +r.map(function(x){return '<p>'+x.u+' — '+x.t+': $'+m(x.p)+' of $'+m(x.d)+(x.p>=x.d?' — paid':' — <b>LATE</b>')+'</p>';}).join('')
     +(late.length?'<p><b>Late:</b> '+late.join(', ')+'</p>':'<p class="muted">All units paid in full.</p>');
   document.getElementById('out').style.display='block';}
 renderRR();

@@ -11,7 +11,7 @@ window.WT = {
 
 
 function buildMaint(){
-  document.getElementById('preview').innerHTML='<h3>MAINTENANCE REQUEST — '+new Date().toLocaleDateString()+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">MAINTENANCE REQUEST — '+new Date().toLocaleDateString()+'</h3>'
     +'<p><b>Tenant:</b> '+(document.getElementById('tenant').value||'—')+'<br><b>Unit:</b> '+(document.getElementById('unit').value||'—')+'<br><b>Issue:</b> '+document.getElementById('issue').value+'<br><b>Priority:</b> '+document.getElementById('prio').value+'</p>'
     +'<p><b>Description:</b> '+document.getElementById('desc').value+'</p>'
     +'<p class="muted">Please confirm receipt and an expected repair date.</p>';

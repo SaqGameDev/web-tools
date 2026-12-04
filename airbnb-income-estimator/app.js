@@ -16,6 +16,7 @@ function calcAirbnb(){
   var ltr=+document.getElementById('ltr').value||0;
   if(rate<=0){alert('Enter a nightly rate.');return;}
   var gross=rate*30*occ, net=gross*(1-fees)-costs;
-  document.getElementById('out').innerHTML='Gross short-term income: <b>$'+gross.toFixed(2)+'/mo</b> ('+(occ*100).toFixed(0)+'% of 30 nights)<br>After fees and costs: <b>$'+net.toFixed(2)+'/mo</b><br>Long-term rent: $'+ltr.toFixed(2)+'/mo<br><b>'+(net>ltr?'Short-term wins by $'+(net-ltr).toFixed(2)+'/mo — but with more work and empty nights.':net<ltr?'Long-term wins by $'+(ltr-net).toFixed(2)+'/mo — and with far less work.':'Both pay about the same — pick the one with less hassle.')+'</b>';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">After fees and costs: $'+m(net)+'/mo</p>Gross short-term income: <b>$'+m(gross)+'/mo</b> ('+(occ*100).toFixed(0)+'% of 30 nights)<br>Long-term rent: $'+m(ltr)+'/mo<br><b>'+(net>ltr?'Short-term wins by $'+m(net-ltr)+'/mo — but with more work and empty nights.':net<ltr?'Long-term wins by $'+m(ltr-net)+'/mo — and with far less work.':'Both pay about the same — pick the one with less hassle.')+'</b>';
   document.getElementById('out').style.display='block';
 }

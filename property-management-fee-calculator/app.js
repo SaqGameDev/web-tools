@@ -16,6 +16,7 @@ function calcPMFee(){
   var other=+document.getElementById('other').value||0;
   if(rent<=0){alert('Enter the monthly rent.');return;}
   var monthly=rent*pct, annual=monthly*12+lease*tenants+other;
-  document.getElementById('out').innerHTML='Monthly management fee: <b>$'+monthly.toFixed(2)+'</b> ('+((pct*100).toFixed(0))+'% of $'+rent.toLocaleString()+')<br>Leasing fees: $'+(lease*tenants).toLocaleString()+'/yr<br>Other fees: $'+other.toLocaleString()+'/yr<br><b>Total cost of management: $'+annual.toLocaleString()+'/year</b> — that is <b>'+(annual/(rent*12)*100).toFixed(1)+'%</b> of your yearly rent.';
+  var m=function(v){return v.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});};
+  document.getElementById('out').innerHTML='<p style="font-size:24px;font-weight:700;margin:12px 0 4px">Total cost of management: $'+Math.round(annual).toLocaleString()+'/year</p>Monthly management fee: <b>$'+m(monthly)+'</b> ('+((pct*100).toFixed(0))+'% of $'+Math.round(rent).toLocaleString()+')<br>Leasing fees: $'+Math.round(lease*tenants).toLocaleString()+'/yr<br>Other fees: $'+Math.round(other).toLocaleString()+'/yr<br>That is <b>'+(annual/(rent*12)*100).toFixed(1)+'%</b> of your yearly rent.';
   document.getElementById('out').style.display='block';
 }

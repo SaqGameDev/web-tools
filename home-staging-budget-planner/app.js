@@ -16,8 +16,8 @@ function calcStage(){
     return {n:p[0]||'Room', a:+p[1]||0};});
   var fee=+document.getElementById('fee').value||0;
   var base=rooms.reduce(function(s,x){return s+x.a;},0), total=base+fee;
-  document.getElementById('out').innerHTML='<h3>Rooms total: $'+base.toLocaleString()+'</h3>'
-    +rooms.map(function(x){return '<p>'+x.n+': $'+x.a.toLocaleString()+'</p>';}).join('')
-    +'<p>Staging company fee: $'+fee.toLocaleString()+'</p><p><b>Total staging budget: $'+total.toLocaleString()+'</b></p>';
+  document.getElementById('out').innerHTML='<h3>Rooms total: $'+Math.round(base).toLocaleString()+'</h3>'
+    +rooms.map(function(x){return '<p>'+x.n+': $'+Math.round(x.a).toLocaleString()+'</p>';}).join('')
+    +'<p>Staging company fee: $'+Math.round(fee).toLocaleString()+'</p><p style="font-size:24px;font-weight:700;margin:12px 0 4px">Total staging budget: $'+Math.round(total).toLocaleString()+'</p>';
   document.getElementById('out').style.display='block';
 }
