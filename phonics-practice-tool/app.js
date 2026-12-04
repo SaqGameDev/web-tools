@@ -14,6 +14,6 @@ var PHONICS={A:'ah (as in apple)', B:'buh (as in ball)', C:'kuh (as in cat)', D:
 function phonicsSound(letter){return PHONICS[letter];}
 function showPhonic(){
   var letter=document.getElementById('letter').value;
-  document.getElementById('out').innerHTML='<h3>PHONICS — '+letter+'</h3><p>'+phonicsSound(letter)+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PHONICS — '+letter+'</h3><p>'+phonicsSound(letter)+'</p>';
   document.getElementById('out').style.display='block';
 }

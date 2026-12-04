@@ -17,7 +17,7 @@ function buildSheet(){
   var h=lineHeight(level);
   var rows='';
   for(var i=0;i<5;i++)rows+='<div style="border-bottom:2px solid #999;height:'+h+'px;line-height:'+h+'px;font-size:'+Math.round(h*0.6)+'px;color:#888">'+words+'</div>';
-  document.getElementById('out').innerHTML='<h3>HANDWRITING SHEET — '+level+' lines ('+h+'px)</h3>'+rows;
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">HANDWRITING SHEET — '+level+' lines ('+h+'px)</h3>'+rows;
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';
 }

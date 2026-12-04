@@ -15,6 +15,6 @@ function calcAttendance(){
   var present=parseInt(document.getElementById('present').value,10);
   var total=parseInt(document.getElementById('total').value,10);
   if(isNaN(present)||isNaN(total)||total<=0||present>total){alert('Enter a present count and a total — present cannot be more than total.');return;}
-  document.getElementById('out').innerHTML='<h3>ATTENDANCE</h3><p>'+present+' of '+total+' present = <b>'+attendancePct(present, total)+'%</b>.</p><p>'+(total-present)+' absent.</p>';
+  document.getElementById('out').innerHTML='<h3>ATTENDANCE</h3><p style="font-size:26px">'+present+' of '+total+' present = <b>'+attendancePct(present, total)+'%</b>.</p><p>'+(total-present)+' absent.</p>';
   document.getElementById('out').style.display='block';
 }

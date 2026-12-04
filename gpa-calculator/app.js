@@ -20,7 +20,7 @@ function addCourse(){var course=document.getElementById('course').value.trim();
   document.getElementById('course').value=''; renderGpa();}
 function clearGpa(){if(confirm('Clear all courses?')){localStorage.removeItem('wt_gpa'); renderGpa();}}
 function renderGpa(){var a=GP();
-  document.getElementById('out').innerHTML='<h3>GPA — '+calcGpa(a)+'</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">GPA — '+calcGpa(a)+'</h3>'
     +'<p>'+a.length+' course(s).</p>'
     +a.map(function(c){return '<p>'+c.course+' — grade '+c.grade+', '+c.credits+' credits</p>';}).join('');
   document.getElementById('out').style.display='block';}

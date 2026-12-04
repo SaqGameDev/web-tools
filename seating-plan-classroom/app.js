@@ -16,7 +16,7 @@ function buildSeating(){
   var perRow=parseInt(document.getElementById('perRow').value,10)||4;
   if(!names.length){alert('Enter at least one student name.');return;}
   var rows=seatRows(names, perRow);
-  document.getElementById('out').innerHTML='<h3>SEATING PLAN — '+names.length+' students, '+rows.length+' rows</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">SEATING PLAN — '+names.length+' students, '+rows.length+' rows</h3>'
     +rows.map(function(r,i){return '<p>Row '+(i+1)+': '+r.join(' | ')+'</p>';}).join('');
   document.getElementById('out').style.display='block';
   document.getElementById('printBtn').style.display='inline-block';

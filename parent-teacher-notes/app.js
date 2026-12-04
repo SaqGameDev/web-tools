@@ -19,7 +19,7 @@ function addMeetingNote(){var child=document.getElementById('child').value.trim(
   document.getElementById('child').value=''; document.getElementById('notes').value=''; renderMeetingNotes();}
 function clearMeetingNotes(){if(confirm('Clear all notes?')){localStorage.removeItem('wt_ptnotes'); renderMeetingNotes();}}
 function renderMeetingNotes(){var a=PT();
-  document.getElementById('out').innerHTML='<h3>PARENT-TEACHER NOTES — '+a.length+' note(s)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">PARENT-TEACHER NOTES — '+a.length+' note(s)</h3>'
     +a.map(function(n){return '<p><b>'+(n.date||'')+' — '+n.child+':</b> '+n.notes+'</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderMeetingNotes();

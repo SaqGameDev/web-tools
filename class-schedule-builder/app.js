@@ -20,7 +20,7 @@ function addClass(){var cls=document.getElementById('cls').value.trim();
 function clearSchedule(){if(confirm('Clear the whole schedule?')){localStorage.removeItem('wt_classes'); renderSchedule();}}
 function renderSchedule(){var a=CS();
   var clash=findClash(a);
-  document.getElementById('out').innerHTML='<h3>CLASS SCHEDULE — '+a.length+' class(es)</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CLASS SCHEDULE — '+a.length+' class(es)</h3>'
     +(clash?'<p><b>Clash:</b> '+clash[0]+' and '+clash[1]+' are at the same time — move one.</p>':'<p>No clashes.</p>')
     +a.map(function(c){return '<p>'+c.day+' '+c.time+': '+c.cls+'</p>';}).join('');
   document.getElementById('out').style.display='block';

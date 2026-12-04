@@ -11,6 +11,7 @@ window.WT = {
 
 
 function RL(){try{return JSON.parse(localStorage.getItem('wt_reading')||'[]');}catch(e){return [];}}
+function m(v,a,b){return v.toLocaleString('en-US',{minimumFractionDigits:a,maximumFractionDigits:b});}
 function totalPages(books){return books.reduce(function(n,b){return n+b.pages;},0);}
 function addBook(){var book=document.getElementById('book').value.trim();
   var pages=parseInt(document.getElementById('pages').value,10);
@@ -20,7 +21,7 @@ function addBook(){var book=document.getElementById('book').value.trim();
   document.getElementById('book').value=''; document.getElementById('pages').value=''; renderBooks();}
 function clearBooks(){if(confirm('Clear the whole log?')){localStorage.removeItem('wt_reading'); renderBooks();}}
 function renderBooks(){var a=RL();
-  document.getElementById('out').innerHTML='<h3>READING LOG — '+a.length+' book(s), '+totalPages(a)+' pages</h3>'
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">READING LOG — '+a.length+' book(s), '+m(totalPages(a),0,0)+' pages</h3>'
     +a.map(function(b){return '<p>'+b.book+' — '+b.pages+' pages</p>';}).join('');
   document.getElementById('out').style.display='block';}
 renderBooks();
