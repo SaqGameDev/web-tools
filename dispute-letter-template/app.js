@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){var n=parseFloat(v);return isNaN(n)?v:n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function buildDispute(){
   var company=document.getElementById('company').value.trim()||'the company';
   var account=document.getElementById('account').value.trim()||'';
@@ -17,9 +18,9 @@ function buildDispute(){
   var amount=document.getElementById('amount').value||'';
   var why=document.getElementById('why').value.trim()||'';
   var name=document.getElementById('name').value.trim()||'Your Name';
-  document.getElementById('preview').innerHTML='<h3>DISPUTE LETTER</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">DISPUTE LETTER</h3>'
     +'<p>Dear '+company+',</p>'
-    +'<p>I am writing to dispute '+charge+(amount?' of '+amount:'')+(account?' on account '+account:'')+'.</p>'
+    +'<p>I am writing to dispute '+charge+(amount?' of '+m(amount,0):'')+(account?' on account '+account:'')+'.</p>'
     +(why?'<p>'+why+'.</p>':'')
     +'<p>Please correct this and confirm in writing. I have attached my records.</p>'
     +'<p>Yours sincerely,<br>'+name+'</p>';

@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){var n=parseFloat(v);return isNaN(n)?v:n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function buildRefund(){
   var store=document.getElementById('store').value.trim()||'the store';
   var product=document.getElementById('product').value.trim()||'the product';
@@ -17,9 +18,9 @@ function buildRefund(){
   var amount=document.getElementById('amount').value||'';
   var reason=document.getElementById('reason').value.trim()||'';
   var name=document.getElementById('name').value.trim()||'Your Name';
-  document.getElementById('preview').innerHTML='<h3>REFUND REQUEST</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">REFUND REQUEST</h3>'
     +'<p>Dear '+store+' Customer Service,</p>'
-    +'<p>I am writing to request a refund for the '+product+' I purchased'+(date?' on '+date:'')+(amount?' for '+amount:'')+'.</p>'
+    +'<p>I am writing to request a refund for the '+product+' I purchased'+(date?' on '+date:'')+(amount?' for '+m(amount,0):'')+'.</p>'
     +(reason?'<p>The reason is: '+reason+'.</p>':'')
     +'<p>Please confirm the refund in writing. I have attached my receipt.</p>'
     +'<p>Yours sincerely,<br>'+name+'</p>';

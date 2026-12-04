@@ -17,7 +17,7 @@ function buildNotice(){
   var date=document.getElementById('date').value||'';
   var effective=document.getElementById('effective').value||'';
   var details=document.getElementById('details').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>'+type.toUpperCase()+'</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">'+type.toUpperCase()+'</h3>'
     +'<p><b>From:</b> '+from+'</p><p><b>To:</b> '+to+'</p>'
     +(date?'<p><b>Date:</b> '+date+'</p>':'')
     +(effective?'<p><b>Effective:</b> '+effective+'</p>':'')

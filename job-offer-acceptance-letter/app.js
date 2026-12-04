@@ -10,15 +10,16 @@ window.WT = {
 };
 
 
+function m(v,d){var n=parseFloat(v);return isNaN(n)?v:n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function buildAcceptance(){
   var name=document.getElementById('name').value.trim()||'Your Name';
   var role=document.getElementById('role').value.trim()||'the role';
   var company=document.getElementById('company').value.trim()||'the company';
   var date=document.getElementById('date').value||'';
   var salary=document.getElementById('salary').value||'';
-  document.getElementById('preview').innerHTML='<h3>JOB OFFER ACCEPTANCE</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">JOB OFFER ACCEPTANCE</h3>'
     +'<p>Dear '+company+' Hiring Team,</p>'
-    +'<p>I am delighted to accept the offer for the '+role+' position'+(salary?' at a salary of '+salary:'')+(date?', starting on '+date:'')+'.</p>'
+    +'<p>I am delighted to accept the offer for the '+role+' position'+(salary?' at a salary of '+m(salary,0):'')+(date?', starting on '+date:'')+'.</p>'
     +'<p>I look forward to joining the team. Please confirm the next steps.</p>'
     +'<p>Best regards,<br>'+name+'</p>';
   document.getElementById('preview').style.display='block';

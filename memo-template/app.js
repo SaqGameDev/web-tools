@@ -16,7 +16,7 @@ function buildMemo(){
   var subject=document.getElementById('subject').value.trim()||'Memo';
   var action=document.getElementById('action').value.trim()||'';
   var deadline=document.getElementById('deadline').value||'';
-  document.getElementById('preview').innerHTML='<h3>MEMORANDUM</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">MEMORANDUM</h3>'
     +'<p><b>To:</b> '+to+'</p><p><b>From:</b> '+from+'</p><p><b>Subject:</b> '+subject+'</p>'
     +(action?'<p><b>Action needed:</b> '+action+'</p>':'')
     +(deadline?'<p><b>Deadline:</b> '+deadline+'</p>':'');

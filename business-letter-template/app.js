@@ -15,7 +15,7 @@ function buildBusinessLetter(){
   var recipient=document.getElementById('recipient').value.trim()||'Recipient';
   var subject=document.getElementById('subject').value.trim()||'';
   var body=document.getElementById('body').value.trim()||'';
-  document.getElementById('preview').innerHTML='<h3>BUSINESS LETTER</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">BUSINESS LETTER</h3>'
     +'<p>'+sender+'</p><p>Dear '+recipient+',</p>'
     +(subject?'<p><b>Re:</b> '+subject+'</p>':'')
     +(body?'<p>'+body+'</p>':'')

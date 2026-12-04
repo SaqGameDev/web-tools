@@ -16,7 +16,7 @@ function buildComplaint(){
   var issue=document.getElementById('issue').value.trim()||'';
   var want=document.getElementById('want').value.trim()||'';
   var name=document.getElementById('name').value.trim()||'Your Name';
-  document.getElementById('preview').innerHTML='<h3>COMPLAINT LETTER</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">COMPLAINT LETTER</h3>'
     +'<p>Dear '+company+' Customer Service,</p>'
     +'<p>I am writing about the '+product+' I purchased from you. '+(issue?issue+'.':'')+'</p>'
     +(want?'<p>I would like '+want+'. Please respond within 14 days.</p>':'')

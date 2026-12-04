@@ -16,7 +16,7 @@ function buildEmail(){
   var purpose=document.getElementById('purpose').value.trim()||'';
   var closing=document.getElementById('closing').value;
   var name=document.getElementById('name').value.trim()||'Your Name';
-  document.getElementById('preview').innerHTML='<h3>FORMAL EMAIL</h3>'
+  document.getElementById('preview').innerHTML='<h3 style="font-size:24px">FORMAL EMAIL</h3>'
     +'<p><b>To:</b> '+to+'</p><p><b>Subject:</b> '+subject+'</p>'
     +'<p>Dear Sir / Madam,</p>'
     +(purpose?'<p>'+purpose+'.</p>':'')
