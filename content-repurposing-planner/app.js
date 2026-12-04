@@ -23,6 +23,6 @@ function makeRepurposePlan(){
   var topic=document.getElementById('topic').value.trim();
   if(!topic){alert('Fill in the topic.');return;}
   var ideas=repurposeIdeas(topic);
-  document.getElementById('out').innerHTML='<h3>REPURPOSE — '+topic+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">REPURPOSE — '+topic+'</h3><ol><li>'+ideas.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

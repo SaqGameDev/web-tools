@@ -23,6 +23,6 @@ function makeVideoHooks(){
   var topic=document.getElementById('topic').value.trim();
   if(!topic){alert('Fill in the topic.');return;}
   var hooks=videoHooks(topic);
-  document.getElementById('out').innerHTML='<h3>VIDEO HOOKS — '+topic+'</h3><ol><li>'+hooks.join('</li><li>')+'</li></ol>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">VIDEO HOOKS — '+topic+'</h3><ol><li>'+hooks.join('</li><li>')+'</li></ol>';
   document.getElementById('out').style.display='block';
 }

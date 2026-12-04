@@ -10,6 +10,7 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function engagementRate(likes, comments, shares, followers){return Math.round((likes+comments+shares)/followers*100*100)/100;}
 function makeEngagementRate(){
   var likes=parseFloat(document.getElementById('likes').value);
@@ -17,6 +18,6 @@ function makeEngagementRate(){
   var shares=parseFloat(document.getElementById('shares').value);
   var followers=parseFloat(document.getElementById('followers').value);
   if(isNaN(likes)||isNaN(comments)||isNaN(shares)||isNaN(followers)||followers===0){alert('Fill in likes, comments, shares and followers.');return;}
-  document.getElementById('out').innerHTML='<h3>ENGAGEMENT RATE</h3><p>'+(likes+comments+shares)+' interactions on '+followers+' followers — rate <b>'+engagementRate(likes, comments, shares, followers)+'%</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>ENGAGEMENT RATE</h3><p style="font-size:26px">'+m(likes+comments+shares,0)+' interactions on '+m(followers,0)+' followers — rate <b>'+engagementRate(likes, comments, shares, followers)+'%</b>.</p>';
   document.getElementById('out').style.display='block';
 }

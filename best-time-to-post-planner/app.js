@@ -14,6 +14,6 @@ var BEST_TIMES={Instagram:'7pm to 9pm', Facebook:'1pm to 3pm', YouTube:'5pm to 7
 function bestTimes(platform){return BEST_TIMES[platform]||'7pm to 9pm';}
 function showBestTime(){
   var platform=document.getElementById('platform').value;
-  document.getElementById('out').innerHTML='<h3>BEST TIME TO POST — '+platform+'</h3><p>Post between <b>'+bestTimes(platform)+'</b>.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">BEST TIME TO POST — '+platform+'</h3><p>Post between <b>'+bestTimes(platform)+'</b>.</p>';
   document.getElementById('out').style.display='block';
 }

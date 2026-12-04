@@ -14,6 +14,6 @@ function makeCta(){
   var action=document.getElementById('action').value.trim();
   var benefit=document.getElementById('benefit').value.trim();
   if(!action||!benefit){alert('Fill in action and benefit.');return;}
-  document.getElementById('out').innerHTML='<h3>CALL TO ACTION</h3><p><b>'+action+'</b> — '+benefit+'.</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">CALL TO ACTION</h3><p><b>'+action+'</b> — '+benefit+'.</p>';
   document.getElementById('out').style.display='block';
 }

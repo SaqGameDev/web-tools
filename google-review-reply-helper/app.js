@@ -18,6 +18,6 @@ function makeReviewReply(){
   var text=type==='positive'
    ? 'Hi '+reviewer+', thank you for the kind review of '+business+'. We are glad you enjoyed it.'
    : 'Hi '+reviewer+', thank you for telling us. We are sorry about your experience with '+business+' and we would like to make it right — please contact us.';
-  document.getElementById('out').innerHTML='<h3>REVIEW REPLY (DRAFT)</h3><p>'+text+'</p>';
+  document.getElementById('out').innerHTML='<h3 style="font-size:24px">REVIEW REPLY (DRAFT)</h3><p>'+text+'</p>';
   document.getElementById('out').style.display='block';
 }

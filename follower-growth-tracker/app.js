@@ -10,11 +10,12 @@ window.WT = {
 };
 
 
+function m(v,d){return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function growthPct(start, now){return Math.round((now-start)/start*100*100)/100;}
 function showGrowth(){
   var start=parseFloat(document.getElementById('start').value);
   var now=parseFloat(document.getElementById('now').value);
   if(isNaN(start)||isNaN(now)||start===0){alert('Fill in followers at start and now.');return;}
-  document.getElementById('out').innerHTML='<h3>FOLLOWER GROWTH</h3><p>From '+start+' to '+now+' — growth <b>'+growthPct(start, now)+'%</b>.</p>';
+  document.getElementById('out').innerHTML='<h3>FOLLOWER GROWTH</h3><p style="font-size:26px">From '+m(start,0)+' to '+m(now,0)+' — growth <b>'+growthPct(start, now)+'%</b>.</p>';
   document.getElementById('out').style.display='block';
 }
